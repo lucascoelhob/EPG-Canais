@@ -1539,14 +1539,23 @@ categoria: Filmes e Séries
 fonte: http://dorencdn.online:80/live/43663121/43491296/17842.ts
 nome: Principal (FHD)
 qualidade: FHD
+fonte: http://airloo.click:8880/20264972071740/185660543698/955700
+nome: Reserva 1 (FHD)
+qualidade: FHD
 fonte: http://dorencdn.online:80/live/43663121/43491296/17844.ts
-nome: Reserva 1 (HD)
+nome: Reserva 2 (HD)
+qualidade: HD
+fonte: http://airloo.click:8880/20264972071740/185660543698/955701
+nome: Reserva 3 (HD)
 qualidade: HD
 fonte: http://dorencdn.online:80/live/43663121/43491296/17889.ts
-nome: Reserva 2 (SD)
+nome: Reserva 4 (SD)
+qualidade: SD
+fonte: http://airloo.click:8880/20264972071740/185660543698/955702
+nome: Reserva 5 (SD)
 qualidade: SD
 fonte: http://dorencdn.online:80/live/43663121/43491296/113161.ts
-nome: Reserva 3 (FHD H.265)
+nome: Reserva 6 (FHD H.265)
 qualidade: FHD
 
 canal: Space
@@ -1622,14 +1631,23 @@ categoria: Filmes e Séries
 fonte: http://dorencdn.online:80/live/43663121/43491296/18034.ts
 nome: Principal (FHD)
 qualidade: FHD
+fonte: http://airloo.click:8880/20264972071740/185660543698/955721
+nome: Reserva 1 (FHD)
+qualidade: FHD
 fonte: http://dorencdn.online:80/live/43663121/43491296/18035.ts
-nome: Reserva 1 (HD)
+nome: Reserva 2 (HD)
+qualidade: HD
+fonte: http://airloo.click:8880/20264972071740/185660543698/955722
+nome: Reserva 3 (HD)
 qualidade: HD
 fonte: http://dorencdn.online:80/live/43663121/43491296/18036.ts
-nome: Reserva 2 (SD)
+nome: Reserva 4 (SD)
+qualidade: SD
+fonte: http://airloo.click:8880/20264972071740/185660543698/955723
+nome: Reserva 5 (SD)
 qualidade: SD
 fonte: http://dorencdn.online:80/live/43663121/43491296/113158.ts
-nome: Reserva 3 (FHD H.265)
+nome: Reserva 6 (FHD H.265)
 qualidade: FHD
 
 canal: TNT Novelas
@@ -1791,17 +1809,26 @@ categoria: Filmes e Séries
 fonte: http://dorencdn.online:80/live/43663121/43491296/17866.ts
 nome: Principal (FHD)
 qualidade: FHD
+fonte: http://airloo.click:8880/20264972071740/185660543698/955728
+nome: Reserva 1 (FHD)
+qualidade: FHD
 fonte: http://dorencdn.online:80/live/43663121/43491296/17868.ts
-nome: Reserva 1 (HD)
+nome: Reserva 2 (HD)
+qualidade: HD
+fonte: http://airloo.click:8880/20264972071740/185660543698/955729
+nome: Reserva 3 (HD)
 qualidade: HD
 fonte: http://dorencdn.online:80/live/43663121/43491296/1107728.ts
-nome: Reserva 2 (4K)
+nome: Reserva 4 (4K)
 qualidade: 4K
 fonte: http://dorencdn.online:80/live/43663121/43491296/17870.ts
-nome: Reserva 3 (SD)
+nome: Reserva 5 (SD)
+qualidade: SD
+fonte: http://airloo.click:8880/20264972071740/185660543698/955730
+nome: Reserva 6 (SD)
 qualidade: SD
 fonte: http://dorencdn.online:80/live/43663121/43491296/113162.ts
-nome: Reserva 4 (FHD H.265)
+nome: Reserva 7 (FHD H.265)
 qualidade: FHD
 
 canal: Tooncast
@@ -1926,14 +1953,23 @@ categoria: Filmes e Séries
 fonte: http://dorencdn.online:80/live/43663121/43491296/18040.ts
 nome: Principal (FHD)
 qualidade: FHD
+fonte: http://airloo.click:8880/20264972071740/185660543698/955718
+nome: Reserva 1 (FHD)
+qualidade: FHD
 fonte: http://dorencdn.online:80/live/43663121/43491296/18041.ts
-nome: Reserva 1 (HD)
+nome: Reserva 2 (HD)
+qualidade: HD
+fonte: http://airloo.click:8880/20264972071740/185660543698/955719
+nome: Reserva 3 (HD)
 qualidade: HD
 fonte: http://dorencdn.online:80/live/43663121/43491296/18042.ts
-nome: Reserva 2 (SD)
+nome: Reserva 4 (SD)
+qualidade: SD
+fonte: http://airloo.click:8880/20264972071740/185660543698/955720
+nome: Reserva 5 (SD)
 qualidade: SD
 fonte: http://dorencdn.online:80/live/43663121/43491296/113157.ts
-nome: Reserva 3 (FHD H.265)
+nome: Reserva 6 (FHD H.265)
 qualidade: FHD
 
 canal: Universal Channel
@@ -2696,10 +2732,13 @@ qualidade: SD
 
 canal: TCM
 logo: https://i.ibb.co/D5JFc10/tcm.png
-categoria: Variedades
+categoria: Filmes e Séries
 fonte: http://dorencdn.online:80/live/43663121/43491296/1101749.ts
 nome: Principal (FHD)
 qualidade: FHD
+fonte: http://airloo.click:8880/20264972071740/185660543698/955724
+nome: Reserva 1 (HD)
+qualidade: HD
 
 canal: Globo
 logo: https://i.ibb.co/SwnJ2p9/SD.png
@@ -3951,3 +3990,1253 @@ qualidade: HD
 fonte: http://dorencdn.online:80/live/43663121/43491296/2299556.ts
 nome: Reserva 1 (SD)
 qualidade: SD
+
+canal: SONY MOVIES
+logo: https://7svoficial.com/canais/sonymovies.png
+categoria: Filmes e Séries
+fonte: http://airloo.click:8880/20264972071740/185660543698/955715
+nome: Principal (FHD)
+qualidade: FHD
+fonte: http://airloo.click:8880/20264972071740/185660543698/955716
+nome: Reserva 1 (HD)
+qualidade: HD
+fonte: http://airloo.click:8880/20264972071740/185660543698/955717
+nome: Reserva 2 (SD)
+qualidade: SD
+
+canal: ADULT SWIM
+logo: https://7svoficial.com/canais/adultswim.png
+categoria: Variedades
+fonte: http://airloo.click:8880/20264972071740/185660543698/955834
+nome: Principal (FHD)
+qualidade: FHD
+fonte: http://airloo.click:8880/20264972071740/185660543698/955835
+nome: Reserva 1 (HD)
+qualidade: HD
+fonte: http://airloo.click:8880/20264972071740/185660543698/955836
+nome: Reserva 2 (SD)
+qualidade: SD
+
+canal: TRIP BRASIL CHANNEL
+logo: https://7svoficial.com/canais/tbc.png
+categoria: Variedades
+fonte: http://airloo.click:8880/20264972071740/185660543698/955874
+nome: Principal (FHD)
+qualidade: FHD
+fonte: http://airloo.click:8880/20264972071740/185660543698/955875
+nome: Reserva 1 (HD)
+qualidade: HD
+fonte: http://airloo.click:8880/20264972071740/185660543698/955876
+nome: Reserva 2 (SD)
+qualidade: SD
+
+canal: TV5 MONDE
+logo: https://7svoficial.com/canais/tv5monde.png
+categoria: Variedades
+fonte: http://airloo.click:8880/20264972071740/185660543698/955883
+nome: Principal (FHD)
+qualidade: FHD
+fonte: http://airloo.click:8880/20264972071740/185660543698/955884
+nome: Reserva 1 (HD)
+qualidade: HD
+fonte: http://airloo.click:8880/20264972071740/185660543698/955885
+nome: Reserva 2 (SD)
+qualidade: SD
+
+canal: SABOR & ARTE
+logo: https://7svoficial.com/canais/sabor&arte.png
+categoria: Variedades
+fonte: http://airloo.click:8880/20264972071740/185660543698/955886
+nome: Principal (FHD)
+qualidade: FHD
+fonte: http://airloo.click:8880/20264972071740/185660543698/955887
+nome: Reserva 1 (HD)
+qualidade: HD
+fonte: http://airloo.click:8880/20264972071740/185660543698/955888
+nome: Reserva 2 (SD)
+qualidade: SD
+
+canal: ESPN
+logo: https://7svoficial.com/canais/espn.png
+categoria: Esportes
+fonte: http://airloo.click:8880/20264972071740/185660543698/955934
+nome: Principal (FHD)
+qualidade: FHD
+fonte: http://airloo.click:8880/20264972071740/185660543698/955935
+nome: Reserva 1 (HD)
+qualidade: HD
+fonte: http://airloo.click:8880/20264972071740/185660543698/955936
+nome: Reserva 2 (SD)
+qualidade: SD
+
+canal: ESPN 2
+logo: https://7svoficial.com/canais/espn2.png
+categoria: Esportes
+fonte: http://airloo.click:8880/20264972071740/185660543698/955937
+nome: Principal (FHD)
+qualidade: FHD
+fonte: http://airloo.click:8880/20264972071740/185660543698/955938
+nome: Reserva 1 (HD)
+qualidade: HD
+fonte: http://airloo.click:8880/20264972071740/185660543698/955939
+nome: Reserva 2 (SD)
+qualidade: SD
+
+canal: ESPN 3
+logo: https://7svoficial.com/canais/espn3.png
+categoria: Esportes
+fonte: http://airloo.click:8880/20264972071740/185660543698/955940
+nome: Principal (FHD)
+qualidade: FHD
+fonte: http://airloo.click:8880/20264972071740/185660543698/955941
+nome: Reserva 1 (HD)
+qualidade: HD
+fonte: http://airloo.click:8880/20264972071740/185660543698/955942
+nome: Reserva 2 (SD)
+qualidade: SD
+
+canal: ESPN 4
+logo: https://7svoficial.com/canais/espn4.png
+categoria: Esportes
+fonte: http://airloo.click:8880/20264972071740/185660543698/955943
+nome: Principal (FHD)
+qualidade: FHD
+fonte: http://airloo.click:8880/20264972071740/185660543698/955944
+nome: Reserva 1 (HD)
+qualidade: HD
+fonte: http://airloo.click:8880/20264972071740/185660543698/955945
+nome: Reserva 2 (SD)
+qualidade: SD
+
+canal: ESPN 5
+logo: https://7svoficial.com/canais/espn5.png
+categoria: Esportes
+fonte: http://airloo.click:8880/20264972071740/185660543698/955946
+nome: Principal (FHD)
+qualidade: FHD
+fonte: http://airloo.click:8880/20264972071740/185660543698/955947
+nome: Reserva 1 (HD)
+qualidade: HD
+fonte: http://airloo.click:8880/20264972071740/185660543698/955948
+nome: Reserva 2 (SD)
+qualidade: SD
+
+canal: ESPN 6
+logo: https://7svoficial.com/canais/espn6.png
+categoria: Esportes
+fonte: http://airloo.click:8880/20264972071740/185660543698/955949
+nome: Principal (FHD)
+qualidade: FHD
+fonte: http://airloo.click:8880/20264972071740/185660543698/955950
+nome: Reserva 1 (HD)
+qualidade: HD
+fonte: http://airloo.click:8880/20264972071740/185660543698/955951
+nome: Reserva 2 (SD)
+qualidade: SD
+
+canal: RECEITAS FAST
+logo: https://7svoficial.com/canais/globoplay.png
+categoria: Variedades
+fonte: http://airloo.click:8880/20264972071740/185660543698/956045
+nome: Principal (HD)
+qualidade: HD
+
+canal: MALHAÇÃO FAST
+logo: https://7svoficial.com/canais/globoplay.png
+categoria: Variedades
+fonte: http://airloo.click:8880/20264972071740/185660543698/956046
+nome: Principal (HD)
+qualidade: HD
+
+canal: D.P.A. FAST
+logo: https://7svoficial.com/canais/globoplay.png
+categoria: Variedades
+fonte: http://airloo.click:8880/20264972071740/185660543698/956047
+nome: Principal (HD)
+qualidade: HD
+
+canal: [24H] 3 PALAVRINHAS
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956314
+nome: Principal
+
+canal: [24H] CAVERNA DO DRAGÃO
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956315
+nome: Principal
+
+canal: [24H] AS MENINAS SUPERPODEROSAS
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956316
+nome: Principal
+
+canal: [24H] SNOOPY
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956317
+nome: Principal
+
+canal: [24H] DIGIMON
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956318
+nome: Principal
+
+canal: [24H] PATRULHA CANINA
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956319
+nome: Principal
+
+canal: [24H] BOKU NO HERO ACADEMIA
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956320
+nome: Principal
+
+canal: [24H] BATMAN: A SÉRIE ANIMADA
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956321
+nome: Principal
+
+canal: [24H] LIGA DA JUSTIÇA: SEM LIMITES
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956322
+nome: Principal
+
+canal: [24H] LIGA DA JUSTIÇA
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956323
+nome: Principal
+
+canal: [24H] SUPER CHOQUE
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956324
+nome: Principal
+
+canal: [24H] UMA FAMÍLIA DA PESADA
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956325
+nome: Principal
+
+canal: [24H] OS SIMPSONS
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956326
+nome: Principal
+
+canal: [24H] RICK E MORTY
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956327
+nome: Principal
+
+canal: [24H] BABY LOONEY TUNES
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956328
+nome: Principal
+
+canal: [24H] O INCRÍVEL MUNDO DE GUMBALL
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956329
+nome: Principal
+
+canal: [24H] HORA DE AVENTURA
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956330
+nome: Principal
+
+canal: [24H] HOMEM-ARANHA
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956331
+nome: Principal
+
+canal: [24H] HOMEM-ARANHA: ULTIMATE
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956332
+nome: Principal
+
+canal: [24H] HOMEM-ARANHA: AÇÃO SEM LIMITES
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956333
+nome: Principal
+
+canal: [24H] MANDA-CHUVA
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956334
+nome: Principal
+
+canal: [24H] ONE PUNCH-MAN
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956335
+nome: Principal
+
+canal: [24H] AS AVENTURAS DE JACKIE CHAN
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956336
+nome: Principal
+
+canal: [24H] A TURMA DO PATETA
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956337
+nome: Principal
+
+canal: [24H] TOM E JERRY
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956338
+nome: Principal
+
+canal: [24H] OS VINGADORES
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956339
+nome: Principal
+
+canal: [24H] OS CAVALEIROS DO ZODÍACO
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956340
+nome: Principal
+
+canal: [24H] WOLVERINE E OS X-MEN
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956341
+nome: Principal
+
+canal: [24H] X-MEN: EVOLUTION
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956342
+nome: Principal
+
+canal: [24H] HOMEM DE FERRO
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956343
+nome: Principal
+
+canal: [24H] IRON MAN
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956344
+nome: Principal
+
+canal: [24H] TRÊS ESPIÃS DEMAIS
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956345
+nome: Principal
+
+canal: [24H] BOB ESPONJA
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956346
+nome: Principal
+
+canal: [24H] O MÁSKARA
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956347
+nome: Principal
+
+canal: [24H] DEATH NOTE
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956348
+nome: Principal
+
+canal: [24H] HE-MAN
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956349
+nome: Principal
+
+canal: [24H] KND: A TURMA DO BAIRRO
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956350
+nome: Principal
+
+canal: [24H] LOONEY TUNES
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956351
+nome: Principal
+
+canal: [24H] PAPA-LÉGUAS
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956352
+nome: Principal
+
+canal: [24H] GAGUINHO E PATOLINO
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956353
+nome: Principal
+
+canal: [24H] PIU-PIU E FRAJOLA
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956354
+nome: Principal
+
+canal: [24H] PICA-PAU
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956355
+nome: Principal
+
+canal: [24H] SCOOBY-DOO
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956356
+nome: Principal
+
+canal: [24H] THUNDERCATS
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956357
+nome: Principal
+
+canal: [24H] AMERICAN DAD!
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956358
+nome: Principal
+
+canal: [24H] APENAS UM SHOW
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956359
+nome: Principal
+
+canal: [24H] BABY SHARK
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956360
+nome: Principal
+
+canal: [24H] BEYBLADE
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956361
+nome: Principal
+
+canal: [24H] BLAZE E OS MONSTER MACHINES
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956362
+nome: Principal
+
+canal: [24H] BOB ZOOM
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956363
+nome: Principal
+
+canal: [24H] CORRIDA MALUCA
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956364
+nome: Principal
+
+canal: [24H] DESENHOS BÍBLICOS
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956365
+nome: Principal
+
+canal: [24H] DORA E SEUS AMIGOS
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956366
+nome: Principal
+
+canal: [24H] DRAGON BALL
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956367
+nome: Principal
+
+canal: [24H] DRAGON BALL Z
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956368
+nome: Principal
+
+canal: [24H] DRAGON BALL KAI
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956369
+nome: Principal
+
+canal: [24H] DRAGON BALL SUPER
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956370
+nome: Principal
+
+canal: [24H] FUTURAMA
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956371
+nome: Principal
+
+canal: [24H] GALINHA PINTADINHA
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956372
+nome: Principal
+
+canal: [24H] MASHA E O URSO
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956373
+nome: Principal
+
+canal: [24H] MR. BEAN
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956374
+nome: Principal
+fonte: http://airloo.click:8880/20264972071740/185660543698/956408
+nome: Reserva 1
+
+canal: [24H] MUNDO BITA
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956375
+nome: Principal
+
+canal: [24H] NARUTO
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956376
+nome: Principal
+
+canal: [24H] O NOVO PICA-PAU
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956377
+nome: Principal
+
+canal: [24H] ONE PIECE
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956378
+nome: Principal
+
+canal: [24H] OS FLINTSTONES
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956379
+nome: Principal
+
+canal: [24H] OS JETSONS
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956380
+nome: Principal
+
+canal: [24H] OS JOVENS TITÃS
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956381
+nome: Principal
+
+canal: [24H] PATATI PATATÁ
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956382
+nome: Principal
+
+canal: [24H] PEPPA PIG
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956383
+nome: Principal
+
+canal: [24H] POKÉMON
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956384
+nome: Principal
+
+canal: [24H] SANTIAGO DOS MARES
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956385
+nome: Principal
+
+canal: [24H] SONIC THE HEDGEHOG
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956386
+nome: Principal
+
+canal: [24H] YIN YANG YO!
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956387
+nome: Principal
+
+canal: [24H] AEROPORTO MIAMI
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956388
+nome: Principal
+
+canal: [24H] AEROPORTO: ÁREA RESTRITA
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956389
+nome: Principal
+
+canal: [24H] OPERAÇÃO FRONTEIRA: BRASIL
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956390
+nome: Principal
+
+canal: [24H] QUILOS MORTAIS
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956391
+nome: Principal
+
+canal: [24H] BODYCAM
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956392
+nome: Principal
+
+canal: [24H] A GRANDE FAMÍLIA DO ALASCA
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956393
+nome: Principal
+
+canal: [24H] AS PIORES PRISÕES DO MUNDO
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956394
+nome: Principal
+
+canal: [24H] O MISTÉRIO DO TRIÂNGULO DAS BERMUDAS
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956395
+nome: Principal
+
+canal: [24H] CONSTRUÇÕES NO ALASCA
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956396
+nome: Principal
+
+canal: [24H] VIDA REMOTA
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956397
+nome: Principal
+
+canal: [24H] LARGADOS E PELADOS
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956398
+nome: Principal
+
+canal: [24H] LARGADOS E PELADOS: LATINOS
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956399
+nome: Principal
+
+canal: A PATROA E AS CRIANÇAS
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956400
+nome: Principal
+
+canal: [24H] TODO MUNDO ODEIA O CHRIS
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956401
+nome: Principal
+
+canal: [24H] THE BIG BANG THEORY
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956402
+nome: Principal
+
+canal: [24H] DOIS HOMENS E MEIO
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956403
+nome: Principal
+
+canal: [24H] SMALLVILLE
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956404
+nome: Principal
+
+canal: [24H] UM MALUCO NO PEDAÇO
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956405
+nome: Principal
+
+canal: O ETEIMOSO
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956406
+nome: Principal
+
+canal: [24H] FAMÍLIA DINOSSAUROS
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956409
+nome: Principal
+
+canal: [24H] ALIENÍGENAS DO PASSADO
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956410
+nome: Principal
+
+canal: [24H] LARGADOS E PELADOS: A TRIBO
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956411
+nome: Principal
+
+canal: [24H] FEBRE DO OURO
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956412
+nome: Principal
+
+canal: [24H] FRIENDS
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/956413
+nome: Principal
+
+canal: [24H] CHAVES
+logo: https://7svoficial.com/canais/24h.png
+categoria: 24 Horas
+fonte: http://airloo.click:8880/20264972071740/185660543698/1493779
+nome: Principal
+
+canal: PLAYBOY
+logo: https://7svoficial.com/canais/playboytv.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955601
+nome: Principal (HD)
+qualidade: HD
+fonte: http://airloo.click:8880/20264972071740/185660543698/955602
+nome: Reserva 1 (SD)
+qualidade: SD
+
+canal: SEXTREME
+logo: https://7svoficial.com/canais/sextreme.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955603
+nome: Principal (HD)
+qualidade: HD
+fonte: http://airloo.click:8880/20264972071740/185660543698/955604
+nome: Reserva 1 (SD)
+qualidade: SD
+
+canal: SEXY HOT
+logo: https://7svoficial.com/canais/sexyhot.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955605
+nome: Principal (HD)
+qualidade: HD
+fonte: http://airloo.click:8880/20264972071740/185660543698/955606
+nome: Reserva 1 (SD)
+qualidade: SD
+
+canal: VENUS
+logo: https://7svoficial.com/canais/venus.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955607
+nome: Principal (HD)
+qualidade: HD
+fonte: http://airloo.click:8880/20264972071740/185660543698/955608
+nome: Reserva 1 (SD)
+qualidade: SD
+
+canal: [+18] ADULTO 01
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955609
+nome: Principal
+
+canal: [+18] ADULTO 02
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955610
+nome: Principal
+
+canal: [+18] ADULTO 03
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955611
+nome: Principal
+
+canal: [+18] ADULTO 04
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955612
+nome: Principal
+
+canal: [+18] ADULTO 05
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955613
+nome: Principal
+
+canal: [+18] ADULTO 06
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955614
+nome: Principal
+
+canal: [+18] ADULTO 07
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955615
+nome: Principal
+
+canal: [+18] ADULTO 08
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955616
+nome: Principal
+
+canal: [+18] ADULTO 09
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955617
+nome: Principal
+
+canal: [+18] ADULTO 10
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955618
+nome: Principal
+
+canal: [+18] ADULTO 11
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955619
+nome: Principal
+
+canal: [+18] ADULTO 12
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955620
+nome: Principal
+
+canal: [+18] ADULTO 13
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955621
+nome: Principal
+
+canal: [+18] ADULTO 14
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955622
+nome: Principal
+
+canal: [+18] ADULTO 15
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955623
+nome: Principal
+
+canal: [+18] ADULTO 16
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955624
+nome: Principal
+
+canal: [+18] ADULTO 17
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955625
+nome: Principal
+
+canal: [+18] ADULTO 18
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955626
+nome: Principal
+
+canal: [+18] ADULTO 19
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955627
+nome: Principal
+
+canal: [+18] ADULTO 20
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955628
+nome: Principal
+
+canal: [+18] ADULTO 21
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955629
+nome: Principal
+
+canal: [+18] ADULTO 22
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955630
+nome: Principal
+
+canal: [+18] ADULTO 23
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955631
+nome: Principal
+
+canal: [+18] ADULTO 24
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955632
+nome: Principal
+
+canal: [+18] ADULTO 25
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955633
+nome: Principal
+
+canal: [+18] ADULTO 26
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955634
+nome: Principal
+
+canal: [+18] ADULTO 27
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955635
+nome: Principal
+
+canal: [+18] ADULTO 28
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955636
+nome: Principal
+
+canal: [+18] ADULTO 29
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955637
+nome: Principal
+
+canal: [+18] ADULTO 30
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955638
+nome: Principal
+
+canal: [+18] ADULTO 31
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955639
+nome: Principal
+
+canal: [+18] ADULTO 32
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955640
+nome: Principal
+
+canal: [+18] ADULTO 33
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955641
+nome: Principal
+
+canal: [+18] ADULTO 34
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955642
+nome: Principal
+
+canal: [+18] ADULTO 35
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955643
+nome: Principal
+
+canal: [+18] ADULTO 36
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955644
+nome: Principal
+
+canal: [+18] ADULTO 37
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955645
+nome: Principal
+
+canal: [+18] ADULTO 38
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955646
+nome: Principal
+
+canal: [+18] ADULTO 39
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955647
+nome: Principal
+
+canal: [+18] ADULTO 40
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955648
+nome: Principal
+
+canal: [+18] ADULTO 41
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955649
+nome: Principal
+
+canal: [+18] ADULTO 42
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955650
+nome: Principal
+
+canal: [+18] ADULTO 43
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955651
+nome: Principal
+
+canal: [+18] ADULTO 44
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955652
+nome: Principal
+
+canal: [+18] ADULTO 45
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955653
+nome: Principal
+
+canal: [+18] ADULTO 46
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955654
+nome: Principal
+
+canal: [+18] ADULTO 47
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955655
+nome: Principal
+
+canal: [+18] ADULTO 48
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955656
+nome: Principal
+
+canal: [+18] ADULTO 49
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955657
+nome: Principal
+
+canal: [+18] ADULTO 50
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955658
+nome: Principal
+
+canal: [+18] ADULTO 51
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955659
+nome: Principal
+
+canal: [+18] ADULTO 52
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955660
+nome: Principal
+
+canal: [+18] ADULTO 53
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955661
+nome: Principal
+
+canal: [+18] ADULTO 54
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955662
+nome: Principal
+
+canal: [+18] ADULTO 55
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955663
+nome: Principal
+
+canal: [+18] ADULTO 56
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955664
+nome: Principal
+
+canal: [+18] ADULTO 57
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955665
+nome: Principal
+
+canal: [+18] ADULTO 58
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955666
+nome: Principal
+
+canal: [+18] ADULTO 59
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955667
+nome: Principal
+
+canal: [+18] ADULTO 60
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955668
+nome: Principal
+
+canal: [+18] ADULTO 61
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955669
+nome: Principal
+
+canal: [+18] ADULTO 62
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955670
+nome: Principal
+
+canal: [+18] ADULTO 63
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955671
+nome: Principal
+
+canal: [+18] ADULTO 64
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955672
+nome: Principal
+
+canal: [+18] ADULTO 65
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955673
+nome: Principal
+
+canal: [+18] ADULTO 66
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955674
+nome: Principal
+
+canal: [+18] ADULTO 67
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955675
+nome: Principal
+
+canal: [+18] ADULTO 68
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955676
+nome: Principal
+
+canal: [+18] ADULTO 69
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955677
+nome: Principal
+
+canal: [+18] ADULTO 70
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955678
+nome: Principal
+
+canal: [+18] ADULTO 71
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955679
+nome: Principal
+
+canal: [+18] ADULTO 72
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955680
+nome: Principal
+
+canal: [+18] ADULTO 73
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955681
+nome: Principal
+
+canal: [+18] ADULTO 74
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955682
+nome: Principal
+
+canal: [+18] ADULTO 75
+logo: https://7svoficial.com/canais/adulto.png
+categoria: Adulto
+fonte: http://airloo.click:8880/20264972071740/185660543698/955683
+nome: Principal

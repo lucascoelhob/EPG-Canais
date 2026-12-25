@@ -1631,10 +1631,11 @@ guiadetv	band tv campinas	bandcampinas.br
 guiadetv	band tv rj	band.br
 guiadetv	band rj	band.br
 guiadetv	band tv rs	bandrs.br
-guiadetv	band tv goiania	band.br
 guiadetv	band goiania	band.br
-guiadetv	band tv minas	band.br
+guiadetv	band tv goiania	band.br
 guiadetv	band minas	band.br
+guiadetv	band tv minas	band.br
 guiadetv	band tv parana	bandparana.br
 guiadetv	canal woohoo	woohoo.br
 guiadetv	record tv belem	recordtvbelem.br
+guiadetv	tv5 monde	tv5monde.br
