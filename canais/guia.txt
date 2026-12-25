@@ -1,0 +1,658 @@
+guiadetv	a e	ae.br
+guiadetv	adult swim	adultswim.br
+guiadetv	adult swim hd	adultswim.br
+guiadetv	adultswim	adultswim.br
+guiadetv	ae	ae.br
+guiadetv	agro	agroplus.br
+guiadetv	agroplus	agroplus.br
+guiadetv	amc	amc.br
+guiadetv	amc series	amcseries.br
+guiadetv	amcseries	amcseries.br
+guiadetv	animal planet	animalplanet.br
+guiadetv	animal planet brasil	animalplanet.br
+guiadetv	animalplanet	animalplanet.br
+guiadetv	aparecida	tvaparecida.br
+guiadetv	arte 1	arte1.br
+guiadetv	arte1	arte1.br
+guiadetv	axn	axn.br
+guiadetv	axn brazil	axn.br
+guiadetv	band	band.br
+guiadetv	band campinas	bandcampinas.br
+guiadetv	band curitiba	bandcuritiba.br
+guiadetv	band hd	band.br
+guiadetv	band minas bh	bandminasbh.br
+guiadetv	band news	bandnews.br
+guiadetv	band news hd	bandnews.br
+guiadetv	band paulista	bandpaulista.br
+guiadetv	band rio	bandrio.br
+guiadetv	band rio interior	bandriointerior.br
+guiadetv	band rs	bandrs.br
+guiadetv	band sao paulo	band.br
+guiadetv	band sp	band.br
+guiadetv	band triangulo	bandtriangulo.br
+guiadetv	band vale	bandvale.br
+guiadetv	bandcampinas	bandcampinas.br
+guiadetv	bandcuritiba	bandcuritiba.br
+guiadetv	bandminasbh	bandminasbh.br
+guiadetv	bandnews	bandnews.br
+guiadetv	bandnews tv	bandnews.br
+guiadetv	bandpaulista	bandpaulista.br
+guiadetv	bandrio	bandrio.br
+guiadetv	bandriointerior	bandriointerior.br
+guiadetv	bandrs	bandrs.br
+guiadetv	bandsports	bandsports.br
+guiadetv	bandtriangulo	bandtriangulo.br
+guiadetv	bandvale	bandvale.br
+guiadetv	bbc world	bbcworldnews.br
+guiadetv	bbc world news	bbcworldnews.br
+guiadetv	bbcworldnews	bbcworldnews.br
+guiadetv	bis	bis.br
+guiadetv	bloomberg	bloomberg.br
+guiadetv	bloomberg brasil	bloomberg.br
+guiadetv	bm c	bmc.br
+guiadetv	bmc	bmc.br
+guiadetv	box kids	boxkidstv.br
+guiadetv	boxkidstv	boxkidstv.br
+guiadetv	c3 tv	c3tv.br
+guiadetv	c3tv	c3tv.br
+guiadetv	canal brasil	canalbrasil.br
+guiadetv	canal do criador	canaldocriador.br
+guiadetv	canal futura	futura.br
+guiadetv	canal rural	canalrural.br
+guiadetv	canalbrasil	canalbrasil.br
+guiadetv	canaldocriador	canaldocriador.br
+guiadetv	canaloff	canaloff.br
+guiadetv	canalrural	canalrural.br
+guiadetv	canaluol	canaluol.br
+guiadetv	cancao nova	tvcancaonova.br
+guiadetv	caras tv	carastv.br
+guiadetv	carastv	carastv.br
+guiadetv	cartoon network	cartoonnetwork.br
+guiadetv	cartoonito	cartoonito.br
+guiadetv	cartoonnetwork	cartoonnetwork.br
+guiadetv	caze tv	cazetv.br
+guiadetv	cazetv	cazetv.br
+guiadetv	chef tv	cheftv.br
+guiadetv	cheftv	cheftv.br
+guiadetv	cinemax	cinemax.br
+guiadetv	cinemax brasil	cinemax.br
+guiadetv	cnn	cnnbrasil.br
+guiadetv	cnn br	cnnbrasil.br
+guiadetv	cnn brasil	cnnbrasil.br
+guiadetv	cnn brasil hd	cnnbrasil.br
+guiadetv	cnn brasil money	cnnbrasilmoney.br
+guiadetv	cnn money	cnnbrasilmoney.br
+guiadetv	cnnbrasil	cnnbrasil.br
+guiadetv	cnnbrasilmoney	cnnbrasilmoney.br
+guiadetv	cnni	cnni.br
+guiadetv	cnt	cnt.br
+guiadetv	combate	combate.br
+guiadetv	cultura	tvcultura.br
+guiadetv	cultura hd	tvcultura.br
+guiadetv	curta	curta.br
+guiadetv	discovery	discoverychannel.br
+guiadetv	discovery channel	discoverychannel.br
+guiadetv	discovery h h	discoveryhomehealth.br
+guiadetv	discovery hd	discoverychannel.br
+guiadetv	discovery home health	discoveryhomehealth.br
+guiadetv	discovery id	discoveryid.br
+guiadetv	discovery kids	discoverykids.br
+guiadetv	discovery science	discoveryscience.br
+guiadetv	discovery theater	discoverytheater.br
+guiadetv	discovery tlc	tlc.br
+guiadetv	discovery turbo	discoveryturbo.br
+guiadetv	discovery world	discoveryworld.br
+guiadetv	discoverychannel	discoverychannel.br
+guiadetv	discoveryhomehealth	discoveryhomehealth.br
+guiadetv	discoveryid	discoveryid.br
+guiadetv	discoverykids	discoverykids.br
+guiadetv	discoveryscience	discoveryscience.br
+guiadetv	discoverytheater	discoverytheater.br
+guiadetv	discoveryturbo	discoveryturbo.br
+guiadetv	discoveryworld	discoveryworld.br
+guiadetv	dog tv	dogtv.br
+guiadetv	dogtv	dogtv.br
+guiadetv	dreamworks	dreamworks.br
+guiadetv	dumdum	dumdum.br
+guiadetv	dw	dwtv.br
+guiadetv	dwtv	dwtv.br
+guiadetv	e	eentertainmenttelevision.br
+guiadetv	e entertainment television	eentertainmenttelevision.br
+guiadetv	e hd	eentertainmenttelevision.br
+guiadetv	eentertainmenttelevision	eentertainmenttelevision.br
+guiadetv	eptv campinas	eptvcampinaseregiao.br
+guiadetv	eptv campinas e regiao	eptvcampinaseregiao.br
+guiadetv	eptv central sao carlos	eptvsaocarloseararaquara.br
+guiadetv	eptv ribeirao	eptvribeiraopretoeregiao.br
+guiadetv	eptv ribeirao preto	eptvribeiraopretoeregiao.br
+guiadetv	eptv ribeirao preto e regiao	eptvribeiraopretoeregiao.br
+guiadetv	eptv sao carlos	eptvsaocarloseararaquara.br
+guiadetv	eptv sao carlos e araraquara	eptvsaocarloseararaquara.br
+guiadetv	eptv sul de minas	eptvsuldeminas.br
+guiadetv	eptvcampinaseregiao	eptvcampinaseregiao.br
+guiadetv	eptvribeiraopretoeregiao	eptvribeiraopretoeregiao.br
+guiadetv	eptvsaocarloseararaquara	eptvsaocarloseararaquara.br
+guiadetv	eptvsuldeminas	eptvsuldeminas.br
+guiadetv	espn	espn.br
+guiadetv	espn 2	espn2.br
+guiadetv	espn 3	espn3.br
+guiadetv	espn 3 brasil	espn3.br
+guiadetv	espn 4	espn4.br
+guiadetv	espn 4 brasil	espn4.br
+guiadetv	espn 5	espn5.br
+guiadetv	espn 6	espn6.br
+guiadetv	espn brasil	espn.br
+guiadetv	espn2	espn2.br
+guiadetv	espn3	espn3.br
+guiadetv	espn4	espn4.br
+guiadetv	espn5	espn5.br
+guiadetv	espn6	espn6.br
+guiadetv	eurochannel	eurochannel.br
+guiadetv	fashiontv	fashiontv.br
+guiadetv	film arts	filmarts.br
+guiadetv	filmarts	filmarts.br
+guiadetv	fish tv	fishtv.br
+guiadetv	fishtv	fishtv.br
+guiadetv	food network	foodnetwork.br
+guiadetv	foodnetwork	foodnetwork.br
+guiadetv	fox news	foxnews.br
+guiadetv	foxnews	foxnews.br
+guiadetv	france 24	france24.br
+guiadetv	france24	france24.br
+guiadetv	futura	futura.br
+guiadetv	futura hd	futura.br
+guiadetv	gazeta	tvgazeta.br
+guiadetv	gazeta hd	tvgazeta.br
+guiadetv	ge	getv.br
+guiadetv	ge fast	getv.br
+guiadetv	ge tv	getv.br
+guiadetv	getv	getv.br
+guiadetv	globo belo horizonte	tvglobominas.br
+guiadetv	globo brasilia	tvglobobrasilia.br
+guiadetv	globo df	tvglobobrasilia.br
+guiadetv	globo eptv campinas	eptvcampinaseregiao.br
+guiadetv	globo esporte fast	getv.br
+guiadetv	globo esporte tv	getv.br
+guiadetv	globo guarapuava	globorpctvguarapuava.br
+guiadetv	globo inter tv dos vales	intertvdosvales.br
+guiadetv	globo liberal belem	globotvliberalbelem.br
+guiadetv	globo mg	tvglobominas.br
+guiadetv	globo minas	tvglobominas.br
+guiadetv	globo news	globonews.br
+guiadetv	globo nordeste	tvglobonordeste.br
+guiadetv	globo pe	tvglobonordeste.br
+guiadetv	globo recife	tvglobonordeste.br
+guiadetv	globo rio	tvgloboriodejaneiro.br
+guiadetv	globo rio de janeiro	tvgloboriodejaneiro.br
+guiadetv	globo rj	tvgloboriodejaneiro.br
+guiadetv	globo rpc	rpctv.br
+guiadetv	globo rpc tv guarapuava	globorpctvguarapuava.br
+guiadetv	globo sp	tvglobosaopaulo.br
+guiadetv	globo tv gazete vitoria	globotvgazetevitoria.br
+guiadetv	globo tv liberal belem	globotvliberalbelem.br
+guiadetv	globo tv vanguarda s j dos campos	tvvanguarda.br
+guiadetv	globonews	globonews.br
+guiadetv	globonews hd	globonews.br
+guiadetv	globoplay novelas	globoplaynovelas.br
+guiadetv	globoplaynovelas	globoplaynovelas.br
+guiadetv	globorpctvguarapuava	globorpctvguarapuava.br
+guiadetv	globotvgazetevitoria	globotvgazetevitoria.br
+guiadetv	globotvliberalbelem	globotvliberalbelem.br
+guiadetv	gloob	gloob.br
+guiadetv	gloobinho	gloobinho.br
+guiadetv	gnt	gnt.br
+guiadetv	hbo	hbo.br
+guiadetv	hbo 2 brasil	hbo2.br
+guiadetv	hbo brasil	hbo.br
+guiadetv	hbo family	hbofamily.br
+guiadetv	hbo family brasil	hbofamily.br
+guiadetv	hbo mundi	hbomundi.br
+guiadetv	hbo plus	hboplus.br
+guiadetv	hbo pop	hbopop.br
+guiadetv	hbo pop brasil	hbopop.br
+guiadetv	hbo signature	hbosignature.br
+guiadetv	hbo xtreme	hboxtreme.br
+guiadetv	hbo2	hbo2.br
+guiadetv	hbofamily	hbofamily.br
+guiadetv	hbomundi	hbomundi.br
+guiadetv	hboplus	hboplus.br
+guiadetv	hbopop	hbopop.br
+guiadetv	hbosignature	hbosignature.br
+guiadetv	hboxtreme	hboxtreme.br
+guiadetv	hgtv	hgtv.br
+guiadetv	history	history.br
+guiadetv	history 2	history2.br
+guiadetv	history brasil	history.br
+guiadetv	history channel	history.br
+guiadetv	history2	history2.br
+guiadetv	home health	discoveryhomehealth.br
+guiadetv	id	discoveryid.br
+guiadetv	id hd	discoveryid.br
+guiadetv	in channel app disney	inchannelappdisneyplus.br
+guiadetv	inchannelappdisneyplus	inchannelappdisneyplus.br
+guiadetv	inter tv alto litoral globo	intertvaltolitoral.br
+guiadetv	inter tv dos vales	intertvdosvales.br
+guiadetv	inter tv grande minas	intertvgrandeminas.br
+guiadetv	inter tv planicie tv globo	intertvplanicietvglobo.br
+guiadetv	intertvaltolitoral	intertvaltolitoral.br
+guiadetv	intertvdosvales	intertvdosvales.br
+guiadetv	intertvgrandeminas	intertvgrandeminas.br
+guiadetv	intertvplanicietvglobo	intertvplanicietvglobo.br
+guiadetv	investigation discovery	discoveryid.br
+guiadetv	jovem pan news	jovempannews.br
+guiadetv	jovempannews	jovempannews.br
+guiadetv	lifetime	lifetime.br
+guiadetv	lmc	lmcplus.br
+guiadetv	lmcplus	lmcplus.br
+guiadetv	markket	markket.br
+guiadetv	megapix	megapix.br
+guiadetv	modo viagem	modoviagem.br
+guiadetv	modoviagem	modoviagem.br
+guiadetv	multishow	multishow.br
+guiadetv	music box	musicboxbrazil.br
+guiadetv	music box brazil	musicboxbrazil.br
+guiadetv	musicboxbrazil	musicboxbrazil.br
+guiadetv	ndtv	ndtv.br
+guiadetv	nhk	nhk.br
+guiadetv	novo tempo	novotempo.br
+guiadetv	novotempo	novotempo.br
+guiadetv	nsc tv blumenau tv globo	nsctvblumenau.br
+guiadetv	nsc tv centro oeste tv globo	nsctvcentrooeste.br
+guiadetv	nsc tv chapeco	nsctvchapeco.br
+guiadetv	nsc tv chapeco tv globo	nsctvchapeco.br
+guiadetv	nsc tv criciuma	nsctvcriciuma.br
+guiadetv	nsc tv criciuma tv globo	nsctvcriciuma.br
+guiadetv	nsc tv florianopolis	nsctvflorianopolis.br
+guiadetv	nsc tv florianopolis tv globo	nsctvflorianopolis.br
+guiadetv	nsc tv joinville tv globo	nsctvjoinville.br
+guiadetv	nsctvblumenau	nsctvblumenau.br
+guiadetv	nsctvcentrooeste	nsctvcentrooeste.br
+guiadetv	nsctvchapeco	nsctvchapeco.br
+guiadetv	nsctvcriciuma	nsctvcriciuma.br
+guiadetv	nsctvflorianopolis	nsctvflorianopolis.br
+guiadetv	nsctvjoinville	nsctvjoinville.br
+guiadetv	nsports	nsports.br
+guiadetv	off	canaloff.br
+guiadetv	play tv	playtv.br
+guiadetv	playtv	playtv.br
+guiadetv	polishop	polishop.br
+guiadetv	premiere	premiere.br
+guiadetv	premiere 2	premiere2.br
+guiadetv	premiere 3	premiere3.br
+guiadetv	premiere 4	premiere4.br
+guiadetv	premiere 5	premiere5.br
+guiadetv	premiere 6	premiere6.br
+guiadetv	premiere 7	premiere7.br
+guiadetv	premiere 8	premiere8.br
+guiadetv	premiere 9	premiere9.br
+guiadetv	premiere2	premiere2.br
+guiadetv	premiere3	premiere3.br
+guiadetv	premiere4	premiere4.br
+guiadetv	premiere5	premiere5.br
+guiadetv	premiere6	premiere6.br
+guiadetv	premiere7	premiere7.br
+guiadetv	premiere8	premiere8.br
+guiadetv	premiere9	premiere9.br
+guiadetv	prime box	primeboxbrazil.br
+guiadetv	prime box brazil	primeboxbrazil.br
+guiadetv	primeboxbrazil	primeboxbrazil.br
+guiadetv	racerbrasil	racerbrasil.br
+guiadetv	rai italia	raiitalia.br
+guiadetv	raiitalia	raiitalia.br
+guiadetv	rb news	rbnews.br
+guiadetv	rbi	rbitv.br
+guiadetv	rbitv	rbitv.br
+guiadetv	rbnews	rbnews.br
+guiadetv	rbs tv	rbstv.br
+guiadetv	rbs tv bage globo	rbstvbageglobo.br
+guiadetv	rbs tv erechim tv globo	rbstverechimtvglobo.br
+guiadetv	rbs tv pelotas tv globo	rbstvpelotas.br
+guiadetv	rbs tv santa rosa tv globo	rbstvsantarosatvglobo.br
+guiadetv	rbstv	rbstv.br
+guiadetv	rbstvbageglobo	rbstvbageglobo.br
+guiadetv	rbstverechimtvglobo	rbstverechimtvglobo.br
+guiadetv	rbstvpelotas	rbstvpelotas.br
+guiadetv	rbstvsantarosatvglobo	rbstvsantarosatvglobo.br
+guiadetv	rbtv	rbtv.br
+guiadetv	record	record.br
+guiadetv	record interior	recordinterior.br
+guiadetv	record litoral	recordlitoral.br
+guiadetv	record minas	recordtvminas.br
+guiadetv	record news	recordnews.br
+guiadetv	record paulista	recordtvpaulista.br
+guiadetv	record ric tv oeste	recordrictvoeste.br
+guiadetv	record rio	recordtvrio.br
+guiadetv	record rio grande do sul	recordrs.br
+guiadetv	record rj	recordtvrio.br
+guiadetv	record rs	recordrs.br
+guiadetv	record tv minas bh	recordtvminas.br
+guiadetv	record tv rio preto	recordtvriopreto.br
+guiadetv	recordinterior	recordinterior.br
+guiadetv	recordlitoral	recordlitoral.br
+guiadetv	recordnews	recordnews.br
+guiadetv	recordrictvoeste	recordrictvoeste.br
+guiadetv	recordrs	recordrs.br
+guiadetv	recordtv	record.br
+guiadetv	recordtv minas	recordtvminas.br
+guiadetv	recordtv rio	recordtvrio.br
+guiadetv	recordtv rio de janeiro	recordtvrio.br
+guiadetv	recordtv rs	recordrs.br
+guiadetv	recordtvminas	recordtvminas.br
+guiadetv	recordtvpaulista	recordtvpaulista.br
+guiadetv	recordtvrio	recordtvrio.br
+guiadetv	recordtvriopreto	recordtvriopreto.br
+guiadetv	rede amazonica	redeamazonica.br
+guiadetv	rede brasil	redebrasil.br
+guiadetv	rede globo sao paulo	tvglobosaopaulo.br
+guiadetv	rede globo sp	tvglobosaopaulo.br
+guiadetv	rede internacional de televisao	rittv.br
+guiadetv	rede massa	redemassa.br
+guiadetv	rede massa sbt	redemassasbt.br
+guiadetv	rede record	record.br
+guiadetv	rede record rio grande do sul	recordrs.br
+guiadetv	rede seculo 21	redeseculo21.br
+guiadetv	rede sim	redesim.br
+guiadetv	rede tv	redetv.br
+guiadetv	rede tv es	redetves.br
+guiadetv	rede tv hd	redetv.br
+guiadetv	rede vida	redevida.br
+guiadetv	redeamazonica	redeamazonica.br
+guiadetv	redebrasil	redebrasil.br
+guiadetv	redemassa	redemassa.br
+guiadetv	redemassasbt	redemassasbt.br
+guiadetv	redeseculo21	redeseculo21.br
+guiadetv	redesim	redesim.br
+guiadetv	redetv	redetv.br
+guiadetv	redetv hd	redetv.br
+guiadetv	redetves	redetves.br
+guiadetv	redevida	redevida.br
+guiadetv	ric tv	rictv.br
+guiadetv	ric tv maringa	rictvmaringa.br
+guiadetv	rictv	rictv.br
+guiadetv	rictvmaringa	rictvmaringa.br
+guiadetv	rit	rittv.br
+guiadetv	rittv	rittv.br
+guiadetv	rpc foz do iguacu tv globo	rpctvfozdoiguacu.br
+guiadetv	rpc guarapuava	globorpctvguarapuava.br
+guiadetv	rpc guarapuava tv globo	globorpctvguarapuava.br
+guiadetv	rpc maringa	rpctvmaringa.br
+guiadetv	rpc paranavai	rpctvparanavai.br
+guiadetv	rpc tv foz do iguacu	rpctvfozdoiguacu.br
+guiadetv	rpc tv maringa	rpctvmaringa.br
+guiadetv	rpc tv paranavai	rpctvparanavai.br
+guiadetv	rpctv	rpctv.br
+guiadetv	rpctvfozdoiguacu	rpctvfozdoiguacu.br
+guiadetv	rpctvmaringa	rpctvmaringa.br
+guiadetv	rpctvparanavai	rpctvparanavai.br
+guiadetv	sabor arte	saborarte.br
+guiadetv	saborarte	saborarte.br
+guiadetv	sbt	sbtnacional.br
+guiadetv	sbt brasil	sbtnacional.br
+guiadetv	sbt central	sbtcentral.br
+guiadetv	sbt hd	sbtnacional.br
+guiadetv	sbt interior	sbtinterior.br
+guiadetv	sbt news	sbtnews.br
+guiadetv	sbt news hd	sbtnews.br
+guiadetv	sbt nova friburgo	sbtnovafriburgo.br
+guiadetv	sbt rede massa tv naipi	sbtredemassatvnaipi.br
+guiadetv	sbt ribeirao	sbtribeirao.br
+guiadetv	sbt rio	sbtrio.br
+guiadetv	sbt rs	sbtrs.br
+guiadetv	sbt sp	sbtnacional.br
+guiadetv	sbtcentral	sbtcentral.br
+guiadetv	sbtinterior	sbtinterior.br
+guiadetv	sbtnacional	sbtnacional.br
+guiadetv	sbtnews	sbtnews.br
+guiadetv	sbtnovafriburgo	sbtnovafriburgo.br
+guiadetv	sbtredemassatvnaipi	sbtredemassatvnaipi.br
+guiadetv	sbtribeirao	sbtribeirao.br
+guiadetv	sbtrio	sbtrio.br
+guiadetv	sbtrs	sbtrs.br
+guiadetv	sbtsinop	sbtsinop.br
+guiadetv	scc sbt	sccsbt.br
+guiadetv	sccsbt	sccsbt.br
+guiadetv	sic internacional	sicinternacional.br
+guiadetv	sic international	sicinternacional.br
+guiadetv	sicinternacional	sicinternacional.br
+guiadetv	sony	sonychannel.br
+guiadetv	sony channel	sonychannel.br
+guiadetv	sony movies	sonymovies.br
+guiadetv	sony movies brazil	sonymovies.br
+guiadetv	sonychannel	sonychannel.br
+guiadetv	sonymovies	sonymovies.br
+guiadetv	space	space.br
+guiadetv	sportv	sportv.br
+guiadetv	sportv 2	sportv2.br
+guiadetv	sportv 3	sportv3.br
+guiadetv	sportv 4	sportv4.br
+guiadetv	sportv2	sportv2.br
+guiadetv	sportv3	sportv3.br
+guiadetv	sportv4	sportv4.br
+guiadetv	sportynet	sportynet.br
+guiadetv	sportynetplus	sportynetplus.br
+guiadetv	studio universal	studiouniversal.br
+guiadetv	studiouniversal	studiouniversal.br
+guiadetv	tbc	tbc.br
+guiadetv	tcm	tcm.br
+guiadetv	tcm br	tcm.br
+guiadetv	tcm turner classic movies	tcm.br
+guiadetv	telecine action	telecineaction.br
+guiadetv	telecine cult	telecinecult.br
+guiadetv	telecine fun	telecinefun.br
+guiadetv	telecine pipoca	telecinepipoca.br
+guiadetv	telecine premium	telecinepremium.br
+guiadetv	telecine touch	telecinetouch.br
+guiadetv	telecineaction	telecineaction.br
+guiadetv	telecinecult	telecinecult.br
+guiadetv	telecinefun	telecinefun.br
+guiadetv	telecinepipoca	telecinepipoca.br
+guiadetv	telecinepremium	telecinepremium.br
+guiadetv	telecinetouch	telecinetouch.br
+guiadetv	terra viva	terraviva.br
+guiadetv	terraviva	terraviva.br
+guiadetv	testes de apps mediaroom	testesdeappsmediaroom.br
+guiadetv	testesdeappsmediaroom	testesdeappsmediaroom.br
+guiadetv	the history channel	history.br
+guiadetv	times exclusivo cnbc	timesexclusivocnbc.br
+guiadetv	timesexclusivocnbc	timesexclusivocnbc.br
+guiadetv	tlc	tlc.br
+guiadetv	tnt	tnt.br
+guiadetv	tnt novelas	tntnovelas.br
+guiadetv	tnt series	tntseries.br
+guiadetv	tntnovelas	tntnovelas.br
+guiadetv	tntseries	tntseries.br
+guiadetv	tooncast	tooncast.br
+guiadetv	trace brasil	racerbrasil.br
+guiadetv	travel box	travelboxbrazil.br
+guiadetv	travel box brazil	travelboxbrazil.br
+guiadetv	travel food	travelfood.br
+guiadetv	travel food and drinks	travelfood.br
+guiadetv	travel food and drinks hd	travelfood.br
+guiadetv	travel food drinks	travelfood.br
+guiadetv	travel food drinks hd	travelfood.br
+guiadetv	travel food hd	travelfood.br
+guiadetv	travelboxbrazil	travelboxbrazil.br
+guiadetv	travelfood	travelfood.br
+guiadetv	turner classic movies	tcm.br
+guiadetv	tv alterosa	tvalterosa.br
+guiadetv	tv alterosa leste	tvalterosaleste.br
+guiadetv	tv alterosa sbt	tvalterosasbt.br
+guiadetv	tv anhanguera goiania	tvanhangueragoiania.br
+guiadetv	tv aparecida	tvaparecida.br
+guiadetv	tv aparecida hd	tvaparecida.br
+guiadetv	tv bahia	tvbahia.br
+guiadetv	tv brasil	tvbrasil.br
+guiadetv	tv brasil hd	tvbrasil.br
+guiadetv	tv brasil sp	tvbrasil.br
+guiadetv	tv cancao nova	tvcancaonova.br
+guiadetv	tv catarina	tvcatarina.br
+guiadetv	tv cidade	sbtsinop.br
+guiadetv	tv clube	tvclube.br
+guiadetv	tv cultura	tvcultura.br
+guiadetv	tv cultura nacional	tvcultura.br
+guiadetv	tv cultura paulista	tvculturapaulista.br
+guiadetv	tv diario mogi das cruzes	tvdiariomogidascruzes.br
+guiadetv	tv evangelizar	tvevangelizar.br
+guiadetv	tv gazeta	tvgazeta.br
+guiadetv	tv gazeta es	globotvgazetevitoria.br
+guiadetv	tv gazeta espirito santo	globotvgazetevitoria.br
+guiadetv	tv gazeta noroeste	tvgazetanoroeste.br
+guiadetv	tv gazeta norte	tvgazetanorte.br
+guiadetv	tv gazeta sp	tvgazeta.br
+guiadetv	tv gazeta sul	tvgazetasul.br
+guiadetv	tv globo brasilia	tvglobobrasilia.br
+guiadetv	tv globo minas	tvglobominas.br
+guiadetv	tv globo nordeste	tvglobonordeste.br
+guiadetv	tv globo rio	tvgloboriodejaneiro.br
+guiadetv	tv globo rpc cascavel	tvgloborpccascavel.br
+guiadetv	tv globo sao paulo	tvglobosaopaulo.br
+guiadetv	tv integracao	tvintegracao.br
+guiadetv	tv leste	tvleste.br
+guiadetv	tv liberal belem	globotvliberalbelem.br
+guiadetv	tv liberal belem tv globo	globotvliberalbelem.br
+guiadetv	tv maringa	tvmaringa.br
+guiadetv	tv mirante tv globo	tvmirante.br
+guiadetv	tv morena	tvmorena.br
+guiadetv	tv novo tempo	novotempo.br
+guiadetv	tv oeste	tvoeste.br
+guiadetv	tv pampa	tvpampa.br
+guiadetv	tv pampa sul rede tv	tvpampasulredetv.br
+guiadetv	tv paranaiba record tv	tvparanaibarecordtv.br
+guiadetv	tv ra tim bum	tvratimbum.br
+guiadetv	tv record	record.br
+guiadetv	tv rede mais varginha	tvredemaisvarginha.br
+guiadetv	tv rio sul	tvriosul.br
+guiadetv	tv sergipe	tvsergipe.br
+guiadetv	tv sorocaba	tvsorocaba.br
+guiadetv	tv taroba	tvtaroba.br
+guiadetv	tv taroba cascavel	tvtarobacascavel.br
+guiadetv	tv tem bauru	tvtembauru.br
+guiadetv	tv tem itapetininga	tvtemitapetininga.br
+guiadetv	tv tem sjrp	tvtemsjrp.br
+guiadetv	tv tem sorocaba	tvtemsorocaba.br
+guiadetv	tv thathi	tvthathi.br
+guiadetv	tv tibagi	tvtibagi.br
+guiadetv	tv tribuna	tvtribuna.br
+guiadetv	tv tribuna santos	tvtribunasantos.br
+guiadetv	tv vanguarda	tvvanguarda.br
+guiadetv	tv vanguarda taubate	tvvanguardataubate.br
+guiadetv	tv verdes mares	tvverdesmares.br
+guiadetv	tv vitoria	tvvitoria.br
+guiadetv	tv vitoriosa sbt	tvvitoriosasbt.br
+guiadetv	tv5monde	tv5monde.br
+guiadetv	tvalterosa	tvalterosa.br
+guiadetv	tvalterosaleste	tvalterosaleste.br
+guiadetv	tvalterosasbt	tvalterosasbt.br
+guiadetv	tvanhangueragoiania	tvanhangueragoiania.br
+guiadetv	tvaparecida	tvaparecida.br
+guiadetv	tvb band	tvbband.br
+guiadetv	tvb campinas	tvbcampinas.br
+guiadetv	tvbahia	tvbahia.br
+guiadetv	tvbband	tvbband.br
+guiadetv	tvbcampinas	tvbcampinas.br
+guiadetv	tvbrasil	tvbrasil.br
+guiadetv	tvcancaonova	tvcancaonova.br
+guiadetv	tvcatarina	tvcatarina.br
+guiadetv	tvclube	tvclube.br
+guiadetv	tvcultura	tvcultura.br
+guiadetv	tvculturapaulista	tvculturapaulista.br
+guiadetv	tvdiariomogidascruzes	tvdiariomogidascruzes.br
+guiadetv	tve	tve.br
+guiadetv	tvevangelizar	tvevangelizar.br
+guiadetv	tvgazeta	tvgazeta.br
+guiadetv	tvgazetanoroeste	tvgazetanoroeste.br
+guiadetv	tvgazetanorte	tvgazetanorte.br
+guiadetv	tvgazetasul	tvgazetasul.br
+guiadetv	tvglobobrasilia	tvglobobrasilia.br
+guiadetv	tvglobominas	tvglobominas.br
+guiadetv	tvglobonordeste	tvglobonordeste.br
+guiadetv	tvgloboriodejaneiro	tvgloboriodejaneiro.br
+guiadetv	tvgloborpccascavel	tvgloborpccascavel.br
+guiadetv	tvglobosaopaulo	tvglobosaopaulo.br
+guiadetv	tvintegracao	tvintegracao.br
+guiadetv	tvleste	tvleste.br
+guiadetv	tvmaringa	tvmaringa.br
+guiadetv	tvmirante	tvmirante.br
+guiadetv	tvmorena	tvmorena.br
+guiadetv	tvoeste	tvoeste.br
+guiadetv	tvpampa	tvpampa.br
+guiadetv	tvpampasulredetv	tvpampasulredetv.br
+guiadetv	tvparanaibarecordtv	tvparanaibarecordtv.br
+guiadetv	tvratimbum	tvratimbum.br
+guiadetv	tvredemaisvarginha	tvredemaisvarginha.br
+guiadetv	tvriosul	tvriosul.br
+guiadetv	tvsergipe	tvsergipe.br
+guiadetv	tvsorocaba	tvsorocaba.br
+guiadetv	tvtaroba	tvtaroba.br
+guiadetv	tvtarobacascavel	tvtarobacascavel.br
+guiadetv	tvtembauru	tvtembauru.br
+guiadetv	tvtemitapetininga	tvtemitapetininga.br
+guiadetv	tvtemsjrp	tvtemsjrp.br
+guiadetv	tvtemsorocaba	tvtemsorocaba.br
+guiadetv	tvthathi	tvthathi.br
+guiadetv	tvtibagi	tvtibagi.br
+guiadetv	tvtribuna	tvtribuna.br
+guiadetv	tvtribunasantos	tvtribunasantos.br
+guiadetv	tvuniversal	tvuniversal.br
+guiadetv	tvvanguarda	tvvanguarda.br
+guiadetv	tvvanguardataubate	tvvanguardataubate.br
+guiadetv	tvverdesmares	tvverdesmares.br
+guiadetv	tvvitoria	tvvitoria.br
+guiadetv	tvvitoriosasbt	tvvitoriosasbt.br
+guiadetv	ufc	ufc.br
+guiadetv	ulbra tv	ulbratv.br
+guiadetv	ulbratv	ulbratv.br
+guiadetv	universal channel	tvuniversal.br
+guiadetv	universal premiere	universalpremiere.br
+guiadetv	universal reality	universalreality.br
+guiadetv	universal tv	tvuniversal.br
+guiadetv	universalpremiere	universalpremiere.br
+guiadetv	universalreality	universalreality.br
+guiadetv	uol	canaluol.br
+guiadetv	usa	usanetwork.br
+guiadetv	usa network	usanetwork.br
+guiadetv	usanetwork	usanetwork.br
+guiadetv	viva	globoplaynovelas.br
+guiadetv	vtv sbt	vtvsbt.br
+guiadetv	vtvsbt	vtvsbt.br
+guiadetv	warner	warnerchannel.br
+guiadetv	warner channel	warnerchannel.br
+guiadetv	warnerchannel	warnerchannel.br
+guiadetv	woohoo	woohoo.br
+guiadetv	woohoo surf	woohoosurf.br
+guiadetv	woohoosurf	woohoosurf.br
+guiadetv	x sports	xsports.br
+guiadetv	x sports hd	xsports.br
+guiadetv	xsports	xsports.br
+guiadetv	yupi	yupi.br
+guiadetv	zya 732	eptvsuldeminas.br
+guiadetv	zyb 760	nsctvblumenau.br
+guiadetv	zyb 762	nsctvcriciuma.br
+guiadetv	zyb 763	nsctvflorianopolis.br
+guiadetv	zyb 770	nsctvcentrooeste.br
+guiadetv	zyb 850	tvglobosaopaulo.br
+guiadetv	zyb 859	eptvcampinaseregiao.br
+guiadetv	zyb 860	eptvribeiraopretoeregiao.br
+guiadetv	zyq 651	nsctvchapeco.br
+guiadetv	globo tv vanguarda s j campos	tvvanguarda.br
+guiadetv	h2	history2.br
+guiadetv	hbo 2	hbo2.br
+guiadetv	investigacao discovery	discoveryid.br
+guiadetv	canal off	canaloff.br
+guiadetv	universal studio	studiouniversal.br
+guiadetv	jovem pan	jovempannews.br
+guiadetv	record sp	record.br
+guiadetv	record tv minas	recordtvminas.br
+guiadetv	sbt tv rs	sbtrs.br
+guiadetv	band tv sp	band.br
+guiadetv	band tv campinas	bandcampinas.br
+guiadetv	band tv rj	band.br
+guiadetv	band rj	band.br
+guiadetv	band tv rs	bandrs.br
+guiadetv	band goiania	band.br
+guiadetv	band tv goiania	band.br
+guiadetv	band minas	band.br
+guiadetv	band tv minas	band.br
+guiadetv	band parana	band.br
+guiadetv	band tv parana	band.br
+guiadetv	canal woohoo	woohoo.br
