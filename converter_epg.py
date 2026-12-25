@@ -9,7 +9,7 @@ from pathlib import Path
 
 XML_FILE = Path("epg-main-lite.xml")
 # Se quiser ignorar o XML local e baixar sempre da internet, cole o link abaixo:
-EPG_URL = ""
+EPG_URL = "https://vinnyoliveira.github.io/epg-br/epg-lite.xml"
 EPG_FALLBACK_URL = "https://vinnyoliveira.github.io/epg-br/epg-lite.xml"
 
 OUT_DIR = Path("canais")
