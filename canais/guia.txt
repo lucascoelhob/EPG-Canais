@@ -1,25 +1,26 @@
-guiadetv	18 sexprive	sexprive.br
-guiadetv	a cacadora de reliquias	acacadoradereliquias.br
 guiadetv	a e	ae.br
-guiadetv	a feiticeira	afeiticeira.br
 guiadetv	acacadoradereliquias	acacadoradereliquias.br
-guiadetv	acao total tv	acaototaltv.br
+guiadetv	acacadoradereliquias br	acacadoradereliquias.br
 guiadetv	acaototaltv	acaototaltv.br
+guiadetv	acaototaltv br	acaototaltv.br
 guiadetv	acelerados	acelerados.br
-guiadetv	acumuladores compulsivos	acumuladorescompulsivosplus.br
-guiadetv	acumuladores obsessivos	acumuladoresobsessivos.br
+guiadetv	acelerados br	acelerados.br
 guiadetv	acumuladorescompulsivosplus	acumuladorescompulsivosplus.br
+guiadetv	acumuladorescompulsivosplus br	acumuladorescompulsivosplus.br
 guiadetv	acumuladoresobsessivos	acumuladoresobsessivos.br
+guiadetv	acumuladoresobsessivos br	acumuladoresobsessivos.br
 guiadetv	adorocinema	adorocinema.br
-guiadetv	adrenalina pura halloween	adrenalinapurahalloween.br
-guiadetv	adrenalina pura tv	adrenalinapuratv.br
+guiadetv	adorocinema br	adorocinema.br
 guiadetv	adrenalinapurahalloween	adrenalinapurahalloween.br
+guiadetv	adrenalinapurahalloween br	adrenalinapurahalloween.br
 guiadetv	adrenalinapuratv	adrenalinapuratv.br
+guiadetv	adrenalinapuratv br	adrenalinapuratv.br
 guiadetv	adult swim	adultswim.br
 guiadetv	adult swim hd	adultswim.br
 guiadetv	adultswim	adultswim.br
 guiadetv	ae	ae.br
 guiadetv	afeiticeira	afeiticeira.br
+guiadetv	afeiticeira br	afeiticeira.br
 guiadetv	agro	agroplus.br
 guiadetv	agromais	agromais.br
 guiadetv	agroplus	agroplus.br
@@ -28,29 +29,29 @@ guiadetv	amazonsat	amazonsat.br
 guiadetv	amc	amc.br
 guiadetv	amc series	amcseries.br
 guiadetv	amcseries	amcseries.br
-guiadetv	amor de aluguel by noverama tv	amordealuguelbynoveramatv.br
 guiadetv	amordealuguelbynoveramatv	amordealuguelbynoveramatv.br
+guiadetv	amordealuguelbynoveramatv br	amordealuguelbynoveramatv.br
 guiadetv	animal planet	animalplanet.br
 guiadetv	animal planet brasil	animalplanet.br
 guiadetv	animalplanet	animalplanet.br
 guiadetv	aparecida	tvaparecida.br
 guiadetv	arte 1	arte1.br
 guiadetv	arte1	arte1.br
-guiadetv	as tartarugas ninja	astartarugasninja.br
 guiadetv	assombracoes	assombracoes.br
+guiadetv	assombracoes br	assombracoes.br
 guiadetv	astartarugasninja	astartarugasninja.br
-guiadetv	avatar a lenda de aang	avataralendadeaang.br
+guiadetv	astartarugasninja br	astartarugasninja.br
 guiadetv	avataralendadeaang	avataralendadeaang.br
+guiadetv	avataralendadeaang br	avataralendadeaang.br
 guiadetv	axn	axn.br
 guiadetv	axn brazil	axn.br
-guiadetv	baby shark tv	babysharktv.br
 guiadetv	baby tv	babytv.br
 guiadetv	babysharktv	babysharktv.br
+guiadetv	babysharktv br	babysharktv.br
 guiadetv	babytv	babytv.br
 guiadetv	band	band.br
 guiadetv	band amazonas	bandamazonas.br
 guiadetv	band bahia	bandbahia.br
-guiadetv	band brasilia	bandbrasilia.br
 guiadetv	band campinas	bandcampinas.br
 guiadetv	band ceara	bandceara.br
 guiadetv	band curitiba	bandcuritiba.br
@@ -58,11 +59,9 @@ guiadetv	band hd	band.br
 guiadetv	band minas bh	bandminasbh.br
 guiadetv	band news	bandnews.br
 guiadetv	band news hd	bandnews.br
-guiadetv	band parana	bandparana.br
 guiadetv	band paulista	bandpaulista.br
 guiadetv	band rio	bandrio.br
 guiadetv	band rio interior	bandriointerior.br
-guiadetv	band rn	bandrn.br
 guiadetv	band rs	bandrs.br
 guiadetv	band sao paulo	band.br
 guiadetv	band sp	band.br
@@ -71,73 +70,72 @@ guiadetv	band vale	bandvale.br
 guiadetv	bandamazonas	bandamazonas.br
 guiadetv	bandbahia	bandbahia.br
 guiadetv	bandbrasilia	bandbrasilia.br
+guiadetv	bandbrasilia br	bandbrasilia.br
 guiadetv	bandcampinas	bandcampinas.br
 guiadetv	bandceara	bandceara.br
 guiadetv	bandcuritiba	bandcuritiba.br
 guiadetv	bandminasbh	bandminasbh.br
 guiadetv	bandnews	bandnews.br
-guiadetv	bandnews fm	bandnewsfm.br
 guiadetv	bandnews tv	bandnews.br
 guiadetv	bandnewsfm	bandnewsfm.br
-guiadetv	bandparana	bandparana.br
+guiadetv	bandnewsfm br	bandnewsfm.br
 guiadetv	bandpaulista	bandpaulista.br
 guiadetv	bandrio	bandrio.br
 guiadetv	bandriointerior	bandriointerior.br
 guiadetv	bandrn	bandrn.br
+guiadetv	bandrn br	bandrn.br
 guiadetv	bandrs	bandrs.br
 guiadetv	bandsports	bandsports.br
 guiadetv	bandtriangulo	bandtriangulo.br
 guiadetv	bandvale	bandvale.br
 guiadetv	bbb	bigbrother.br
-guiadetv	bbc news	bbcnews.br
 guiadetv	bbc world	bbcworldnews.br
 guiadetv	bbc world news	bbcworldnews.br
 guiadetv	bbcnews	bbcnews.br
+guiadetv	bbcnews br	bbcnews.br
 guiadetv	bbcworldnews	bbcworldnews.br
-guiadetv	bet pluto tv	betpluto.br
 guiadetv	betpluto	betpluto.br
+guiadetv	betpluto br	betpluto.br
 guiadetv	beyblade	beyblade.br
+guiadetv	beyblade br	beyblade.br
 guiadetv	big brother	bigbrother.br
 guiadetv	big brother brasil	bigbrother.br
 guiadetv	bigbrother	bigbrother.br
 guiadetv	bis	bis.br
 guiadetv	bloomberg	bloomberg.br
 guiadetv	bloomberg brasil	bloomberg.br
-guiadetv	bloomberg tv	bloombergtvplus.br
-guiadetv	bloomberg tv brazil	bloombergtvbrazil.br
 guiadetv	bloombergtvbrazil	bloombergtvbrazil.br
+guiadetv	bloombergtvbrazil br	bloombergtvbrazil.br
 guiadetv	bloombergtvplus	bloombergtvplus.br
-guiadetv	blue bloods	bluebloods.br
+guiadetv	bloombergtvplus br	bloombergtvplus.br
 guiadetv	bluebloods	bluebloods.br
+guiadetv	bluebloods br	bluebloods.br
 guiadetv	bm c	bmc.br
 guiadetv	bm c news	bmcnews.br
 guiadetv	bmc	bmc.br
 guiadetv	bmcnews	bmcnews.br
 guiadetv	boa vontade tv	boavontadetv.br
 guiadetv	boavontadetv	boavontadetv.br
-guiadetv	bob esponja calca quadrada	bobesponjacalcaquadrada.br
 guiadetv	bobesponjacalcaquadrada	bobesponjacalcaquadrada.br
-guiadetv	boruto naruto next generations	borutonarutonextgenerations.br
+guiadetv	bobesponjacalcaquadrada br	bobesponjacalcaquadrada.br
 guiadetv	borutonarutonextgenerations	borutonarutonextgenerations.br
+guiadetv	borutonarutonextgenerations br	borutonarutonextgenerations.br
 guiadetv	box kids	boxkidstv.br
 guiadetv	boxkidstv	boxkidstv.br
-guiadetv	br in tv	brintv.br
 guiadetv	brintv	brintv.br
+guiadetv	brintv br	brintv.br
 guiadetv	c3 tv	c3tv.br
 guiadetv	c3tv	c3tv.br
-guiadetv	ca fight network	fightnetwork.br
-guiadetv	cacadores de ovnis	cacadoresdeovnis.br
 guiadetv	cacadoresdeovnis	cacadoresdeovnis.br
+guiadetv	cacadoresdeovnis br	cacadoresdeovnis.br
 guiadetv	canal 2	canal2.br
 guiadetv	canal brasil	canalbrasil.br
 guiadetv	canal comunitario	tvcomunitaria.br
 guiadetv	canal de vendas net	canaldevendasnet.br
-guiadetv	canal do artesanato	canaldoartesanato.br
 guiadetv	canal do boi	canaldoboi.br
 guiadetv	canal do criador	canaldocriador.br
 guiadetv	canal educacao	canaleducacao.br
 guiadetv	canal futura	futura.br
-guiadetv	canal goat fast	canalgoatfast.br
 guiadetv	canal gov	canalgov.br
 guiadetv	canal legislativo	canallegislativo.br
 guiadetv	canal rural	canalrural.br
@@ -146,10 +144,12 @@ guiadetv	canal2	canal2.br
 guiadetv	canalbrasil	canalbrasil.br
 guiadetv	canaldevendasnet	canaldevendasnet.br
 guiadetv	canaldoartesanato	canaldoartesanato.br
+guiadetv	canaldoartesanato br	canaldoartesanato.br
 guiadetv	canaldoboi	canaldoboi.br
 guiadetv	canaldocriador	canaldocriador.br
 guiadetv	canaleducacao	canaleducacao.br
 guiadetv	canalgoatfast	canalgoatfast.br
+guiadetv	canalgoatfast br	canalgoatfast.br
 guiadetv	canalgov	canalgov.br
 guiadetv	canallegislativo	canallegislativo.br
 guiadetv	canaloff	canaloff.br
@@ -157,34 +157,34 @@ guiadetv	canalrural	canalrural.br
 guiadetv	canaluol	canaluol.br
 guiadetv	canalviva	canalviva.br
 guiadetv	cancao nova	tvcancaonova.br
-guiadetv	cancao nova internacional	tvcancaonovainternacional.br
-guiadetv	caras	carasplus.br
 guiadetv	caras tv	carastv.br
 guiadetv	carasplus	carasplus.br
+guiadetv	carasplus br	carasplus.br
 guiadetv	carastv	carastv.br
-guiadetv	caravana play	caravanaplayplus.br
 guiadetv	caravanaplayplus	caravanaplayplus.br
+guiadetv	caravanaplayplus br	caravanaplayplus.br
+guiadetv	cartoon	cartoon.br
 guiadetv	cartoon network	cartoonnetwork.br
 guiadetv	cartoonito	cartoonito.br
 guiadetv	cartoonnetwork	cartoonnetwork.br
 guiadetv	caze tv	cazetv.br
 guiadetv	cazetv	cazetv.br
-guiadetv	cazetv fast	cazetvfast.br
 guiadetv	cazetvfast	cazetvfast.br
+guiadetv	cazetvfast br	cazetvfast.br
 guiadetv	cbi	cbi.br
-guiadetv	cbs news 24 7	cbsnews247.br
 guiadetv	cbsnews247	cbsnews247.br
+guiadetv	cbsnews247 br	cbsnews247.br
 guiadetv	cgtn	cgtn.br
 guiadetv	channel 11	intertvcabugi.br
-guiadetv	charmed jovens bruxas	charmedjovensbruxas.br
 guiadetv	charmedjovensbruxas	charmedjovensbruxas.br
+guiadetv	charmedjovensbruxas br	charmedjovensbruxas.br
 guiadetv	chef tv	cheftv.br
 guiadetv	cheftv	cheftv.br
-guiadetv	cindie lite	cindielite.br
 guiadetv	cindielite	cindielite.br
+guiadetv	cindielite br	cindielite.br
 guiadetv	cine pipoca	cinepipoca.br
-guiadetv	cinebrasiltv	cinebrasiltvplus.br
 guiadetv	cinebrasiltvplus	cinebrasiltvplus.br
+guiadetv	cinebrasiltvplus br	cinebrasiltvplus.br
 guiadetv	cinecanal	cinecanal.br
 guiadetv	cinemax	cinemax.br
 guiadetv	cinemax brasil	cinemax.br
@@ -194,30 +194,31 @@ guiadetv	claro tv transmissao acessivel	clarotvplustransmissaoacessivel.br
 guiadetv	clarotvplus	clarotvplus.br
 guiadetv	clarotvplustransmissaoacessivel	clarotvplustransmissaoacessivel.br
 guiadetv	climatempo	climatempo.br
-guiadetv	clube do terror	clubedoterror.br
 guiadetv	clubedoterror	clubedoterror.br
+guiadetv	clubedoterror br	clubedoterror.br
 guiadetv	cnn	cnnbrasil.br
 guiadetv	cnn br	cnnbrasil.br
 guiadetv	cnn brasil	cnnbrasil.br
 guiadetv	cnn brasil hd	cnnbrasil.br
 guiadetv	cnn brasil money	cnnbrasilmoney.br
-guiadetv	cnn en espanol	cnnenespanol.br
 guiadetv	cnn international	cnninternational.br
 guiadetv	cnn money	cnnbrasilmoney.br
 guiadetv	cnnbrasil	cnnbrasil.br
 guiadetv	cnnbrasilmoney	cnnbrasilmoney.br
 guiadetv	cnnenespanol	cnnenespanol.br
+guiadetv	cnnenespanol br	cnnenespanol.br
 guiadetv	cnni	cnni.br
 guiadetv	cnninternational	cnninternational.br
 guiadetv	cnt	cnt.br
 guiadetv	cocorico	cocorico.br
+guiadetv	cocorico br	cocorico.br
 guiadetv	combate	combate.br
 guiadetv	comedy central	comedycentral.br
-guiadetv	comedy central pluto tv	comedycentralplutotv.br
-guiadetv	comedy central south park	comedycentralsouthpark.br
 guiadetv	comedycentral	comedycentral.br
 guiadetv	comedycentralplutotv	comedycentralplutotv.br
+guiadetv	comedycentralplutotv br	comedycentralplutotv.br
 guiadetv	comedycentralsouthpark	comedycentralsouthpark.br
+guiadetv	comedycentralsouthpark br	comedycentralsouthpark.br
 guiadetv	conmebol tv 1	conmeboltv1.br
 guiadetv	conmebol tv 1 hd	conmeboltv1.br
 guiadetv	conmebol tv 2	conmeboltv2.br
@@ -229,30 +230,30 @@ guiadetv	conmeboltv1	conmeboltv1.br
 guiadetv	conmeboltv2	conmeboltv2.br
 guiadetv	conmeboltv3	conmeboltv3.br
 guiadetv	conmeboltv4	conmeboltv4.br
-guiadetv	copa do brasil 01	copadobrasil01.br
 guiadetv	copadobrasil01	copadobrasil01.br
-guiadetv	crime e investigacao	crimeeinvestigacao.br
+guiadetv	copadobrasil01 br	copadobrasil01.br
 guiadetv	crimeeinvestigacao	crimeeinvestigacao.br
-guiadetv	csi miami	csimiami.br
+guiadetv	crimeeinvestigacao br	crimeeinvestigacao.br
 guiadetv	csimiami	csimiami.br
-guiadetv	cultne tv	cultnetv.br
+guiadetv	csimiami br	csimiami.br
 guiadetv	cultnetv	cultnetv.br
+guiadetv	cultnetv br	cultnetv.br
 guiadetv	cultura	tvcultura.br
 guiadetv	cultura fast	culturafast.br
 guiadetv	cultura hd	tvcultura.br
 guiadetv	culturafast	culturafast.br
 guiadetv	curta	curta.br
-guiadetv	death note	deathnote.br
 guiadetv	deathnote	deathnote.br
+guiadetv	deathnote br	deathnote.br
 guiadetv	desimpedidos	desimpedidos.br
-guiadetv	detetives do predio azul fast	dpafast.br
-guiadetv	detetives medicos	detetivesmedicos.br
+guiadetv	desimpedidos br	desimpedidos.br
 guiadetv	detetivesmedicos	detetivesmedicos.br
+guiadetv	detetivesmedicos br	detetivesmedicos.br
 guiadetv	deutsche welle	deutschewelle.br
 guiadetv	deutschewelle	deutschewelle.br
 guiadetv	diatv	diatv.br
-guiadetv	diff rent strokes arnold	diffrentstrokesarnold.br
 guiadetv	diffrentstrokesarnold	diffrentstrokesarnold.br
+guiadetv	diffrentstrokesarnold br	diffrentstrokesarnold.br
 guiadetv	discovery	discoverychannel.br
 guiadetv	discovery channel	discoverychannel.br
 guiadetv	discovery h h	discoveryhomehealth.br
@@ -293,14 +294,13 @@ guiadetv	disneyplusxsportsbrasil	disneyplusxsportsbrasil.br
 guiadetv	dog tv	dogtv.br
 guiadetv	dogtv	dogtv.br
 guiadetv	domingao	domingao.br
-guiadetv	dora a aventureira	doraaaventureira.br
 guiadetv	doraaaventureira	doraaaventureira.br
-guiadetv	dpa fast	dpafast.br
-guiadetv	dpafast	dpafast.br
+guiadetv	doraaaventureira br	doraaaventureira.br
 guiadetv	dreamworks	dreamworks.br
 guiadetv	ducktv	ducktv.br
+guiadetv	ducktv br	ducktv.br
 guiadetv	dumdum	dumdum.br
-guiadetv	dw	dwtv.br
+guiadetv	dw tv	dwtv.br
 guiadetv	dwtv	dwtv.br
 guiadetv	e	eentertainmenttelevision.br
 guiadetv	e entertainment television	eentertainmenttelevision.br
@@ -335,46 +335,48 @@ guiadetv	espn3	espn3.br
 guiadetv	espn4	espn4.br
 guiadetv	espn5	espn5.br
 guiadetv	espn6	espn6.br
-guiadetv	estado paranormal	estadoparanormal.br
 guiadetv	estadoparanormal	estadoparanormal.br
+guiadetv	estadoparanormal br	estadoparanormal.br
 guiadetv	eurochannel	eurochannel.br
 guiadetv	euronews	euronews.br
-guiadetv	euronews portugues	euronewsportugues.br
+guiadetv	euronews br	euronews.br
 guiadetv	euronewsportugues	euronewsportugues.br
+guiadetv	euronewsportugues br	euronewsportugues.br
 guiadetv	failarmy	failarmy.br
+guiadetv	failarmy br	failarmy.br
 guiadetv	fashiontv	fashiontv.br
-guiadetv	fatos desconhecidos	fatosdesconhecidos.br
 guiadetv	fatosdesconhecidos	fatosdesconhecidos.br
-guiadetv	fifa	fifaplus.br
+guiadetv	fatosdesconhecidos br	fatosdesconhecidos.br
 guiadetv	fifaplus	fifaplus.br
+guiadetv	fifaplus br	fifaplus.br
 guiadetv	fightnetwork	fightnetwork.br
-guiadetv	film	filmplus.br
-guiadetv	film action	filmplusaction.br
+guiadetv	fightnetwork br	fightnetwork.br
 guiadetv	film arts	filmarts.br
-guiadetv	film emotion	filmplusemotion.br
-guiadetv	film family	filmplusfamily.br
-guiadetv	film shorts	filmplusshorts.br
 guiadetv	filmarts	filmarts.br
-guiadetv	filmelier esperanca	filmelieresperanca.br
-guiadetv	filmelier paixao	filmelierpaixao.br
-guiadetv	filmelier tv	filmeliertv.br
-guiadetv	filmelier vida real	filmeliervidareal.br
 guiadetv	filmelieresperanca	filmelieresperanca.br
+guiadetv	filmelieresperanca br	filmelieresperanca.br
 guiadetv	filmelierpaixao	filmelierpaixao.br
+guiadetv	filmelierpaixao br	filmelierpaixao.br
 guiadetv	filmeliertv	filmeliertv.br
+guiadetv	filmeliertv br	filmeliertv.br
 guiadetv	filmeliervidareal	filmeliervidareal.br
-guiadetv	filmes suspense	filmessuspense.br
+guiadetv	filmeliervidareal br	filmeliervidareal.br
 guiadetv	filmessuspense	filmessuspense.br
+guiadetv	filmessuspense br	filmessuspense.br
 guiadetv	filmplus	filmplus.br
+guiadetv	filmplus br	filmplus.br
 guiadetv	filmplusaction	filmplusaction.br
+guiadetv	filmplusaction br	filmplusaction.br
 guiadetv	filmplusemotion	filmplusemotion.br
+guiadetv	filmplusemotion br	filmplusemotion.br
 guiadetv	filmplusfamily	filmplusfamily.br
-guiadetv	filmplusshorts	filmplusshorts.br
-guiadetv	filmrise series	filmriseseries.br
+guiadetv	filmplusfamily br	filmplusfamily.br
 guiadetv	filmriseseries	filmriseseries.br
+guiadetv	filmriseseries br	filmriseseries.br
 guiadetv	fish tv	fishtv.br
 guiadetv	fishtv	fishtv.br
 guiadetv	fitdance	fitdance.br
+guiadetv	fitdance br	fitdance.br
 guiadetv	fonte tv	fontetv.br
 guiadetv	fontetv	fontetv.br
 guiadetv	food network	foodnetwork.br
@@ -397,7 +399,6 @@ guiadetv	globo	redeglobo.br
 guiadetv	globo alvorada do sul	globotvalvoradadosul.br
 guiadetv	globo amazonas	globoamazonas.br
 guiadetv	globo arquemes	globoredeamazonasarquemes.br
-guiadetv	globo belem	globotvbelem.br
 guiadetv	globo belo horizonte	tvglobominas.br
 guiadetv	globo brasilia	tvglobobrasilia.br
 guiadetv	globo cuiaba	globocuiaba.br
@@ -421,8 +422,6 @@ guiadetv	globo paraiba	globotvparaiba.br
 guiadetv	globo pe	tvglobonordeste.br
 guiadetv	globo portugal	globoportugal.br
 guiadetv	globo rbs porto algre	rbstvportoalegre.br
-guiadetv	globo rbs tv cruz alta	globorbstvcruzalta.br
-guiadetv	globo rbs tv uruguaiana	globorbstvuruguaiana.br
 guiadetv	globo recife	tvglobonordeste.br
 guiadetv	globo rede	redeglobo.br
 guiadetv	globo rede amazonas arquemes	globoredeamazonasarquemes.br
@@ -435,20 +434,13 @@ guiadetv	globo rpc tv ponta grossa	rpctvpontagrossa.br
 guiadetv	globo sat	globosat.br
 guiadetv	globo sp	tvglobosaopaulo.br
 guiadetv	globo tv alvorada do sul	globotvalvoradadosul.br
-guiadetv	globo tv anhanguera	globotvanhanguera.br
-guiadetv	globo tv anhanguera anapolis	globotvanhangueraanapolis.br
-guiadetv	globo tv anhanguera itumbiara	globotvanhangueraitumbiara.br
-guiadetv	globo tv anhanguera palmas	globotvanhanguerapalmas.br
+guiadetv	globo tv belem	globotvbelem.br
 guiadetv	globo tv cabugi	intertvcabugi.br
 guiadetv	globo tv clube teresina	globotvclubeteresina.br
-guiadetv	globo tv fronteira presidente prudente	globotvfronteirapresidenteprudente.br
-guiadetv	globo tv gazeta sul	globotvgazetasul.br
 guiadetv	globo tv gazete vitoria	globotvgazetevitoria.br
 guiadetv	globo tv liberal belem	globotvliberalbelem.br
-guiadetv	globo tv liberal castanhal	globotvliberalcastanhal.br
 guiadetv	globo tv mirante sao luis	globotvmirantesaoluis.br
 guiadetv	globo tv paraiba	globotvparaiba.br
-guiadetv	globo tv sudoeste	tvsudoeste.br
 guiadetv	globo tv tem s o jos do rio preto	tvtemsaojosedoriopreto.br
 guiadetv	globo tv vanguarda s j dos campos	tvvanguarda.br
 guiadetv	globo tv verdes mares fortaleza	globotvverdesmaresfortaleza.br
@@ -462,22 +454,31 @@ guiadetv	globoplay novelas	globoplaynovelas.br
 guiadetv	globoplaynovelas	globoplaynovelas.br
 guiadetv	globoportugal	globoportugal.br
 guiadetv	globorbstvcruzalta	globorbstvcruzalta.br
+guiadetv	globorbstvcruzalta br	globorbstvcruzalta.br
 guiadetv	globorbstvuruguaiana	globorbstvuruguaiana.br
+guiadetv	globorbstvuruguaiana br	globorbstvuruguaiana.br
 guiadetv	globoredeamazonasarquemes	globoredeamazonasarquemes.br
 guiadetv	globorpctvguarapuava	globorpctvguarapuava.br
 guiadetv	globosat	globosat.br
 guiadetv	globotvalvoradadosul	globotvalvoradadosul.br
 guiadetv	globotvanhanguera	globotvanhanguera.br
+guiadetv	globotvanhanguera br	globotvanhanguera.br
 guiadetv	globotvanhangueraanapolis	globotvanhangueraanapolis.br
+guiadetv	globotvanhangueraanapolis br	globotvanhangueraanapolis.br
 guiadetv	globotvanhangueraitumbiara	globotvanhangueraitumbiara.br
+guiadetv	globotvanhangueraitumbiara br	globotvanhangueraitumbiara.br
 guiadetv	globotvanhanguerapalmas	globotvanhanguerapalmas.br
+guiadetv	globotvanhanguerapalmas br	globotvanhanguerapalmas.br
 guiadetv	globotvbelem	globotvbelem.br
 guiadetv	globotvclubeteresina	globotvclubeteresina.br
 guiadetv	globotvfronteirapresidenteprudente	globotvfronteirapresidenteprudente.br
+guiadetv	globotvfronteirapresidenteprudente br	globotvfronteirapresidenteprudente.br
 guiadetv	globotvgazetasul	globotvgazetasul.br
+guiadetv	globotvgazetasul br	globotvgazetasul.br
 guiadetv	globotvgazetevitoria	globotvgazetevitoria.br
 guiadetv	globotvliberalbelem	globotvliberalbelem.br
 guiadetv	globotvliberalcastanhal	globotvliberalcastanhal.br
+guiadetv	globotvliberalcastanhal br	globotvliberalcastanhal.br
 guiadetv	globotvmirantesaoluis	globotvmirantesaoluis.br
 guiadetv	globotvparaiba	globotvparaiba.br
 guiadetv	globotvverdesmaresfortaleza	globotvverdesmaresfortaleza.br
@@ -485,25 +486,27 @@ guiadetv	gloob	gloob.br
 guiadetv	gloobinho	gloobinho.br
 guiadetv	gnt	gnt.br
 guiadetv	gptv	gptv.br
+guiadetv	gptv br	gptv.br
 guiadetv	grachi	grachi.br
-guiadetv	hallo anime	halloanimeplus.br
-guiadetv	hallo brasil	hallobrasil.br
-guiadetv	hallo classic	halloclassicplus.br
-guiadetv	hallo doc	hallodoc.br
-guiadetv	hallo dorama	hallodoramaplus.br
-guiadetv	hallo movies	hallomoviesplus.br
-guiadetv	hallo movies 2	hallomovies2plus.br
-guiadetv	hallo music	hallomusicplus.br
-guiadetv	hallo series	halloseriesplus.br
+guiadetv	grachi br	grachi.br
 guiadetv	halloanimeplus	halloanimeplus.br
+guiadetv	halloanimeplus br	halloanimeplus.br
 guiadetv	hallobrasil	hallobrasil.br
+guiadetv	hallobrasil br	hallobrasil.br
 guiadetv	halloclassicplus	halloclassicplus.br
+guiadetv	halloclassicplus br	halloclassicplus.br
 guiadetv	hallodoc	hallodoc.br
+guiadetv	hallodoc br	hallodoc.br
 guiadetv	hallodoramaplus	hallodoramaplus.br
+guiadetv	hallodoramaplus br	hallodoramaplus.br
 guiadetv	hallomovies2plus	hallomovies2plus.br
+guiadetv	hallomovies2plus br	hallomovies2plus.br
 guiadetv	hallomoviesplus	hallomoviesplus.br
+guiadetv	hallomoviesplus br	hallomoviesplus.br
 guiadetv	hallomusicplus	hallomusicplus.br
+guiadetv	hallomusicplus br	hallomusicplus.br
 guiadetv	halloseriesplus	halloseriesplus.br
+guiadetv	halloseriesplus br	halloseriesplus.br
 guiadetv	hbo	hbo.br
 guiadetv	hbo 2 brasil	hbo2.br
 guiadetv	hbo brasil	hbo.br
@@ -522,8 +525,8 @@ guiadetv	hboplus	hboplus.br
 guiadetv	hbopop	hbopop.br
 guiadetv	hbosignature	hbosignature.br
 guiadetv	hboxtreme	hboxtreme.br
-guiadetv	hey arnold	heyarnold.br
 guiadetv	heyarnold	heyarnold.br
+guiadetv	heyarnold br	heyarnold.br
 guiadetv	hgtv	hgtv.br
 guiadetv	history	history.br
 guiadetv	history 2	history2.br
@@ -532,14 +535,15 @@ guiadetv	history channel	history.br
 guiadetv	history2	history2.br
 guiadetv	home health	discoveryhomehealth.br
 guiadetv	homeful	homeful.br
-guiadetv	hunter x hunter	hunterxhunter.br
+guiadetv	homeful br	homeful.br
 guiadetv	hunterxhunter	hunterxhunter.br
+guiadetv	hunterxhunter br	hunterxhunter.br
 guiadetv	id	discoveryid.br
 guiadetv	id hd	discoveryid.br
 guiadetv	in channel app disney	inchannelappdisneyplus.br
 guiadetv	inchannelappdisneyplus	inchannelappdisneyplus.br
-guiadetv	inspetor bugiganga	inspetorbugiganga.br
 guiadetv	inspetorbugiganga	inspetorbugiganga.br
+guiadetv	inspetorbugiganga br	inspetorbugiganga.br
 guiadetv	inter tv alto litoral globo	intertvaltolitoral.br
 guiadetv	inter tv cabugi	intertvcabugi.br
 guiadetv	inter tv dos vales	intertvdosvales.br
@@ -554,84 +558,84 @@ guiadetv	intertvgrandeminas	intertvgrandeminas.br
 guiadetv	intertvplanicietvglobo	intertvplanicietvglobo.br
 guiadetv	intertvserraplusmar	intertvserraplusmar.br
 guiadetv	inuyasha	inuyasha.br
+guiadetv	inuyasha br	inuyasha.br
 guiadetv	investigacao discovery	investigationdiscovery.br
 guiadetv	investigation discovery	discoveryid.br
 guiadetv	investigationdiscovery	investigationdiscovery.br
 guiadetv	istv	istv.br
-guiadetv	jojo s bizarre adventure	jojosbizarreadventure.br
 guiadetv	jojosbizarreadventure	jojosbizarreadventure.br
-guiadetv	jornada nas estrelas a nova geracao	jornadanasestrelasanovageracao.br
-guiadetv	jornada nas estrelas deep space nine	jornadanasestrelasdeepspacenine.br
-guiadetv	jornada nas estrelas voyager	jornadanasestrelasvoyager.br
+guiadetv	jojosbizarreadventure br	jojosbizarreadventure.br
 guiadetv	jornadanasestrelasanovageracao	jornadanasestrelasanovageracao.br
+guiadetv	jornadanasestrelasanovageracao br	jornadanasestrelasanovageracao.br
 guiadetv	jornadanasestrelasdeepspacenine	jornadanasestrelasdeepspacenine.br
+guiadetv	jornadanasestrelasdeepspacenine br	jornadanasestrelasdeepspacenine.br
 guiadetv	jornadanasestrelasvoyager	jornadanasestrelasvoyager.br
+guiadetv	jornadanasestrelasvoyager br	jornadanasestrelasvoyager.br
 guiadetv	jovem pan news	jovempannews.br
 guiadetv	jovempannews	jovempannews.br
 guiadetv	jp news	jpnews.br
 guiadetv	jpnews	jpnews.br
-guiadetv	kenan kel	kenankel.br
 guiadetv	kenankel	kenankel.br
+guiadetv	kenankel br	kenankel.br
 guiadetv	lbv	lbv.br
 guiadetv	lifetime	lifetime.br
 guiadetv	like	like.br
 guiadetv	lmc	lmcplus.br
 guiadetv	lmcplus	lmcplus.br
 guiadetv	macgyver	macgyver.br
-guiadetv	mais masterchef brasil	maismasterchefbrasil.br
+guiadetv	macgyver br	macgyver.br
 guiadetv	maismasterchefbrasil	maismasterchefbrasil.br
+guiadetv	maismasterchefbrasil br	maismasterchefbrasil.br
 guiadetv	malhacao fast	malhacaofast.br
 guiadetv	malhacaofast	malhacaofast.br
 guiadetv	markket	markket.br
 guiadetv	masterchef	masterchef.br
 guiadetv	masterchef brasil	masterchef.br
-guiadetv	masterchef brasil profissionais	masterchefbrasilprofissionais.br
 guiadetv	masterchefbrasilprofissionais	masterchefbrasilprofissionais.br
-guiadetv	mbc brasil	mbcbrasiltv.br
-guiadetv	mbcbrasiltv	mbcbrasiltv.br
-guiadetv	medo tv	medotv.br
+guiadetv	masterchefbrasilprofissionais br	masterchefbrasilprofissionais.br
 guiadetv	medotv	medotv.br
+guiadetv	medotv br	medotv.br
 guiadetv	mega tv	supermix.br
 guiadetv	megapix	megapix.br
-guiadetv	metropoles	redemetropole.br
 guiadetv	mezzo	mezzo.br
-guiadetv	misterios sem solucao	misteriossemsolucao.br
 guiadetv	misteriossemsolucao	misteriossemsolucao.br
+guiadetv	misteriossemsolucao br	misteriossemsolucao.br
 guiadetv	modo viagem	modoviagem.br
 guiadetv	modoviagem	modoviagem.br
 guiadetv	moranguinho	moranguinho.br
+guiadetv	moranguinho br	moranguinho.br
 guiadetv	mosaico multijogos	mosaicomultijogos.br
 guiadetv	mosaicomultijogos	mosaicomultijogos.br
 guiadetv	moviesphere	moviesphere.br
 guiadetv	moviesphere by lionsgate	moviesphere.br
-guiadetv	mr bean	mrbean.br
 guiadetv	mrbean	mrbean.br
+guiadetv	mrbean br	mrbean.br
 guiadetv	mtv	mtv.br
-guiadetv	mtv are you the one	mtvareyoutheone.br
-guiadetv	mtv biggest pop	mtvbiggestpop.br
-guiadetv	mtv catfish	mtvcatfish.br
-guiadetv	mtv classic	mtvclassic.br
-guiadetv	mtv com o ex	mtvcomoex.br
-guiadetv	mtv drag	mtvdrag.br
-guiadetv	mtv ink master	mtvinkmaster.br
-guiadetv	mtv jovens e maes	mtvjovensemaes.br
 guiadetv	mtv pluto	mtvplutotv.br
 guiadetv	mtv pluto tv	mtvplutotv.br
-guiadetv	mtv reality	mtvreality.br
-guiadetv	mtv rocks	mtvrocks.br
-guiadetv	mtv shore	mtvshore.br
 guiadetv	mtvareyoutheone	mtvareyoutheone.br
+guiadetv	mtvareyoutheone br	mtvareyoutheone.br
 guiadetv	mtvbiggestpop	mtvbiggestpop.br
+guiadetv	mtvbiggestpop br	mtvbiggestpop.br
 guiadetv	mtvcatfish	mtvcatfish.br
+guiadetv	mtvcatfish br	mtvcatfish.br
 guiadetv	mtvclassic	mtvclassic.br
+guiadetv	mtvclassic br	mtvclassic.br
 guiadetv	mtvcomoex	mtvcomoex.br
+guiadetv	mtvcomoex br	mtvcomoex.br
 guiadetv	mtvdrag	mtvdrag.br
+guiadetv	mtvdrag br	mtvdrag.br
 guiadetv	mtvinkmaster	mtvinkmaster.br
+guiadetv	mtvinkmaster br	mtvinkmaster.br
 guiadetv	mtvjovensemaes	mtvjovensemaes.br
+guiadetv	mtvjovensemaes br	mtvjovensemaes.br
 guiadetv	mtvplutotv	mtvplutotv.br
 guiadetv	mtvreality	mtvreality.br
+guiadetv	mtvreality br	mtvreality.br
 guiadetv	mtvrocks	mtvrocks.br
+guiadetv	mtvrocks br	mtvrocks.br
 guiadetv	mtvshore	mtvshore.br
+guiadetv	mtvshore br	mtvshore.br
 guiadetv	multishow	multishow.br
 guiadetv	music box	musicboxbrazil.br
 guiadetv	music box brazil	musicboxbrazil.br
@@ -639,43 +643,48 @@ guiadetv	musicboxbrazil	musicboxbrazil.br
 guiadetv	mytime movie network	mytimemovienetwork.br
 guiadetv	mytimemovienetwork	mytimemovienetwork.br
 guiadetv	naruto	naruto.br
-guiadetv	naruto shippuden	narutoshippuden.br
+guiadetv	naruto br	naruto.br
 guiadetv	narutoshippuden	narutoshippuden.br
+guiadetv	narutoshippuden br	narutoshippuden.br
 guiadetv	national geographic	nationalgeographic.br
 guiadetv	national geographic brasil	nationalgeographic.br
 guiadetv	nationalgeographic	nationalgeographic.br
 guiadetv	naturetime	naturetime.br
-guiadetv	nba league pass 1	nbaleaguepass1.br
+guiadetv	naturetime br	naturetime.br
 guiadetv	nba tv international	nbatvinternational.br
 guiadetv	nbaleaguepass1	nbaleaguepass1.br
+guiadetv	nbaleaguepass1 br	nbaleaguepass1.br
 guiadetv	nbatvinternational	nbatvinternational.br
 guiadetv	ncis	ncis.br
+guiadetv	ncis br	ncis.br
 guiadetv	ndtv	ndtv.br
-guiadetv	ndtv florianopolis	ndtvflorianopolis.br
 guiadetv	ndtvflorianopolis	ndtvflorianopolis.br
+guiadetv	ndtvflorianopolis br	ndtvflorianopolis.br
 guiadetv	netmovies	netmovies.br
-guiadetv	nfl channel	nflchannel.br
-guiadetv	nfl game pass 1	nflgamepass1.br
-guiadetv	nfl network	nflnetwork.br
+guiadetv	netmovies br	netmovies.br
 guiadetv	nflchannel	nflchannel.br
+guiadetv	nflchannel br	nflchannel.br
 guiadetv	nflgamepass1	nflgamepass1.br
+guiadetv	nflgamepass1 br	nflgamepass1.br
 guiadetv	nflnetwork	nflnetwork.br
+guiadetv	nflnetwork br	nflnetwork.br
 guiadetv	nhk	nhk.br
 guiadetv	nhk world japan	nhkworldjapan.br
 guiadetv	nhk world premium	nhkworldpremium.br
 guiadetv	nhkworldjapan	nhkworldjapan.br
 guiadetv	nhkworldpremium	nhkworldpremium.br
-guiadetv	nick jr club	nickjrclub.br
-guiadetv	nickelodeon classico	nickelodeonclassico.br
-guiadetv	nickelodeon icarly	nickelodeonicarly.br
-guiadetv	nickelodeon teen	nickelodeonteen.br
-guiadetv	nickelodeon toons	nickelodeontoons.br
 guiadetv	nickelodeonclassico	nickelodeonclassico.br
+guiadetv	nickelodeonclassico br	nickelodeonclassico.br
 guiadetv	nickelodeonicarly	nickelodeonicarly.br
+guiadetv	nickelodeonicarly br	nickelodeonicarly.br
 guiadetv	nickelodeonteen	nickelodeonteen.br
+guiadetv	nickelodeonteen br	nickelodeonteen.br
 guiadetv	nickelodeontoons	nickelodeontoons.br
+guiadetv	nickelodeontoons br	nickelodeontoons.br
 guiadetv	nickjrclub	nickjrclub.br
+guiadetv	nickjrclub br	nickjrclub.br
 guiadetv	novelissima	novelissima.br
+guiadetv	novelissima br	novelissima.br
 guiadetv	novo tempo	novotempo.br
 guiadetv	novotempo	novotempo.br
 guiadetv	nsc tv blumenau tv globo	nsctvblumenau.br
@@ -694,29 +703,31 @@ guiadetv	nsctvcriciuma	nsctvcriciuma.br
 guiadetv	nsctvflorianopolis	nsctvflorianopolis.br
 guiadetv	nsctvjoinville	nsctvjoinville.br
 guiadetv	nsports	nsports.br
-guiadetv	nsports fast	nsportsfast.br
 guiadetv	nsportsfast	nsportsfast.br
+guiadetv	nsportsfast br	nsportsfast.br
 guiadetv	numbers	numbers.br
-guiadetv	o encantador de caes	oencantadordecaes.br
-guiadetv	o homem que veio do ceu	ohomemqueveiodoceu.br
-guiadetv	o rei do bairro	oreidobairro.br
-guiadetv	o reino infantil	oreinoinfantil.br
+guiadetv	numbers br	numbers.br
 guiadetv	oencantadordecaes	oencantadordecaes.br
+guiadetv	oencantadordecaes br	oencantadordecaes.br
 guiadetv	off	canaloff.br
-guiadetv	oggy e as baratas tontas	oggyeasbaratastontas.br
 guiadetv	oggyeasbaratastontas	oggyeasbaratastontas.br
+guiadetv	oggyeasbaratastontas br	oggyeasbaratastontas.br
 guiadetv	ohomemqueveiodoceu	ohomemqueveiodoceu.br
-guiadetv	one piece	onepiece.br
+guiadetv	ohomemqueveiodoceu br	ohomemqueveiodoceu.br
 guiadetv	onepiece	onepiece.br
+guiadetv	onepiece br	onepiece.br
 guiadetv	oreidobairro	oreidobairro.br
+guiadetv	oreidobairro br	oreidobairro.br
 guiadetv	oreinoinfantil	oreinoinfantil.br
-guiadetv	os arquivos do fbi	osarquivosdofbi.br
-guiadetv	os padrinhos magicos	ospadrinhosmagicos.br
-guiadetv	os smurfs	ossmurfs.br
+guiadetv	oreinoinfantil br	oreinoinfantil.br
 guiadetv	osarquivosdofbi	osarquivosdofbi.br
+guiadetv	osarquivosdofbi br	osarquivosdofbi.br
 guiadetv	ospadrinhosmagicos	ospadrinhosmagicos.br
+guiadetv	ospadrinhosmagicos br	ospadrinhosmagicos.br
 guiadetv	ossmurfs	ossmurfs.br
+guiadetv	ossmurfs br	ossmurfs.br
 guiadetv	otaku	otaku.br
+guiadetv	otaku br	otaku.br
 guiadetv	paramount	paramount.br
 guiadetv	paramount 1	paramountplus1.br
 guiadetv	paramount 2	paramountplus2.br
@@ -726,143 +737,144 @@ guiadetv	paramount channel	paramount.br
 guiadetv	paramount network	paramount.br
 guiadetv	paramount plus 4	paramountplus4.br
 guiadetv	paramountplus1	paramountplus1.br
-guiadetv	paramountplus1plus	paramountplus1plus.br
 guiadetv	paramountplus2	paramountplus2.br
 guiadetv	paramountplus3	paramountplus3.br
 guiadetv	paramountplus4	paramountplus4.br
-guiadetv	paw patrol patrulha canina	pawpatrolpatrulhacanina.br
-guiadetv	pawpatrolpatrulhacanina	pawpatrolpatrulhacanina.br
-guiadetv	pegadinhas just for laughs	pegadinhasjustforlaughs.br
 guiadetv	pegadinhasjustforlaughs	pegadinhasjustforlaughs.br
-guiadetv	pfl mma	pflmma.br
+guiadetv	pegadinhasjustforlaughs br	pegadinhasjustforlaughs.br
 guiadetv	pflmma	pflmma.br
+guiadetv	pflmma br	pflmma.br
 guiadetv	play tv	playtv.br
 guiadetv	playboy	playboytv.br
 guiadetv	playboytv	playboytv.br
 guiadetv	playtv	playtv.br
-guiadetv	playtv fast	playtvfast.br
 guiadetv	playtvfast	playtvfast.br
+guiadetv	playtvfast br	playtvfast.br
 guiadetv	plus sbt kids	sbtkids.br
 guiadetv	plussbtnovelas	plussbtnovelas.br
 guiadetv	plussbtshowdomilhao	plussbtshowdomilhao.br
-guiadetv	pluto filmes suspense	plutofilmessuspense.br
-guiadetv	pluto tv aliens	plutotvaliens.br
-guiadetv	pluto tv animais	plutotvanimais.br
-guiadetv	pluto tv anime	plutoanime.br
-guiadetv	pluto tv anime acao	plutotvanimeacao.br
-guiadetv	pluto tv bang bang	plutotvbangbang.br
-guiadetv	pluto tv canal uol	plutotvcanaluol.br
-guiadetv	pluto tv cine classicos	plutocineclassicos.br
-guiadetv	pluto tv cine comedia	plutocinecomedia.br
-guiadetv	pluto tv cine comedia romantica	plutocinecomediaromantica.br
-guiadetv	pluto tv cine crime	plutotvcinecrime.br
-guiadetv	pluto tv cine drama	plutocinedrama.br
-guiadetv	pluto tv cine familia	plutocinefamilia.br
-guiadetv	pluto tv cine inspiracao	plutotvcineinspiracao.br
-guiadetv	pluto tv cine romance	plutocineromance.br
-guiadetv	pluto tv cine sucessos	plutocinesucessos.br
-guiadetv	pluto tv cine terror	plutocineterror.br
-guiadetv	pluto tv cine trapalhoes	plutotvcinetrapalhoes.br
-guiadetv	pluto tv cozinha	plutocozinha.br
-guiadetv	pluto tv desenhos classicos	plutodesenhosclassicos.br
-guiadetv	pluto tv espirito de natal	plutotvespiritodenatal.br
-guiadetv	pluto tv esportes	plutotvesportes.br
-guiadetv	pluto tv ficcao cientifica	plutoficcaocientifica.br
-guiadetv	pluto tv filmes acao	plutofilmesacao.br
-guiadetv	pluto tv filmes aventura	plutotvfilmesaventura.br
-guiadetv	pluto tv filmes de luta	plutotvfilmesdeluta.br
-guiadetv	pluto tv filmes nacionais	plutofilmesnacionais.br
-guiadetv	pluto tv historia	plutohistoria.br
-guiadetv	pluto tv investigacao	plutoinvestigacao.br
-guiadetv	pluto tv junior	plutojunior.br
-guiadetv	pluto tv kfood	plutotvkfood.br
-guiadetv	pluto tv kids	plutokids.br
-guiadetv	pluto tv kids club	plutokidsclub.br
-guiadetv	pluto tv misterios	plutotvmisterios.br
-guiadetv	pluto tv natal em familia	plutotvnatalemfamilia.br
-guiadetv	pluto tv natureza	plutonatureza.br
-guiadetv	pluto tv negocio fechado	plutotvnegociofechado.br
-guiadetv	pluto tv netmovies	plutotvnetmovies.br
-guiadetv	pluto tv novelas	plutonovelas.br
-guiadetv	pluto tv paisagens por stingray	plutotvpaisagensporstingray.br
-guiadetv	pluto tv policial	plutotvpolicial.br
-guiadetv	pluto tv record news	plutotvrecordnews.br
-guiadetv	pluto tv retro	plutoretro.br
-guiadetv	pluto tv romance de natal	plutotvromancedenatal.br
-guiadetv	pluto tv series acao	plutotvseriesacao.br
-guiadetv	pluto tv series comedia	plutoseriescomedia.br
-guiadetv	pluto tv series criminais	plutotvseriescriminais.br
-guiadetv	pluto tv series drama	plutotvseriesdrama.br
-guiadetv	pluto tv series familia	plutotvseriesfamilia.br
-guiadetv	pluto tv series novelescas	plutotvseriesnovelescas.br
-guiadetv	pluto tv series sci fi	plutotvseriesscifi.br
-guiadetv	pluto tv shows por stingray	plutotvshowsporstingray.br
-guiadetv	pluto tv star trek	plutotvstartrek.br
-guiadetv	pluto tv terror trash	plutotvterrortrash.br
-guiadetv	pluto tv turbo	plutotvturbo.br
-guiadetv	pluto tv viagens	plutoviagens.br
-guiadetv	pluto tv vida real	plutotvvidareal.br
+guiadetv	plussbtshowdomilhao br	plussbtshowdomilhao.br
 guiadetv	plutoanime	plutoanime.br
+guiadetv	plutoanime br	plutoanime.br
 guiadetv	plutocineclassicos	plutocineclassicos.br
+guiadetv	plutocineclassicos br	plutocineclassicos.br
 guiadetv	plutocinecomedia	plutocinecomedia.br
+guiadetv	plutocinecomedia br	plutocinecomedia.br
 guiadetv	plutocinecomediaromantica	plutocinecomediaromantica.br
+guiadetv	plutocinecomediaromantica br	plutocinecomediaromantica.br
 guiadetv	plutocinedrama	plutocinedrama.br
+guiadetv	plutocinedrama br	plutocinedrama.br
 guiadetv	plutocinefamilia	plutocinefamilia.br
+guiadetv	plutocinefamilia br	plutocinefamilia.br
 guiadetv	plutocineromance	plutocineromance.br
+guiadetv	plutocineromance br	plutocineromance.br
 guiadetv	plutocinesucessos	plutocinesucessos.br
+guiadetv	plutocinesucessos br	plutocinesucessos.br
 guiadetv	plutocineterror	plutocineterror.br
+guiadetv	plutocineterror br	plutocineterror.br
 guiadetv	plutocozinha	plutocozinha.br
+guiadetv	plutocozinha br	plutocozinha.br
 guiadetv	plutodesenhosclassicos	plutodesenhosclassicos.br
+guiadetv	plutodesenhosclassicos br	plutodesenhosclassicos.br
 guiadetv	plutoficcaocientifica	plutoficcaocientifica.br
+guiadetv	plutoficcaocientifica br	plutoficcaocientifica.br
 guiadetv	plutofilmesacao	plutofilmesacao.br
+guiadetv	plutofilmesacao br	plutofilmesacao.br
 guiadetv	plutofilmesnacionais	plutofilmesnacionais.br
+guiadetv	plutofilmesnacionais br	plutofilmesnacionais.br
 guiadetv	plutofilmessuspense	plutofilmessuspense.br
+guiadetv	plutofilmessuspense br	plutofilmessuspense.br
 guiadetv	plutohistoria	plutohistoria.br
+guiadetv	plutohistoria br	plutohistoria.br
 guiadetv	plutoinvestigacao	plutoinvestigacao.br
+guiadetv	plutoinvestigacao br	plutoinvestigacao.br
 guiadetv	plutojunior	plutojunior.br
+guiadetv	plutojunior br	plutojunior.br
 guiadetv	plutokids	plutokids.br
+guiadetv	plutokids br	plutokids.br
 guiadetv	plutokidsclub	plutokidsclub.br
+guiadetv	plutokidsclub br	plutokidsclub.br
 guiadetv	plutonatureza	plutonatureza.br
+guiadetv	plutonatureza br	plutonatureza.br
 guiadetv	plutonovelas	plutonovelas.br
+guiadetv	plutonovelas br	plutonovelas.br
 guiadetv	plutoretro	plutoretro.br
+guiadetv	plutoretro br	plutoretro.br
 guiadetv	plutoseriescomedia	plutoseriescomedia.br
+guiadetv	plutoseriescomedia br	plutoseriescomedia.br
 guiadetv	plutotvaliens	plutotvaliens.br
+guiadetv	plutotvaliens br	plutotvaliens.br
 guiadetv	plutotvanimais	plutotvanimais.br
+guiadetv	plutotvanimais br	plutotvanimais.br
 guiadetv	plutotvanimeacao	plutotvanimeacao.br
+guiadetv	plutotvanimeacao br	plutotvanimeacao.br
 guiadetv	plutotvbangbang	plutotvbangbang.br
+guiadetv	plutotvbangbang br	plutotvbangbang.br
 guiadetv	plutotvcanaluol	plutotvcanaluol.br
+guiadetv	plutotvcanaluol br	plutotvcanaluol.br
 guiadetv	plutotvcinecrime	plutotvcinecrime.br
+guiadetv	plutotvcinecrime br	plutotvcinecrime.br
 guiadetv	plutotvcineinspiracao	plutotvcineinspiracao.br
+guiadetv	plutotvcineinspiracao br	plutotvcineinspiracao.br
 guiadetv	plutotvcinetrapalhoes	plutotvcinetrapalhoes.br
+guiadetv	plutotvcinetrapalhoes br	plutotvcinetrapalhoes.br
 guiadetv	plutotvespiritodenatal	plutotvespiritodenatal.br
+guiadetv	plutotvespiritodenatal br	plutotvespiritodenatal.br
 guiadetv	plutotvesportes	plutotvesportes.br
+guiadetv	plutotvesportes br	plutotvesportes.br
 guiadetv	plutotvfilmesaventura	plutotvfilmesaventura.br
+guiadetv	plutotvfilmesaventura br	plutotvfilmesaventura.br
 guiadetv	plutotvfilmesdeluta	plutotvfilmesdeluta.br
+guiadetv	plutotvfilmesdeluta br	plutotvfilmesdeluta.br
 guiadetv	plutotvkfood	plutotvkfood.br
+guiadetv	plutotvkfood br	plutotvkfood.br
 guiadetv	plutotvmisterios	plutotvmisterios.br
+guiadetv	plutotvmisterios br	plutotvmisterios.br
 guiadetv	plutotvnatalemfamilia	plutotvnatalemfamilia.br
+guiadetv	plutotvnatalemfamilia br	plutotvnatalemfamilia.br
 guiadetv	plutotvnegociofechado	plutotvnegociofechado.br
+guiadetv	plutotvnegociofechado br	plutotvnegociofechado.br
 guiadetv	plutotvnetmovies	plutotvnetmovies.br
+guiadetv	plutotvnetmovies br	plutotvnetmovies.br
 guiadetv	plutotvpaisagensporstingray	plutotvpaisagensporstingray.br
+guiadetv	plutotvpaisagensporstingray br	plutotvpaisagensporstingray.br
 guiadetv	plutotvpolicial	plutotvpolicial.br
+guiadetv	plutotvpolicial br	plutotvpolicial.br
 guiadetv	plutotvrecordnews	plutotvrecordnews.br
+guiadetv	plutotvrecordnews br	plutotvrecordnews.br
 guiadetv	plutotvromancedenatal	plutotvromancedenatal.br
+guiadetv	plutotvromancedenatal br	plutotvromancedenatal.br
 guiadetv	plutotvseriesacao	plutotvseriesacao.br
+guiadetv	plutotvseriesacao br	plutotvseriesacao.br
 guiadetv	plutotvseriescriminais	plutotvseriescriminais.br
+guiadetv	plutotvseriescriminais br	plutotvseriescriminais.br
 guiadetv	plutotvseriesdrama	plutotvseriesdrama.br
+guiadetv	plutotvseriesdrama br	plutotvseriesdrama.br
 guiadetv	plutotvseriesfamilia	plutotvseriesfamilia.br
+guiadetv	plutotvseriesfamilia br	plutotvseriesfamilia.br
 guiadetv	plutotvseriesnovelescas	plutotvseriesnovelescas.br
+guiadetv	plutotvseriesnovelescas br	plutotvseriesnovelescas.br
 guiadetv	plutotvseriesscifi	plutotvseriesscifi.br
+guiadetv	plutotvseriesscifi br	plutotvseriesscifi.br
 guiadetv	plutotvshowsporstingray	plutotvshowsporstingray.br
+guiadetv	plutotvshowsporstingray br	plutotvshowsporstingray.br
 guiadetv	plutotvstartrek	plutotvstartrek.br
+guiadetv	plutotvstartrek br	plutotvstartrek.br
 guiadetv	plutotvterrortrash	plutotvterrortrash.br
+guiadetv	plutotvterrortrash br	plutotvterrortrash.br
 guiadetv	plutotvturbo	plutotvturbo.br
+guiadetv	plutotvturbo br	plutotvturbo.br
 guiadetv	plutotvvidareal	plutotvvidareal.br
+guiadetv	plutotvvidareal br	plutotvvidareal.br
 guiadetv	plutoviagens	plutoviagens.br
+guiadetv	plutoviagens br	plutoviagens.br
 guiadetv	pokemon	pokemon.br
+guiadetv	pokemon br	pokemon.br
 guiadetv	polishop	polishop.br
 guiadetv	popeye	popeye.br
+guiadetv	popeye br	popeye.br
 guiadetv	portatv	portatv.br
+guiadetv	portatv br	portatv.br
 guiadetv	premiere	premiere.br
 guiadetv	premiere 2	premiere2.br
 guiadetv	premiere 3	premiere3.br
@@ -871,7 +883,6 @@ guiadetv	premiere 5	premiere5.br
 guiadetv	premiere 6	premiere6.br
 guiadetv	premiere 7	premiere7.br
 guiadetv	premiere 8	premiere8.br
-guiadetv	premiere 8 mosaico	premiere8mosaico.br
 guiadetv	premiere 9	premiere9.br
 guiadetv	premiere clubes	premiereclubes.br
 guiadetv	premiere2	premiere2.br
@@ -882,6 +893,7 @@ guiadetv	premiere6	premiere6.br
 guiadetv	premiere7	premiere7.br
 guiadetv	premiere8	premiere8.br
 guiadetv	premiere8mosaico	premiere8mosaico.br
+guiadetv	premiere8mosaico br	premiere8mosaico.br
 guiadetv	premiere9	premiere9.br
 guiadetv	premiereclubes	premiereclubes.br
 guiadetv	prime box	primeboxbrazil.br
@@ -892,17 +904,16 @@ guiadetv	prime video sports	primevideosport.br
 guiadetv	primeboxbrazil	primeboxbrazil.br
 guiadetv	primevideo sport	primevideosport.br
 guiadetv	primevideosport	primevideosport.br
-guiadetv	pronto socorro historias de emergencia	prontosocorrohistoriasdeemergencia.br
 guiadetv	prontosocorrohistoriasdeemergencia	prontosocorrohistoriasdeemergencia.br
-guiadetv	racer brasil	racerbrasilplus.br
+guiadetv	prontosocorrohistoriasdeemergencia br	prontosocorrohistoriasdeemergencia.br
 guiadetv	racerbrasil	racerbrasil.br
 guiadetv	racerbrasilplus	racerbrasilplus.br
+guiadetv	racerbrasilplus br	racerbrasilplus.br
 guiadetv	rai international	raiinternational.br
 guiadetv	rai italia	raiitalia.br
 guiadetv	raiinternational	raiinternational.br
 guiadetv	raiitalia	raiitalia.br
 guiadetv	rb news	rbnews.br
-guiadetv	rba tv	rbatv.br
 guiadetv	rbatv	rbatv.br
 guiadetv	rbi	rbitv.br
 guiadetv	rbitv	rbitv.br
@@ -922,22 +933,16 @@ guiadetv	rbtv	rbtv.br
 guiadetv	receitas fast	receitasfast.br
 guiadetv	receitasfast	receitasfast.br
 guiadetv	record	record.br
-guiadetv	record bahia	recordbahia.br
-guiadetv	record belem	recordtvbelem.br
 guiadetv	record belo horizonte	recordbelohorizonte.br
 guiadetv	record brasilia	recordtvbrasilia.br
 guiadetv	record campinas	recordcampinas.br
 guiadetv	record go	recordtvgoias.br
-guiadetv	record guaiba rs	recordguaibars.br
 guiadetv	record interior	recordinterior.br
-guiadetv	record interior sp ribeirao preto	recordinteriorspribeiraopreto.br
 guiadetv	record litoral	recordlitoral.br
-guiadetv	record litoral e vale santos	recordlitoralevalesantos.br
 guiadetv	record manaus	recordtvmanaus.br
 guiadetv	record minas	recordtvminas.br
 guiadetv	record natal	recordnatal.br
 guiadetv	record news	recordnews.br
-guiadetv	record news internacional	recordnewsinternacional.br
 guiadetv	record para	recordpara.br
 guiadetv	record paulista	recordtvpaulista.br
 guiadetv	record ric tv oeste	recordrictvoeste.br
@@ -949,16 +954,17 @@ guiadetv	record tv minas bh	recordtvminas.br
 guiadetv	record tv rio preto	recordtvriopreto.br
 guiadetv	record vila real	recordtvvilareal.br
 guiadetv	recordbahia	recordbahia.br
+guiadetv	recordbahia br	recordbahia.br
 guiadetv	recordbelohorizonte	recordbelohorizonte.br
 guiadetv	recordcampinas	recordcampinas.br
 guiadetv	recordguaibars	recordguaibars.br
+guiadetv	recordguaibars br	recordguaibars.br
 guiadetv	recordinterior	recordinterior.br
-guiadetv	recordinteriorspribeiraopreto	recordinteriorspribeiraopreto.br
 guiadetv	recordlitoral	recordlitoral.br
-guiadetv	recordlitoralevalesantos	recordlitoralevalesantos.br
 guiadetv	recordnatal	recordnatal.br
 guiadetv	recordnews	recordnews.br
 guiadetv	recordnewsinternacional	recordnewsinternacional.br
+guiadetv	recordnewsinternacional br	recordnewsinternacional.br
 guiadetv	recordpara	recordpara.br
 guiadetv	recordrictvoeste	recordrictvoeste.br
 guiadetv	recordrs	recordrs.br
@@ -980,23 +986,18 @@ guiadetv	recordtvpaulista	recordtvpaulista.br
 guiadetv	recordtvrio	recordtvrio.br
 guiadetv	recordtvriopreto	recordtvriopreto.br
 guiadetv	recordtvvilareal	recordtvvilareal.br
-guiadetv	red bull tv	redbulltv.br
 guiadetv	redbulltv	redbulltv.br
+guiadetv	redbulltv br	redbulltv.br
 guiadetv	rede 21	rede21.br
 guiadetv	rede amazonas arquemes	globoredeamazonasarquemes.br
 guiadetv	rede amazonica	redeamazonica.br
-guiadetv	rede amazonica boa vista	redeamazonicaboavista.br
 guiadetv	rede amazonica manaus	redeamazonicamanaus.br
-guiadetv	rede amazonica porto velho	redeamazonicaportovelho.br
-guiadetv	rede amazonica rio branco	redeamazonicariobranco.br
 guiadetv	rede brasil	redebrasil.br
 guiadetv	rede familia	redefamilia.br
 guiadetv	rede globo	redeglobo.br
 guiadetv	rede globo sao paulo	tvglobosaopaulo.br
 guiadetv	rede globo sp	tvglobosaopaulo.br
 guiadetv	rede internacional de televisao	rittv.br
-guiadetv	rede mais	redemais.br
-guiadetv	rede mais familia	tvmaisfamilia.br
 guiadetv	rede massa	redemassa.br
 guiadetv	rede massa sbt	redemassasbt.br
 guiadetv	rede metropole	redemetropole.br
@@ -1013,14 +1014,16 @@ guiadetv	rede vida	redevida.br
 guiadetv	rede21	rede21.br
 guiadetv	redeamazonica	redeamazonica.br
 guiadetv	redeamazonicaboavista	redeamazonicaboavista.br
+guiadetv	redeamazonicaboavista br	redeamazonicaboavista.br
 guiadetv	redeamazonicamanaus	redeamazonicamanaus.br
 guiadetv	redeamazonicaportovelho	redeamazonicaportovelho.br
+guiadetv	redeamazonicaportovelho br	redeamazonicaportovelho.br
 guiadetv	redeamazonicariobranco	redeamazonicariobranco.br
+guiadetv	redeamazonicariobranco br	redeamazonicariobranco.br
 guiadetv	redebrasil	redebrasil.br
 guiadetv	redefamilia	redefamilia.br
 guiadetv	redeglobo	redeglobo.br
 guiadetv	redegospel	redegospel.br
-guiadetv	redemais	redemais.br
 guiadetv	redemassa	redemassa.br
 guiadetv	redemassasbt	redemassasbt.br
 guiadetv	redemetropole	redemetropole.br
@@ -1029,30 +1032,30 @@ guiadetv	redeseculo21	redeseculo21.br
 guiadetv	redesim	redesim.br
 guiadetv	redesuper	redesuper.br
 guiadetv	redesuperplus	redesuperplus.br
+guiadetv	redesuperplus br	redesuperplus.br
 guiadetv	redetv	redetv.br
 guiadetv	redetv hd	redetv.br
 guiadetv	redetves	redetves.br
 guiadetv	redevida	redevida.br
 guiadetv	rftv	rftv.br
+guiadetv	rftv br	rftv.br
 guiadetv	ric tv	rictv.br
 guiadetv	ric tv maringa	rictvmaringa.br
 guiadetv	rictv	rictv.br
-guiadetv	rictv curitiba	rictvcuritiba.br
-guiadetv	rictvcuritiba	rictvcuritiba.br
 guiadetv	rictvmaringa	rictvmaringa.br
 guiadetv	rit	rittv.br
 guiadetv	rittv	rittv.br
-guiadetv	romance channel	romancechannel.br
 guiadetv	romancechannel	romancechannel.br
-guiadetv	rookie blue	rookieblue.br
+guiadetv	romancechannel br	romancechannel.br
 guiadetv	rookieblue	rookieblue.br
-guiadetv	rpc curitiba	rpctvcuritiba.br
+guiadetv	rookieblue br	rookieblue.br
 guiadetv	rpc foz do iguacu tv globo	rpctvfozdoiguacu.br
 guiadetv	rpc guarapuava	globorpctvguarapuava.br
 guiadetv	rpc guarapuava tv globo	globorpctvguarapuava.br
 guiadetv	rpc londrina	rpclondrina.br
 guiadetv	rpc maringa	rpctvmaringa.br
 guiadetv	rpc paranavai	rpctvparanavai.br
+guiadetv	rpc tv curitiba	rpctvcuritiba.br
 guiadetv	rpc tv foz do iguacu	rpctvfozdoiguacu.br
 guiadetv	rpc tv maringa	rpctvmaringa.br
 guiadetv	rpc tv paranavai	rpctvparanavai.br
@@ -1064,28 +1067,28 @@ guiadetv	rpctvmaringa	rpctvmaringa.br
 guiadetv	rpctvparanavai	rpctvparanavai.br
 guiadetv	rpctvpontagrossa	rpctvpontagrossa.br
 guiadetv	runtime	runtime.br
-guiadetv	runtime acao	runtimeacao.br
-guiadetv	runtime cinespanto	runtimecinespanto.br
-guiadetv	runtime comedia	runtimecomedia.br
-guiadetv	runtime crime	runtimecrime.br
-guiadetv	runtime familia	runtimefamilia.br
-guiadetv	runtime romance	runtimeromance.br
+guiadetv	runtime br	runtime.br
 guiadetv	runtimeacao	runtimeacao.br
+guiadetv	runtimeacao br	runtimeacao.br
 guiadetv	runtimecinespanto	runtimecinespanto.br
+guiadetv	runtimecinespanto br	runtimecinespanto.br
 guiadetv	runtimecomedia	runtimecomedia.br
+guiadetv	runtimecomedia br	runtimecomedia.br
 guiadetv	runtimecrime	runtimecrime.br
+guiadetv	runtimecrime br	runtimecrime.br
 guiadetv	runtimefamilia	runtimefamilia.br
+guiadetv	runtimefamilia br	runtimefamilia.br
 guiadetv	runtimeromance	runtimeromance.br
+guiadetv	runtimeromance br	runtimeromance.br
 guiadetv	sabor arte	saborarte.br
-guiadetv	sabor arte 2	saborarte2.br
 guiadetv	saborarte	saborarte.br
 guiadetv	saborarte2	saborarte2.br
-guiadetv	salon line	salonline.br
+guiadetv	saborarte2 br	saborarte2.br
 guiadetv	salonline	salonline.br
-guiadetv	sato	satoplus.br
+guiadetv	salonline br	salonline.br
 guiadetv	satoplus	satoplus.br
+guiadetv	satoplus br	satoplus.br
 guiadetv	sbt	sbtnacional.br
-guiadetv	sbt amazonas	sbtamazonas.br
 guiadetv	sbt brasil	sbtnacional.br
 guiadetv	sbt central	sbtcentral.br
 guiadetv	sbt cuiaba	sbtcuiaba.br
@@ -1105,14 +1108,13 @@ guiadetv	sbt rede massa tv naipi	sbtredemassatvnaipi.br
 guiadetv	sbt ribeirao	sbtribeirao.br
 guiadetv	sbt rio	sbtrio.br
 guiadetv	sbt rj	sbtrj.br
-guiadetv	sbt rp	sbtrp.br
 guiadetv	sbt rs	sbtrs.br
-guiadetv	sbt show do milhao	plussbtshowdomilhao.br
 guiadetv	sbt sp	sbtnacional.br
 guiadetv	sbt tv difusora ma	sbttvdifusora.br
 guiadetv	sbt vtv santos	vtvsantos.br
 guiadetv	sbt vtv santos campinas	vtvsantos.br
 guiadetv	sbtamazonas	sbtamazonas.br
+guiadetv	sbtamazonas br	sbtamazonas.br
 guiadetv	sbtcentral	sbtcentral.br
 guiadetv	sbtcuiaba	sbtcuiaba.br
 guiadetv	sbtinterior	sbtinterior.br
@@ -1128,83 +1130,83 @@ guiadetv	sbtredemassatvnaipi	sbtredemassatvnaipi.br
 guiadetv	sbtribeirao	sbtribeirao.br
 guiadetv	sbtrio	sbtrio.br
 guiadetv	sbtrj	sbtrj.br
-guiadetv	sbtrp	sbtrp.br
 guiadetv	sbtrs	sbtrs.br
 guiadetv	sbtsinop	sbtsinop.br
 guiadetv	sbttvdifusora	sbttvdifusora.br
 guiadetv	scc sbt	sccsbt.br
 guiadetv	sccsbt	sccsbt.br
+guiadetv	sesc tv	sesctv.br
 guiadetv	sesctv	sesctv.br
-guiadetv	sessao trash	sessaotrash.br
 guiadetv	sessaotrash	sessaotrash.br
+guiadetv	sessaotrash br	sessaotrash.br
 guiadetv	sexprive	sexprive.br
 guiadetv	sextreme	sextreme.br
 guiadetv	sexy hot	sexyhot.br
 guiadetv	sexyhot	sexyhot.br
-guiadetv	sft combat	sftcombat.br
 guiadetv	sftcombat	sftcombat.br
+guiadetv	sftcombat br	sftcombat.br
 guiadetv	shoptime	shoptime.br
 guiadetv	sic internacional	sicinternacional.br
 guiadetv	sic international	sicinternacional.br
 guiadetv	sic tv	sictv.br
 guiadetv	sicinternacional	sicinternacional.br
 guiadetv	sictv	sictv.br
-guiadetv	smithsonian channel pluto tv	smithsonianchannelplutotv.br
 guiadetv	smithsonianchannelplutotv	smithsonianchannelplutotv.br
+guiadetv	smithsonianchannelplutotv br	smithsonianchannelplutotv.br
 guiadetv	sobrevivi	sobrevivi.br
+guiadetv	sobrevivi br	sobrevivi.br
 guiadetv	sony	sonychannel.br
 guiadetv	sony channel	sonychannel.br
 guiadetv	sony movies	sonymovies.br
 guiadetv	sony movies brazil	sonymovies.br
-guiadetv	sony one shark tank brasil	sonyonesharktankbrasil.br
 guiadetv	sonychannel	sonychannel.br
 guiadetv	sonymovies	sonymovies.br
 guiadetv	sonyonesharktankbrasil	sonyonesharktankbrasil.br
-guiadetv	south park colecao cartman	southparkcolecaocartman.br
-guiadetv	south park colecao kenny	southparkcolecaokenny.br
-guiadetv	south park colecao kyle	southparkcolecaokyle.br
-guiadetv	south park colecao stan	southparkcolecaostan.br
+guiadetv	sonyonesharktankbrasil br	sonyonesharktankbrasil.br
 guiadetv	southparkcolecaocartman	southparkcolecaocartman.br
+guiadetv	southparkcolecaocartman br	southparkcolecaocartman.br
 guiadetv	southparkcolecaokenny	southparkcolecaokenny.br
+guiadetv	southparkcolecaokenny br	southparkcolecaokenny.br
 guiadetv	southparkcolecaokyle	southparkcolecaokyle.br
+guiadetv	southparkcolecaokyle br	southparkcolecaokyle.br
 guiadetv	southparkcolecaostan	southparkcolecaostan.br
+guiadetv	southparkcolecaostan br	southparkcolecaostan.br
 guiadetv	space	space.br
-guiadetv	sparktv	sparktvplus.br
 guiadetv	sparktvplus	sparktvplus.br
+guiadetv	sparktvplus br	sparktvplus.br
 guiadetv	sportv	sportv.br
 guiadetv	sportv 2	sportv2.br
 guiadetv	sportv 3	sportv3.br
-guiadetv	sportv 4	sportv4.br
 guiadetv	sportv2	sportv2.br
 guiadetv	sportv3	sportv3.br
 guiadetv	sportv4	sportv4.br
+guiadetv	sportv4 br	sportv4.br
 guiadetv	sportynet	sportynet.br
 guiadetv	sportynet 1	sportynetplus1.br
 guiadetv	sportynet 2	sportynetplus2.br
 guiadetv	sportynet 3	sportynetplus3.br
 guiadetv	sportynetplus	sportynetplus.br
 guiadetv	sportynetplus1	sportynetplus1.br
-guiadetv	sportynetplus1plus	sportynetplus1plus.br
 guiadetv	sportynetplus2	sportynetplus2.br
 guiadetv	sportynetplus3	sportynetplus3.br
 guiadetv	star channel	starchannel.br
 guiadetv	starchannel	starchannel.br
-guiadetv	stingray cityscapes	stingraycityscapes.br
-guiadetv	stingray hits brasileiros	stingrayhitsbrasileiros.br
 guiadetv	stingraycityscapes	stingraycityscapes.br
+guiadetv	stingraycityscapes br	stingraycityscapes.br
 guiadetv	stingrayhitsbrasileiros	stingrayhitsbrasileiros.br
+guiadetv	stingrayhitsbrasileiros br	stingrayhitsbrasileiros.br
 guiadetv	studio universal	studiouniversal.br
 guiadetv	studiouniversal	studiouniversal.br
-guiadetv	super onze	superonze.br
 guiadetv	supermix	supermix.br
 guiadetv	superonze	superonze.br
+guiadetv	superonze br	superonze.br
 guiadetv	syfy	syfy.br
-guiadetv	tastemade casa	tastemadecasa.br
-guiadetv	tastemade food	tastemadefood.br
-guiadetv	tastemade viagem	tastemadeviagem.br
 guiadetv	tastemadecasa	tastemadecasa.br
+guiadetv	tastemadecasa br	tastemadecasa.br
 guiadetv	tastemadefood	tastemadefood.br
+guiadetv	tastemadefood br	tastemadefood.br
 guiadetv	tastemadeviagem	tastemadeviagem.br
+guiadetv	tastemadeviagem br	tastemadeviagem.br
 guiadetv	tbc	tbc.br
 guiadetv	tbs	tbs.br
 guiadetv	tcm	tcm.br
@@ -1222,25 +1224,21 @@ guiadetv	telecinefun	telecinefun.br
 guiadetv	telecinepipoca	telecinepipoca.br
 guiadetv	telecinepremium	telecinepremium.br
 guiadetv	telecinetouch	telecinetouch.br
-guiadetv	tempero de fim de ano	temperodefimdeano.br
 guiadetv	temperodefimdeano	temperodefimdeano.br
+guiadetv	temperodefimdeano br	temperodefimdeano.br
 guiadetv	terra viva	terraviva.br
 guiadetv	terraviva	terraviva.br
 guiadetv	testes de apps mediaroom	testesdeappsmediaroom.br
 guiadetv	testesdeappsmediaroom	testesdeappsmediaroom.br
-guiadetv	th band litoral	thplusbandlitoral.br
-guiadetv	th record campinas	thplusrecordcampinas.br
-guiadetv	th sbt interior	thplussbtinterior.br
 guiadetv	the history channel	history.br
-guiadetv	the nanny	thenanny.br
-guiadetv	the pet collective	thepetcollective.br
-guiadetv	the walking dead by amc	thewalkingdeadbyamc.br
 guiadetv	thenanny	thenanny.br
+guiadetv	thenanny br	thenanny.br
 guiadetv	thepetcollective	thepetcollective.br
+guiadetv	thepetcollective br	thepetcollective.br
 guiadetv	thewalkingdeadbyamc	thewalkingdeadbyamc.br
-guiadetv	thplusbandlitoral	thplusbandlitoral.br
+guiadetv	thewalkingdeadbyamc br	thewalkingdeadbyamc.br
 guiadetv	thplusrecordcampinas	thplusrecordcampinas.br
-guiadetv	thplussbtinterior	thplussbtinterior.br
+guiadetv	thplusrecordcampinas br	thplusrecordcampinas.br
 guiadetv	tiktok radio brasil	tiktokradiobrasil.br
 guiadetv	tiktokradiobrasil	tiktokradiobrasil.br
 guiadetv	times brasil	timesbrasil.br
@@ -1254,14 +1252,11 @@ guiadetv	tnt series	tntseries.br
 guiadetv	tntnovelas	tntnovelas.br
 guiadetv	tntseries	tntseries.br
 guiadetv	to tv anhanguera palmas	totvanhanguerapalmas.br
-guiadetv	todo mundo odeia o chris	todomundoodeiaochris.br
-guiadetv	todomundoodeiaochris	todomundoodeiaochris.br
 guiadetv	tokusato	tokusato.br
-guiadetv	toon goggles	toongoggles.br
+guiadetv	tokusato br	tokusato.br
 guiadetv	tooncast	tooncast.br
-guiadetv	toongoggles	toongoggles.br
-guiadetv	topa ou nao topa eua	topaounaotopaeua.br
 guiadetv	topaounaotopaeua	topaounaotopaeua.br
+guiadetv	topaounaotopaeua br	topaounaotopaeua.br
 guiadetv	totvanhanguerapalmas	totvanhanguerapalmas.br
 guiadetv	trace brasil	racerbrasil.br
 guiadetv	travel box	travelboxbrazil.br
@@ -1275,12 +1270,13 @@ guiadetv	travel food hd	travelfood.br
 guiadetv	travelboxbrazil	travelboxbrazil.br
 guiadetv	travelfood	travelfood.br
 guiadetv	travelxp	travelxp.br
+guiadetv	travelxp br	travelxp.br
 guiadetv	trip brasil channel	tripbrasilchannel.br
 guiadetv	tripbrasilchannel	tripbrasilchannel.br
 guiadetv	tru tv	trutv.br
 guiadetv	trutv	trutv.br
-guiadetv	turma da monica	turmadamonica.br
 guiadetv	turmadamonica	turmadamonica.br
+guiadetv	turmadamonica br	turmadamonica.br
 guiadetv	turner classic movies	tcm.br
 guiadetv	tv a critica	tvacritica.br
 guiadetv	tv alterosa	tvalterosa.br
@@ -1295,7 +1291,6 @@ guiadetv	tv arapuan	tvarapuan.br
 guiadetv	tv aratu	tvaratu.br
 guiadetv	tv arquemes	globoredeamazonasarquemes.br
 guiadetv	tv asa branca	tvasabranca.br
-guiadetv	tv asa branca al	tvasabrancaal.br
 guiadetv	tv atalaia	tvatalaia.br
 guiadetv	tv bahia	tvbahia.br
 guiadetv	tv barriga verde	tvbarrigaverde.br
@@ -1312,18 +1307,15 @@ guiadetv	tv catarina	tvcatarina.br
 guiadetv	tv centro america	tvcentroamerica.br
 guiadetv	tv cidade	sbtsinop.br
 guiadetv	tv cidade fortaleza	tvcidadefortaleza.br
-guiadetv	tv cidade sao luis	tvcidadesaoluis.br
 guiadetv	tv cidade verde	tvcidadeverde.br
 guiadetv	tv climatempo	climatempo.br
 guiadetv	tv clube	tvclube.br
 guiadetv	tv comunitaria	tvcomunitaria.br
-guiadetv	tv conquista	tvconquista.br
 guiadetv	tv correio	tvcorreio.br
 guiadetv	tv cultura	tvcultura.br
 guiadetv	tv cultura nacional	tvcultura.br
 guiadetv	tv cultura paulista	tvculturapaulista.br
 guiadetv	tv diario	tvdiario.br
-guiadetv	tv diario ce	tvdiarioce.br
 guiadetv	tv diario mogi das cruzes	tvdiariomogidascruzes.br
 guiadetv	tv escola	tvescola.br
 guiadetv	tv espanha	tvespanha.br
@@ -1343,15 +1335,10 @@ guiadetv	tv globo rio	tvgloboriodejaneiro.br
 guiadetv	tv globo rpc cascavel	tvgloborpccascavel.br
 guiadetv	tv globo sao paulo	tvglobosaopaulo.br
 guiadetv	tv grande rio	tvgranderio.br
-guiadetv	tv guararapes	tvguararapes.br
 guiadetv	tv integracao	tvintegracao.br
 guiadetv	tv integracao araxa	tvintegracaoaraxa.br
 guiadetv	tv integracao ituiutaba	tvintegracaoituiutaba.br
-guiadetv	tv integracao juiz de fora	tvintegracaojuizdefora.br
-guiadetv	tv integracao uberaba	tvintegracaouberaba.br
-guiadetv	tv integracao uberlandia	tvintegracaouberlandia.br
 guiadetv	tv jangadeiro	tvjangadeiro.br
-guiadetv	tv jornal	tvjornal.br
 guiadetv	tv justica	tvjustica.br
 guiadetv	tv korea	tvkorea.br
 guiadetv	tv leste	tvleste.br
@@ -1359,12 +1346,9 @@ guiadetv	tv liberal belem	globotvliberalbelem.br
 guiadetv	tv liberal belem tv globo	globotvliberalbelem.br
 guiadetv	tv mais familia	tvmaisfamilia.br
 guiadetv	tv maringa	tvmaringa.br
-guiadetv	tv mirante sao luis	tvmirantesaoluis.br
 guiadetv	tv mirante tv globo	tvmirante.br
 guiadetv	tv morena	tvmorena.br
-guiadetv	tv morena corumba	tvmorenacorumba.br
 guiadetv	tv morena ponta pora	tvmorenapontapora.br
-guiadetv	tv nova nordeste	tvnovanordeste.br
 guiadetv	tv novo tempo	novotempo.br
 guiadetv	tv oeste	tvoeste.br
 guiadetv	tv pai eterno	tvpaieterno.br
@@ -1373,10 +1357,8 @@ guiadetv	tv pampa	tvpampa.br
 guiadetv	tv pampa sul rede tv	tvpampasulredetv.br
 guiadetv	tv paraiba	globotvparaiba.br
 guiadetv	tv parana turismo	tvparanaturismo.br
-guiadetv	tv paranaiba	tvparanaiba.br
 guiadetv	tv paranaiba record tv	tvparanaibarecordtv.br
 guiadetv	tv ponta negra	tvpontanegra.br
-guiadetv	tv ponta verde	tvpontaverde.br
 guiadetv	tv ra tim bum	tvratimbum.br
 guiadetv	tv record	record.br
 guiadetv	tv rede gospel	redegospel.br
@@ -1387,7 +1369,6 @@ guiadetv	tv sergipe	tvsergipe.br
 guiadetv	tv serra dourada	tvserradourada.br
 guiadetv	tv sorocaba	tvsorocaba.br
 guiadetv	tv sucesso	tvsucesso.br
-guiadetv	tv tambau	tvtambau.br
 guiadetv	tv tapajos	tvtapajos.br
 guiadetv	tv taroba	tvtaroba.br
 guiadetv	tv taroba cascavel	tvtarobacascavel.br
@@ -1402,7 +1383,6 @@ guiadetv	tv terceiro anjo	tvterceiroanjo.br
 guiadetv	tv thathi	tvthathi.br
 guiadetv	tv tibagi	tvtibagi.br
 guiadetv	tv tribuna	tvtribuna.br
-guiadetv	tv tribuna pe	tvtribunape.br
 guiadetv	tv tribuna santos	tvtribunasantos.br
 guiadetv	tv tropical	tvtropical.br
 guiadetv	tv universitaria	tvuniversitaria.br
@@ -1411,11 +1391,10 @@ guiadetv	tv vanguarda taubate	tvvanguardataubate.br
 guiadetv	tv verdes mares	tvverdesmares.br
 guiadetv	tv vila real	recordtvvilareal.br
 guiadetv	tv vitoria	tvvitoria.br
-guiadetv	tv vitoriosa	tvvitoriosa.br
 guiadetv	tv vitoriosa sbt	tvvitoriosasbt.br
-guiadetv	tv5 monde amerique latine	tv5mondeameriquelatine.br
 guiadetv	tv5monde	tv5monde.br
 guiadetv	tv5mondeameriquelatine	tv5mondeameriquelatine.br
+guiadetv	tv5mondeameriquelatine br	tv5mondeameriquelatine.br
 guiadetv	tvacritica	tvacritica.br
 guiadetv	tvalterosa	tvalterosa.br
 guiadetv	tvalterosaleste	tvalterosaleste.br
@@ -1427,6 +1406,7 @@ guiadetv	tvarapuan	tvarapuan.br
 guiadetv	tvaratu	tvaratu.br
 guiadetv	tvasabranca	tvasabranca.br
 guiadetv	tvasabrancaal	tvasabrancaal.br
+guiadetv	tvasabrancaal br	tvasabrancaal.br
 guiadetv	tvatalaia	tvatalaia.br
 guiadetv	tvb band	tvbband.br
 guiadetv	tvb campinas	tvbcampinas.br
@@ -1445,16 +1425,19 @@ guiadetv	tvcatarina	tvcatarina.br
 guiadetv	tvcentroamerica	tvcentroamerica.br
 guiadetv	tvcidadefortaleza	tvcidadefortaleza.br
 guiadetv	tvcidadesaoluis	tvcidadesaoluis.br
+guiadetv	tvcidadesaoluis br	tvcidadesaoluis.br
 guiadetv	tvcidadeverde	tvcidadeverde.br
 guiadetv	tvclube	tvclube.br
 guiadetv	tvcom df	tvcomunitaria.br
 guiadetv	tvcomunitaria	tvcomunitaria.br
 guiadetv	tvconquista	tvconquista.br
+guiadetv	tvconquista br	tvconquista.br
 guiadetv	tvcorreio	tvcorreio.br
 guiadetv	tvcultura	tvcultura.br
 guiadetv	tvculturapaulista	tvculturapaulista.br
 guiadetv	tvdiario	tvdiario.br
 guiadetv	tvdiarioce	tvdiarioce.br
+guiadetv	tvdiarioce br	tvdiarioce.br
 guiadetv	tvdiariomogidascruzes	tvdiariomogidascruzes.br
 guiadetv	tve	tve.br
 guiadetv	tve bahia	tvebahia.br
@@ -1480,14 +1463,19 @@ guiadetv	tvgloborpccascavel	tvgloborpccascavel.br
 guiadetv	tvglobosaopaulo	tvglobosaopaulo.br
 guiadetv	tvgranderio	tvgranderio.br
 guiadetv	tvguararapes	tvguararapes.br
+guiadetv	tvguararapes br	tvguararapes.br
 guiadetv	tvintegracao	tvintegracao.br
 guiadetv	tvintegracaoaraxa	tvintegracaoaraxa.br
 guiadetv	tvintegracaoituiutaba	tvintegracaoituiutaba.br
 guiadetv	tvintegracaojuizdefora	tvintegracaojuizdefora.br
+guiadetv	tvintegracaojuizdefora br	tvintegracaojuizdefora.br
 guiadetv	tvintegracaouberaba	tvintegracaouberaba.br
+guiadetv	tvintegracaouberaba br	tvintegracaouberaba.br
 guiadetv	tvintegracaouberlandia	tvintegracaouberlandia.br
+guiadetv	tvintegracaouberlandia br	tvintegracaouberlandia.br
 guiadetv	tvjangadeiro	tvjangadeiro.br
 guiadetv	tvjornal	tvjornal.br
+guiadetv	tvjornal br	tvjornal.br
 guiadetv	tvjustica	tvjustica.br
 guiadetv	tvkorea	tvkorea.br
 guiadetv	tvleste	tvleste.br
@@ -1495,20 +1483,21 @@ guiadetv	tvmaisfamilia	tvmaisfamilia.br
 guiadetv	tvmaringa	tvmaringa.br
 guiadetv	tvmirante	tvmirante.br
 guiadetv	tvmirantesaoluis	tvmirantesaoluis.br
+guiadetv	tvmirantesaoluis br	tvmirantesaoluis.br
 guiadetv	tvmorena	tvmorena.br
 guiadetv	tvmorenacorumba	tvmorenacorumba.br
+guiadetv	tvmorenacorumba br	tvmorenacorumba.br
 guiadetv	tvmorenapontapora	tvmorenapontapora.br
-guiadetv	tvnovanordeste	tvnovanordeste.br
 guiadetv	tvoeste	tvoeste.br
 guiadetv	tvpaieterno	tvpaieterno.br
 guiadetv	tvpajucara	tvpajucara.br
 guiadetv	tvpampa	tvpampa.br
 guiadetv	tvpampasulredetv	tvpampasulredetv.br
-guiadetv	tvparanaiba	tvparanaiba.br
 guiadetv	tvparanaibarecordtv	tvparanaibarecordtv.br
 guiadetv	tvparanaturismo	tvparanaturismo.br
 guiadetv	tvpontanegra	tvpontanegra.br
 guiadetv	tvpontaverde	tvpontaverde.br
+guiadetv	tvpontaverde br	tvpontaverde.br
 guiadetv	tvratimbum	tvratimbum.br
 guiadetv	tvredemaisvarginha	tvredemaisvarginha.br
 guiadetv	tvriosul	tvriosul.br
@@ -1517,8 +1506,8 @@ guiadetv	tvsergipe	tvsergipe.br
 guiadetv	tvserradourada	tvserradourada.br
 guiadetv	tvsorocaba	tvsorocaba.br
 guiadetv	tvsucesso	tvsucesso.br
-guiadetv	tvsudoeste	tvsudoeste.br
 guiadetv	tvtambau	tvtambau.br
+guiadetv	tvtambau br	tvtambau.br
 guiadetv	tvtapajos	tvtapajos.br
 guiadetv	tvtaroba	tvtaroba.br
 guiadetv	tvtarobacascavel	tvtarobacascavel.br
@@ -1532,6 +1521,7 @@ guiadetv	tvthathi	tvthathi.br
 guiadetv	tvtibagi	tvtibagi.br
 guiadetv	tvtribuna	tvtribuna.br
 guiadetv	tvtribunape	tvtribunape.br
+guiadetv	tvtribunape br	tvtribunape.br
 guiadetv	tvtribunasantos	tvtribunasantos.br
 guiadetv	tvtropical	tvtropical.br
 guiadetv	tvuniversal	tvuniversal.br
@@ -1540,11 +1530,11 @@ guiadetv	tvvanguarda	tvvanguarda.br
 guiadetv	tvvanguardataubate	tvvanguardataubate.br
 guiadetv	tvverdesmares	tvverdesmares.br
 guiadetv	tvvitoria	tvvitoria.br
-guiadetv	tvvitoriosa	tvvitoriosa.br
 guiadetv	tvvitoriosasbt	tvvitoriosasbt.br
-guiadetv	ubisoft tv	ubisofttv.br
 guiadetv	ubisofttv	ubisofttv.br
+guiadetv	ubisofttv br	ubisofttv.br
 guiadetv	ufc	ufc.br
+guiadetv	ufc br	ufc.br
 guiadetv	ulbra tv	ulbratv.br
 guiadetv	ulbratv	ulbratv.br
 guiadetv	universal channel	tvuniversal.br
@@ -1555,23 +1545,23 @@ guiadetv	universalpremiere	universalpremiere.br
 guiadetv	universalreality	universalreality.br
 guiadetv	uol	canaluol.br
 guiadetv	urban docs	urbandocs.br
-guiadetv	urban drive	urbandrive.br
 guiadetv	urban kids	urbankids.br
-guiadetv	urban movies	urbanmoviesplus.br
-guiadetv	urban retro	urbanretroplus.br
-guiadetv	urban series	urbanseriesplus.br
 guiadetv	urban travel	urbantravel.br
 guiadetv	urbandocs	urbandocs.br
 guiadetv	urbandrive	urbandrive.br
+guiadetv	urbandrive br	urbandrive.br
 guiadetv	urbankids	urbankids.br
 guiadetv	urbanmoviesplus	urbanmoviesplus.br
+guiadetv	urbanmoviesplus br	urbanmoviesplus.br
 guiadetv	urbanretroplus	urbanretroplus.br
+guiadetv	urbanretroplus br	urbanretroplus.br
 guiadetv	urbanseriesplus	urbanseriesplus.br
+guiadetv	urbanseriesplus br	urbanseriesplus.br
 guiadetv	urbantravel	urbantravel.br
 guiadetv	usa	usanetwork.br
 guiadetv	usa network	usanetwork.br
 guiadetv	usanetwork	usanetwork.br
-guiadetv	veja	vejaplustv.br
+guiadetv	veja tv	vejaplustv.br
 guiadetv	vejaplustv	vejaplustv.br
 guiadetv	vh1 mega hits	vh1megahits.br
 guiadetv	vh1megahits	vh1megahits.br
@@ -1584,24 +1574,24 @@ guiadetv	vtvsbt	vtvsbt.br
 guiadetv	warner	warnerchannel.br
 guiadetv	warner channel	warnerchannel.br
 guiadetv	warnerchannel	warnerchannel.br
-guiadetv	western bound	westernbound.br
 guiadetv	westernbound	westernbound.br
-guiadetv	whe play	wheplayplus.br
+guiadetv	westernbound br	westernbound.br
 guiadetv	wheplayplus	wheplayplus.br
+guiadetv	wheplayplus br	wheplayplus.br
 guiadetv	woohoo	woohoo.br
 guiadetv	woohoo surf	woohoosurf.br
 guiadetv	woohoosurf	woohoosurf.br
-guiadetv	world poker tour	worldpokertour.br
 guiadetv	worldpokertour	worldpokertour.br
+guiadetv	worldpokertour br	worldpokertour.br
 guiadetv	x sports	xsports.br
 guiadetv	x sports hd	xsports.br
 guiadetv	xsports	xsports.br
 guiadetv	yeeaah	yeeaah.br
-guiadetv	yu gi oh	yugioh.br
 guiadetv	yugioh	yugioh.br
+guiadetv	yugioh br	yugioh.br
 guiadetv	yupi	yupi.br
-guiadetv	z nation	znation.br
 guiadetv	znation	znation.br
+guiadetv	znation br	znation.br
 guiadetv	zoomoo	zoomoo.br
 guiadetv	zya 732	eptvsuldeminas.br
 guiadetv	zyb 760	nsctvblumenau.br
@@ -1623,19 +1613,20 @@ guiadetv	cnn internacional	cnninternational.br
 guiadetv	record sp	record.br
 guiadetv	record goias	recordtvbrasilia.br
 guiadetv	record tv minas	recordtvminas.br
-guiadetv	record tv bahia	recordbahia.br
+guiadetv	record bahia	recordtvbrasilia.br
+guiadetv	record tv bahia	recordtvbrasilia.br
 guiadetv	record tv campinas	recordcampinas.br
 guiadetv	sbt tv rs	sbtrs.br
 guiadetv	band tv sp	band.br
 guiadetv	band tv campinas	bandcampinas.br
-guiadetv	band tv rj	band.br
 guiadetv	band rj	band.br
+guiadetv	band tv rj	band.br
 guiadetv	band tv rs	bandrs.br
-guiadetv	band goiania	band.br
 guiadetv	band tv goiania	band.br
+guiadetv	band goiania	band.br
 guiadetv	band minas	band.br
 guiadetv	band tv minas	band.br
-guiadetv	band tv parana	bandparana.br
+guiadetv	band parana	band.br
+guiadetv	band tv parana	band.br
 guiadetv	canal woohoo	woohoo.br
-guiadetv	record tv belem	recordtvbelem.br
 guiadetv	tv5 monde	tv5monde.br
