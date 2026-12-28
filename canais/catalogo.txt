@@ -1,5 +1,5 @@
 canal: A&E
-logo: https://i.ibb.co/9qdJ6cx/AE.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/AE.br.webp
 categoria: Filmes e Séries
 fonte: http://dorencdn.online:80/live/43663121/43491296/17574.ts
 nome: Principal (FHD)
@@ -15,7 +15,7 @@ nome: Reserva 3 (FHD H.265)
 qualidade: FHD
 
 canal: AMC
-logo: https://imgur.com/HDyv8Lj.jpeg
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/Amc.br.webp
 categoria: Filmes e Séries
 fonte: http://dorencdn.online:80/live/43663121/43491296/113102.ts
 nome: Principal (FHD)
@@ -31,7 +31,7 @@ nome: Reserva 3 (FHD H.265)
 qualidade: FHD
 
 canal: Animal Planet
-logo: https://lh3.googleusercontent.com/-es1gCmIF2I0/YG2obFZhaOI/AAAAAAAAKKg/BET9SU-3tcUvX7VtNyuw6ypkS5Ho1kbSQCLcBGAsYHQ/ANIMAL%2BPLANET%2B4K.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/AnimalPlanet.br.webp
 categoria: Documentários
 fonte: http://dorencdn.online:80/live/43663121/43491296/17580.ts
 nome: Principal (FHD)
@@ -50,7 +50,7 @@ nome: Reserva 4 (FHD H.265)
 qualidade: FHD
 
 canal: Arte 1
-logo: https://i.ibb.co/JKQjqJM/FHD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/Arte1.br.webp
 categoria: Variedades
 fonte: http://dorencdn.online:80/live/43663121/43491296/17586.ts
 nome: Principal (FHD)
@@ -66,7 +66,7 @@ nome: Reserva 3 (FHD H.265)
 qualidade: FHD
 
 canal: AXN
-logo: https://i.ibb.co/Nn2z4TP/AXN.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/AXN.br.webp
 categoria: Filmes e Séries
 fonte: http://dorencdn.online:80/live/43663121/43491296/17592.ts
 nome: Principal (FHD)
@@ -82,7 +82,7 @@ nome: Reserva 3 (FHD H.265)
 qualidade: FHD
 
 canal: Band News
-logo: https://i.ibb.co/MhQC5p6/FHD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/BandNews.br.webp
 categoria: Notícias
 fonte: http://dorencdn.online:80/live/43663121/43491296/17598.ts
 nome: Principal (FHD)
@@ -104,7 +104,7 @@ nome: Reserva 5 (FHD H.265)
 qualidade: FHD
 
 canal: BandSports
-logo: https://i.ibb.co/s2TP3wM/band-sports-4.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/BandSports.br.webp
 categoria: Esportes
 fonte: http://dorencdn.online:80/live/43663121/43491296/17604.ts
 nome: Principal (FHD)
@@ -129,7 +129,7 @@ nome: Reserva 6 (FHD H.265)
 qualidade: FHD
 
 canal: BIS
-logo: https://i.ibb.co/pw6bkvY/FHD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/Bis.br.webp
 categoria: Músicas
 fonte: http://dorencdn.online:80/live/43663121/43491296/18004.ts
 nome: Principal (FHD)
@@ -151,7 +151,7 @@ nome: Reserva 5 (FHD H.265)
 qualidade: FHD
 
 canal: CARTOONITO
-logo: https://i.ibb.co/HB7FygB/H265.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/Cartoonito.br.webp
 categoria: Infantil
 fonte: http://dorencdn.online:80/live/43663121/43491296/17611.ts
 nome: Principal (FHD)
@@ -167,7 +167,7 @@ nome: Reserva 3 (FHD H.265)
 qualidade: FHD
 
 canal: CANÇÃO NOVA
-logo: https://i.ibb.co/fqf2wNd/cancaonova.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/TVCancaoNova.br.webp
 categoria: TV Aberta
 fonte: http://dorencdn.online:80/live/43663121/43491296/1783971.ts
 nome: Principal (FHD)
@@ -186,7 +186,7 @@ nome: Reserva 4 (SD)
 qualidade: SD
 
 canal: Cartoon Network
-logo: https://i.ibb.co/rF8kdKK/CARTOON-NETWORK-5.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/CartoonNetwork.br.webp
 categoria: Infantil
 fonte: http://dorencdn.online:80/live/43663121/43491296/23495.ts
 nome: Principal (FHD)
@@ -235,7 +235,7 @@ fonte: http://dorencdn.online:80/live/43663121/43491296/35647.ts
 nome: Principal
 
 canal: Cinemax
-logo: https://i.ibb.co/RbK5gdr/CINEMAX.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/Cinemax.br.webp
 categoria: Filmes e Séries
 fonte: http://dorencdn.online:80/live/43663121/43491296/17621.ts
 nome: Principal (FHD)
@@ -251,7 +251,7 @@ nome: Reserva 3 (FHD H.265)
 qualidade: FHD
 
 canal: CNN Brasil
-logo: https://i.ibb.co/2SNmyQp/FHD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/CNNBrasil.br.webp
 categoria: Notícias
 fonte: http://dorencdn.online:80/live/43663121/43491296/17538.ts
 nome: Principal (FHD)
@@ -267,7 +267,7 @@ nome: Reserva 3 (FHD H.265)
 qualidade: FHD
 
 canal: Combate
-logo: https://i.ibb.co/C70xXjd/combate-2.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/Combate.br.webp
 categoria: Esportes
 fonte: http://dorencdn.online:80/live/43663121/43491296/38277.ts
 nome: Principal (FHD)
@@ -329,7 +329,7 @@ nome: Reserva 1 (HD)
 qualidade: HD
 
 canal: Curta!
-logo: https://i.ibb.co/dGkX060/FHD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/Curta.br.webp
 categoria: Variedades
 fonte: http://dorencdn.online:80/live/43663121/43491296/17633.ts
 nome: Principal (FHD)
@@ -345,7 +345,7 @@ nome: Reserva 3 (FHD H.265)
 qualidade: FHD
 
 canal: Discovery Channel
-logo: https://i.ibb.co/sb6BYrZ/discovery-FHD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/DiscoveryChannel.br.webp
 categoria: Documentários
 fonte: http://dorencdn.online:80/live/43663121/43491296/17639.ts
 nome: Principal (FHD)
@@ -364,7 +364,7 @@ nome: Reserva 4 (FHD H.265)
 qualidade: FHD
 
 canal: Discovery Home & Health
-logo: https://i.ibb.co/RbMxk1g/disc-h-h-fhd.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/DiscoveryHomeHealth.br.webp
 categoria: Documentários
 fonte: http://dorencdn.online:80/live/43663121/43491296/17645.ts
 nome: Principal (FHD)
@@ -392,7 +392,7 @@ nome: Reserva 7 (FHD H.265)
 qualidade: FHD
 
 canal: Discovery Kids
-logo: https://i.ibb.co/xYTTDJ0/disc-kids-5.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/DiscoveryKids.br.webp
 categoria: Infantil
 fonte: http://dorencdn.online:80/live/43663121/43491296/17657.ts
 nome: Principal (FHD)
@@ -408,7 +408,7 @@ nome: Reserva 3 (FHD H.265)
 qualidade: FHD
 
 canal: Discovery Science
-logo: https://i.ibb.co/bFD3rcr/Logo-Nova-3.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/DiscoveryScience.br.webp
 categoria: Documentários
 fonte: http://dorencdn.online:80/live/43663121/43491296/17663.ts
 nome: Principal (FHD)
@@ -424,7 +424,7 @@ nome: Reserva 3 (FHD H.265)
 qualidade: FHD
 
 canal: Discovery Theater
-logo: https://i.ibb.co/jD72KmV/Logo-Nova-1.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/DiscoveryTheater.br.webp
 categoria: Documentários
 fonte: http://dorencdn.online:80/live/43663121/43491296/18243.ts
 nome: Principal (FHD)
@@ -440,7 +440,7 @@ nome: Reserva 3 (FHD H.265)
 qualidade: FHD
 
 canal: Discovery Turbo
-logo: https://i.ibb.co/rfmFmgW/disc-turbo-fhd.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/DiscoveryTurbo.br.webp
 categoria: Documentários
 fonte: http://dorencdn.online:80/live/43663121/43491296/17669.ts
 nome: Principal (FHD)
@@ -456,7 +456,7 @@ nome: Reserva 3 (FHD H.265)
 qualidade: FHD
 
 canal: Discovery World
-logo: https://i.ibb.co/qjZ6RgT/Logo-Nova-3.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/DiscoveryWorld.br.webp
 categoria: Documentários
 fonte: http://dorencdn.online:80/live/43663121/43491296/17675.ts
 nome: Principal (FHD)
@@ -472,7 +472,7 @@ nome: Reserva 3 (FHD H.265)
 qualidade: FHD
 
 canal: E!
-logo: https://i.ibb.co/gDgRHhP/FHD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/EEntertainmentTelevision.br.webp
 categoria: Variedades
 fonte: http://dorencdn.online:80/live/43663121/43491296/17694.ts
 nome: Principal (FHD)
@@ -482,7 +482,7 @@ nome: Reserva 1 (HD)
 qualidade: HD
 
 canal: Fish TV
-logo: https://i.ibb.co/vQgJnPZ/FHD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/FishTV.br.webp
 categoria: Esportes
 fonte: http://dorencdn.online:80/live/43663121/43491296/17728.ts
 nome: Principal (FHD)
@@ -507,7 +507,7 @@ nome: Reserva 6 (FHD H.265)
 qualidade: FHD
 
 canal: Food Network
-logo: https://i.ibb.co/pP2Jfsx/food-network-FHD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/FoodNetwork.br.webp
 categoria: Variedades
 fonte: http://dorencdn.online:80/live/43663121/43491296/17734.ts
 nome: Principal (FHD)
@@ -529,7 +529,7 @@ nome: Reserva 5 (FHD H.265)
 qualidade: FHD
 
 canal: Globo SP
-logo: https://i.ibb.co/xt1P0VPb/FHD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/TVGloboSaoPaulo.br.webp
 categoria: TV Aberta
 fonte: http://dorencdn.online:80/live/43663121/43491296/38839.ts
 nome: Principal (FHD)
@@ -542,7 +542,7 @@ nome: Reserva 2 (SD)
 qualidade: SD
 
 canal: Globo EPTV Campinas
-logo: https://i.ibb.co/xt1P0VPb/FHD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/EPTVCampinaseregiao.br.webp
 categoria: TV Aberta
 fonte: http://dorencdn.online:80/live/43663121/43491296/38845.ts
 nome: Principal (FHD)
@@ -613,7 +613,7 @@ nome: Principal (HD)
 qualidade: HD
 
 canal: Globo Minas
-logo: https://i.ibb.co/xt1P0VPb/FHD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/TVGloboMinas.br.webp
 categoria: TV Aberta
 fonte: http://dorencdn.online:80/live/43663121/43491296/38881.ts
 nome: Principal (FHD)
@@ -623,7 +623,7 @@ nome: Reserva 1 (HD)
 qualidade: HD
 
 canal: Globo News
-logo: https://i.ibb.co/mT8kBPd/FHD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/GloboNews.br.webp
 categoria: Notícias
 fonte: http://dorencdn.online:80/live/43663121/43491296/17782.ts
 nome: Principal (FHD)
@@ -639,7 +639,7 @@ nome: Reserva 3 (FHD H.265)
 qualidade: FHD
 
 canal: Globo Nordeste
-logo: https://i.ibb.co/xt1P0VPb/FHD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/TVGloboNordeste.br.webp
 categoria: TV Aberta
 fonte: http://dorencdn.online:80/live/43663121/43491296/38895.ts
 nome: Principal (FHD)
@@ -761,7 +761,7 @@ nome: Reserva 4 (SD)
 qualidade: SD
 
 canal: Globo RJ
-logo: https://i.ibb.co/xt1P0VPb/FHD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/TVGloboRiodeJaneiro.br.webp
 categoria: TV Aberta
 fonte: http://dorencdn.online:80/live/43663121/43491296/38941.ts
 nome: Principal (FHD)
@@ -799,7 +799,7 @@ nome: Reserva 4 (SD)
 qualidade: SD
 
 canal: Globo Brasilia
-logo: https://i.ibb.co/xt1P0VPb/FHD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/TVGloboBrasilia.br.webp
 categoria: TV Aberta
 fonte: http://dorencdn.online:80/live/43663121/43491296/38965.ts
 nome: Principal (FHD)
@@ -853,7 +853,7 @@ nome: Reserva 2 (HD Alt)
 qualidade: HD
 
 canal: Globo TV Liberal Belem
-logo: https://i.ibb.co/xt1P0VPb/FHD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/GloboTvLiberalBelem.br.webp
 categoria: TV Aberta
 fonte: http://dorencdn.online:80/live/43663121/43491296/39014.ts
 nome: Principal (FHD)
@@ -975,7 +975,7 @@ nome: Reserva 2 (SD)
 qualidade: SD
 
 canal: Globo TV Vanguarda S.J dos Campos
-logo: https://i.ibb.co/xt1P0VPb/FHD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/TvVanguarda.br.webp
 categoria: TV Aberta
 fonte: http://dorencdn.online:80/live/43663121/43491296/392513.ts
 nome: Principal (FHD)
@@ -1017,7 +1017,7 @@ nome: Reserva 3 (SD)
 qualidade: SD
 
 canal: Gloob
-logo: https://i.ibb.co/zfMH2P3/FHD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/Gloob.br.webp
 categoria: Infantil
 fonte: http://dorencdn.online:80/live/43663121/43491296/18257.ts
 nome: Principal (FHD)
@@ -1033,7 +1033,7 @@ nome: Reserva 3 (FHD H.265)
 qualidade: FHD
 
 canal: GNT
-logo: https://i.ibb.co/0td4ZN1/gnt-fhd.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/GNT.br.webp
 categoria: Variedades
 fonte: http://dorencdn.online:80/live/43663121/43491296/18007.ts
 nome: Principal (FHD)
@@ -1043,7 +1043,7 @@ nome: Reserva 1 (HD)
 qualidade: HD
 
 canal: H2
-logo: https://imgur.com/jsGuE6h.jpeg
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/History2.br.webp
 categoria: Documentários
 fonte: http://dorencdn.online:80/live/43663121/43491296/18246.ts
 nome: Principal (FHD)
@@ -1059,7 +1059,7 @@ nome: Reserva 3 (FHD H.265)
 qualidade: FHD
 
 canal: HBO 2
-logo: https://i.ibb.co/C0f6z47/HBO2-fhd.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/HBO2.br.webp
 categoria: Filmes e Séries
 fonte: http://dorencdn.online:80/live/43663121/43491296/18046.ts
 nome: Principal (FHD)
@@ -1075,7 +1075,7 @@ nome: Reserva 3 (FHD H.265)
 qualidade: FHD
 
 canal: HBO Family
-logo: https://i.ibb.co/hYgQx0G/Logo-Nova-7.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/HBOFamily.br.webp
 categoria: Filmes e Séries
 fonte: http://dorencdn.online:80/live/43663121/43491296/18049.ts
 nome: Principal (FHD)
@@ -1091,7 +1091,7 @@ nome: Reserva 3 (FHD H.265)
 qualidade: FHD
 
 canal: HBO
-logo: https://i.ibb.co/NLYVtGd/HBO-fhd.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/HBO.br.webp
 categoria: Filmes e Séries
 fonte: http://dorencdn.online:80/live/43663121/43491296/18052.ts
 nome: Principal (FHD)
@@ -1110,7 +1110,7 @@ nome: Reserva 4 (FHD H.265)
 qualidade: FHD
 
 canal: HBO Mundi
-logo: https://i.ibb.co/VY3gW5Y/hbo-mundi-fhd.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/HBOMundi.br.webp
 categoria: Filmes e Séries
 fonte: http://dorencdn.online:80/live/43663121/43491296/18055.ts
 nome: Principal (FHD)
@@ -1126,7 +1126,7 @@ nome: Reserva 3 (FHD H.265)
 qualidade: FHD
 
 canal: HBO Plus
-logo: https://i.ibb.co/KDkzgqQ/hbo-plus-fhd.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/HBOPlus.br.webp
 categoria: Filmes e Séries
 fonte: http://dorencdn.online:80/live/43663121/43491296/18058.ts
 nome: Principal (FHD)
@@ -1142,7 +1142,7 @@ nome: Reserva 3 (FHD H.265)
 qualidade: FHD
 
 canal: HBO Pop
-logo: https://i.ibb.co/vDQFMbw/HBO-Po-P-fhd.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/HBOPop.br.webp
 categoria: Filmes e Séries
 fonte: http://dorencdn.online:80/live/43663121/43491296/18061.ts
 nome: Principal (FHD)
@@ -1158,7 +1158,7 @@ nome: Reserva 3 (FHD H.265)
 qualidade: FHD
 
 canal: HBO Signature
-logo: https://i.ibb.co/pP2cQLP/HBO-Signature-fhd.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/HBOSignature.br.webp
 categoria: Filmes e Séries
 fonte: http://dorencdn.online:80/live/43663121/43491296/18064.ts
 nome: Principal (FHD)
@@ -1174,7 +1174,7 @@ nome: Reserva 3 (FHD H.265)
 qualidade: FHD
 
 canal: HBO Xtreme
-logo: https://lh3.googleusercontent.com/-PFj7H96l-A8/YG2ofgBC2RI/AAAAAAAAKLc/jMOWiydYN-YvQA5x_5QI_RgIi_jcn_U6gCLcBGAsYHQ/HBO%2BXTREME%2B4K.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/HBOXtreme.br.webp
 categoria: Filmes e Séries
 fonte: http://dorencdn.online:80/live/43663121/43491296/18067.ts
 nome: Principal (FHD)
@@ -1193,7 +1193,7 @@ nome: Reserva 4 (FHD H.265)
 qualidade: FHD
 
 canal: HGTV
-logo: https://i.ibb.co/zG0B0nR/HGTV-265.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/Hgtv.br.webp
 categoria: Variedades
 fonte: http://dorencdn.online:80/live/43663121/43491296/17788.ts
 nome: Principal (FHD)
@@ -1203,7 +1203,7 @@ nome: Reserva 1 (HD)
 qualidade: HD
 
 canal: History
-logo: https://1.bp.blogspot.com/-Q5lQaU9T6lk/YBxZAeno3kI/AAAAAAAAJ0o/XA-spsBXmhg5YCluvau12lCeqeWBFgKfwCLcBGAsYHQ/s0/history.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/History.br.webp
 categoria: Documentários
 fonte: http://dorencdn.online:80/live/43663121/43491296/18249.ts
 nome: Principal (FHD)
@@ -1235,7 +1235,7 @@ nome: Reserva 3 (FHD H.265)
 qualidade: FHD
 
 canal: Lifetime
-logo: https://i.ibb.co/rsfGQ51/lifetime-h265.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/Lifetime.br.webp
 categoria: Variedades
 fonte: http://dorencdn.online:80/live/43663121/43491296/17794.ts
 nome: Principal (FHD)
@@ -1245,7 +1245,7 @@ nome: Reserva 1 (HD)
 qualidade: HD
 
 canal: Megapix
-logo: https://i.ibb.co/Scscpxj/megapix.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/Megapix.br.webp
 categoria: Filmes e Séries
 fonte: http://dorencdn.online:80/live/43663121/43491296/18031.ts
 nome: Principal (FHD)
@@ -1264,7 +1264,7 @@ nome: Reserva 4 (FHD H.265)
 qualidade: FHD
 
 canal: Multishow
-logo: https://i.ibb.co/pXq7mcq/multishow-fhd.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/Multishow.br.webp
 categoria: TV Aberta
 fonte: http://dorencdn.online:80/live/43663121/43491296/18016.ts
 nome: Principal (FHD)
@@ -1277,7 +1277,7 @@ nome: Reserva 2 (4K)
 qualidade: 4K
 
 canal: Music Box Brazil
-logo: https://imagizer.imageshack.com/img924/6991/yrTRb5.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/MusicBoxBrazil.br.webp
 categoria: Músicas
 fonte: http://dorencdn.online:80/live/43663121/43491296/1378745.ts
 nome: Principal (FHD)
@@ -1293,14 +1293,14 @@ nome: Reserva 3 (SD)
 qualidade: SD
 
 canal: Novo Tempo
-logo: https://imgur.com/A5n08vT.jpeg
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/NovoTempo.br.webp
 categoria: Variedades
 fonte: http://dorencdn.online:80/live/43663121/43491296/17945.ts
 nome: Principal (HD)
 qualidade: HD
 
 canal: Off
-logo: https://i.ibb.co/Z11zgpM/canal-off-fhd.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/CanalOff.br.webp
 categoria: Variedades
 fonte: http://dorencdn.online:80/live/43663121/43491296/18019.ts
 nome: Principal (FHD)
@@ -1341,7 +1341,7 @@ nome: Reserva 6 (FHD H.265)
 qualidade: FHD
 
 canal: Premiere 2
-logo: https://i.ibb.co/bb47Q8x/FHD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/Premiere2.br.webp
 categoria: Esportes
 fonte: http://dorencdn.online:80/live/43663121/43491296/37551.ts
 nome: Principal (FHD)
@@ -1369,7 +1369,7 @@ nome: Reserva 7 (FHD H.265 Alt)
 qualidade: FHD
 
 canal: Premiere 3
-logo: https://i.ibb.co/bb47Q8x/FHD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/Premiere3.br.webp
 categoria: Esportes
 fonte: http://dorencdn.online:80/live/43663121/43491296/37552.ts
 nome: Principal (FHD)
@@ -1397,7 +1397,7 @@ nome: Reserva 7 (FHD H.265 Alt)
 qualidade: FHD
 
 canal: Premiere 4
-logo: https://i.ibb.co/bb47Q8x/FHD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/Premiere4.br.webp
 categoria: Esportes
 fonte: http://dorencdn.online:80/live/43663121/43491296/37553.ts
 nome: Principal (FHD)
@@ -1422,7 +1422,7 @@ nome: Reserva 6 (FHD H.265)
 qualidade: FHD
 
 canal: Premiere 5
-logo: https://i.ibb.co/bb47Q8x/FHD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/Premiere5.br.webp
 categoria: Esportes
 fonte: http://dorencdn.online:80/live/43663121/43491296/37554.ts
 nome: Principal (FHD)
@@ -1438,7 +1438,7 @@ nome: Reserva 3 (FHD H.265)
 qualidade: FHD
 
 canal: Premiere 6
-logo: https://i.ibb.co/bb47Q8x/FHD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/Premiere6.br.webp
 categoria: Esportes
 fonte: http://dorencdn.online:80/live/43663121/43491296/37555.ts
 nome: Principal (FHD)
@@ -1454,7 +1454,7 @@ nome: Reserva 3 (FHD H.265)
 qualidade: FHD
 
 canal: Premiere 7
-logo: https://i.ibb.co/bb47Q8x/FHD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/Premiere7.br.webp
 categoria: Esportes
 fonte: http://dorencdn.online:80/live/43663121/43491296/37556.ts
 nome: Principal (FHD)
@@ -1477,7 +1477,7 @@ nome: Principal (HD)
 qualidade: HD
 
 canal: Record News
-logo: https://imgur.com/7gyWZD2.jpeg
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/RecordNews.br.webp
 categoria: Notícias
 fonte: http://dorencdn.online:80/live/43663121/43491296/17532.ts
 nome: Principal (FHD)
@@ -1520,7 +1520,7 @@ nome: Principal (HD)
 qualidade: HD
 
 canal: REDE VIDA
-logo: https://i.ibb.co/0trRrP5/HD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/RedeVida.br.webp
 categoria: Variedades
 fonte: http://dorencdn.online:80/live/43663121/43491296/18001.ts
 nome: Principal (HD)
@@ -1534,7 +1534,7 @@ nome: Principal (HD)
 qualidade: HD
 
 canal: Sony Channel
-logo: https://i.ibb.co/5G8MJ0L/canalsony.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/SonyChannel.br.webp
 categoria: Filmes e Séries
 fonte: http://dorencdn.online:80/live/43663121/43491296/17842.ts
 nome: Principal (FHD)
@@ -1559,7 +1559,7 @@ nome: Reserva 6 (FHD H.265)
 qualidade: FHD
 
 canal: Space
-logo: https://i.ibb.co/WtrYK4G/space.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/Space.br.webp
 categoria: Filmes e Séries
 fonte: http://dorencdn.online:80/live/43663121/43491296/17848.ts
 nome: Principal (FHD)
@@ -1578,7 +1578,7 @@ nome: Reserva 4 (FHD H.265)
 qualidade: FHD
 
 canal: SporTV 2
-logo: https://i.ibb.co/Hn9hrw5/H265.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/SporTV2.br.webp
 categoria: Esportes
 fonte: http://dorencdn.online:80/live/43663121/43491296/18237.ts
 nome: Principal (FHD)
@@ -1594,7 +1594,7 @@ nome: Reserva 3 (FHD H.265)
 qualidade: FHD
 
 canal: SporTV 3
-logo: https://i.ibb.co/2gsNmjX/FHD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/SporTV3.br.webp
 categoria: Esportes
 fonte: http://dorencdn.online:80/live/43663121/43491296/18240.ts
 nome: Principal (FHD)
@@ -1607,7 +1607,7 @@ nome: Reserva 2 (SD)
 qualidade: SD
 
 canal: SporTV
-logo: https://lh3.googleusercontent.com/-Zb5Jg9iGj-4/YG2obFDviQI/AAAAAAAAKKs/Ycy5WeWqmocD5ilbECPvPbuYwkmEd3nvgCLcBGAsYHQ/SPORTV%2B4K.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/SporTV.br.webp
 categoria: Esportes
 fonte: http://dorencdn.online:80/live/43663121/43491296/663355.ts
 nome: Principal (FHD)
@@ -1626,7 +1626,7 @@ nome: Reserva 4 (FHD H.265)
 qualidade: FHD
 
 canal: USA
-logo: https://i.imgur.com/wNxKZ8T.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/UsaNetwork.br.webp
 categoria: Filmes e Séries
 fonte: http://dorencdn.online:80/live/43663121/43491296/18034.ts
 nome: Principal (FHD)
@@ -1651,7 +1651,7 @@ nome: Reserva 6 (FHD H.265)
 qualidade: FHD
 
 canal: TNT Novelas
-logo: https://i.imgur.com/XarT77b.jpg
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/TntNovelas.br.webp
 categoria: Filmes e Séries
 fonte: http://dorencdn.online:80/live/43663121/43491296/17854.ts
 nome: Principal (FHD)
@@ -1667,7 +1667,7 @@ nome: Reserva 3 (FHD H.265)
 qualidade: FHD
 
 canal: Telecine Action
-logo: https://i.ibb.co/MkYMyCq/tc-action-fhd.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/TelecineAction.br.webp
 categoria: Filmes e Séries
 fonte: http://dorencdn.online:80/live/43663121/43491296/18070.ts
 nome: Principal (FHD)
@@ -1683,7 +1683,7 @@ nome: Reserva 3 (FHD H.265)
 qualidade: FHD
 
 canal: Telecine Cult
-logo: https://i.ibb.co/yfGLKRk/tc-cult-fhd.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/TelecineCult.br.webp
 categoria: Filmes e Séries
 fonte: http://dorencdn.online:80/live/43663121/43491296/18073.ts
 nome: Principal (FHD)
@@ -1699,7 +1699,7 @@ nome: Reserva 3 (FHD H.265)
 qualidade: FHD
 
 canal: Telecine Fun
-logo: https://i.ibb.co/mBB1BsB/tc-fun-fhd.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/TelecineFun.br.webp
 categoria: Filmes e Séries
 fonte: http://dorencdn.online:80/live/43663121/43491296/18076.ts
 nome: Principal (FHD)
@@ -1715,7 +1715,7 @@ nome: Reserva 3 (FHD H.265)
 qualidade: FHD
 
 canal: Telecine Pipoca
-logo: https://i.ibb.co/T06TKyR/tc-pipoca-fhd.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/TelecinePipoca.br.webp
 categoria: Filmes e Séries
 fonte: http://dorencdn.online:80/live/43663121/43491296/18079.ts
 nome: Principal (FHD)
@@ -1734,7 +1734,7 @@ nome: Reserva 4 (FHD H.265)
 qualidade: FHD
 
 canal: Telecine Premium
-logo: https://i.ibb.co/3TdwH2Y/tc-pipoca-sd.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/TelecinePremium.br.webp
 categoria: Filmes e Séries
 fonte: http://dorencdn.online:80/live/43663121/43491296/18082.ts
 nome: Principal (FHD)
@@ -1753,7 +1753,7 @@ nome: Reserva 4 (FHD H.265)
 qualidade: FHD
 
 canal: Telecine Touch
-logo: https://i.ibb.co/7vVfQh1/tc-touch-fhd.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/TelecineTouch.br.webp
 categoria: Filmes e Séries
 fonte: http://dorencdn.online:80/live/43663121/43491296/18085.ts
 nome: Principal (FHD)
@@ -1769,7 +1769,7 @@ nome: Reserva 3 (FHD H.265)
 qualidade: FHD
 
 canal: TLC
-logo: https://i.ibb.co/fN4Pw5G/tlc-fhd.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/TLC.br.webp
 categoria: Documentários
 fonte: http://dorencdn.online:80/live/43663121/43491296/17860.ts
 nome: Principal (FHD)
@@ -1785,7 +1785,7 @@ nome: Reserva 3 (FHD H.265)
 qualidade: FHD
 
 canal: TNT
-logo: https://lh3.googleusercontent.com/-Rz4qPsCBF40/YBxxM1_AcBI/AAAAAAAAJ3c/3k9NkNQF54sX5bDiTtVDhxWgOz7FwioigCLcBGAsYHQ/TNT.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/Tnt.br.webp
 categoria: Esportes
 fonte: http://dorencdn.online:80/live/43663121/43491296/38454.ts
 nome: Principal (FHD)
@@ -1804,7 +1804,7 @@ nome: Reserva 4 (FHD H.265)
 qualidade: FHD
 
 canal: TNT Series
-logo: https://1.bp.blogspot.com/-qEATimLGJfw/YBxY8F6IZUI/AAAAAAAAJzc/k7ssZlCCEy4xubINVVn49CLxhHeP9OLLQCLcBGAsYHQ/s0/TNT%2BSERIES.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/TntSeries.br.webp
 categoria: Filmes e Séries
 fonte: http://dorencdn.online:80/live/43663121/43491296/17866.ts
 nome: Principal (FHD)
@@ -1832,7 +1832,7 @@ nome: Reserva 7 (FHD H.265)
 qualidade: FHD
 
 canal: Tooncast
-logo: https://i.ibb.co/2jRb583/FHD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/Tooncast.br.webp
 categoria: Infantil
 fonte: http://dorencdn.online:80/live/43663121/43491296/113226.ts
 nome: Principal (FHD)
@@ -1848,7 +1848,7 @@ nome: Reserva 3 (FHD H.265)
 qualidade: FHD
 
 canal: Travel Box Brazil
-logo: https://imgur.com/vElj7CA.jpeg
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/TravelBoxBrazil.br.webp
 categoria: Documentários
 fonte: http://dorencdn.online:80/live/43663121/43491296/17568.ts
 nome: Principal (FHD)
@@ -1871,7 +1871,7 @@ nome: Principal (SD)
 qualidade: SD
 
 canal: TV APARECIDA
-logo: https://i.ibb.co/qRFbZ5q/TV-APARECIDA-2.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/TVAparecida.br.webp
 categoria: Variedades
 fonte: http://dorencdn.online:80/live/43663121/43491296/17937.ts
 nome: Principal (HD)
@@ -1885,7 +1885,7 @@ nome: Principal (HD)
 qualidade: HD
 
 canal: TV Cultura
-logo: https://i.ibb.co/dmhmLQ4/cultura-hd.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/TVCultura.br.webp
 categoria: TV Aberta
 fonte: http://dorencdn.online:80/live/43663121/43491296/1783961.ts
 nome: Principal (FHD)
@@ -1904,7 +1904,7 @@ nome: Reserva 4 (FHD H.265)
 qualidade: FHD
 
 canal: TV Evangelizar
-logo: https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/da/4f/8e/da4f8e42-fcb2-10c3-2d68-43b948636070/source/200x200bb.jpg
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/TVEvangelizar.br.webp
 categoria: Variedades
 fonte: http://dorencdn.online:80/live/43663121/43491296/39227.ts
 nome: Principal (HD)
@@ -1925,7 +1925,7 @@ nome: Principal (HD)
 qualidade: HD
 
 canal: TV Ra Tim Bum
-logo: https://i.ibb.co/pywRtFm/tvratimbum.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/TVRaTimBum.br.webp
 categoria: Infantil
 fonte: http://dorencdn.online:80/live/43663121/43491296/17550.ts
 nome: Principal (FHD)
@@ -1948,7 +1948,7 @@ nome: Principal (HD)
 qualidade: HD
 
 canal: Universal Studio
-logo: https://imgur.com/m731Gw4.jpeg
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/StudioUniversal.br.webp
 categoria: Filmes e Séries
 fonte: http://dorencdn.online:80/live/43663121/43491296/18040.ts
 nome: Principal (FHD)
@@ -1973,7 +1973,7 @@ nome: Reserva 6 (FHD H.265)
 qualidade: FHD
 
 canal: Universal Channel
-logo: https://i.ibb.co/jGPb9Hd/universalchannel.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/TVUniversal.br.webp
 categoria: Filmes e Séries
 fonte: http://dorencdn.online:80/live/43663121/43491296/18043.ts
 nome: Principal (FHD)
@@ -1989,7 +1989,7 @@ nome: Reserva 3 (FHD H.265)
 qualidade: FHD
 
 canal: Viva
-logo: https://imgur.com/1h7qB78.jpeg
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/GloboplayNovelas.br.webp
 categoria: Variedades
 fonte: http://dorencdn.online:80/live/43663121/43491296/18025.ts
 nome: Principal (FHD)
@@ -2002,7 +2002,7 @@ nome: Reserva 2 (SD)
 qualidade: SD
 
 canal: Warner
-logo: https://lh3.googleusercontent.com/-SZGyc3sbmJY/YBxotFe-jPI/AAAAAAAAJ20/XsMMcm06F2kLuqeqQyM0t-m9gCaTL8eXQCLcBGAsYHQ/WARNER%2BCHANNEL.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/WarnerChannel.br.webp
 categoria: Filmes e Séries
 fonte: http://dorencdn.online:80/live/43663121/43491296/106777.ts
 nome: Principal (FHD)
@@ -2047,7 +2047,7 @@ nome: Reserva 3 (SD)
 qualidade: SD
 
 canal: CANAL RURAL
-logo: https://static.wikia.nocookie.net/logopedia/images/d/d8/Canal_Rural_logo_2019.png/revision/latest/scale-to-width-down/250?cb=20210115023530
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/CanalRural.br.webp
 categoria: TV Aberta
 fonte: http://dorencdn.online:80/live/43663121/43491296/1828793.ts
 nome: Principal (FHD)
@@ -2060,7 +2060,7 @@ nome: Reserva 2 (SD)
 qualidade: SD
 
 canal: JOVEM PAN
-logo: https://i.ibb.co/pXLs2kF/B4-CC438-E-6-B28-49-A7-989-A-075427-AD39-AA.jpg
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/JovemPanNews.br.webp
 categoria: Notícias
 fonte: http://dorencdn.online:80/live/43663121/43491296/438850.ts
 nome: Principal (FHD)
@@ -2076,7 +2076,7 @@ nome: Reserva 3 (FHD H.265)
 qualidade: FHD
 
 canal: CANAL BRASIL
-logo: https://i.ibb.co/X5byZMv/Canal-Brasil-logo.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/CanalBrasil.br.webp
 categoria: Filmes e Séries
 fonte: http://dorencdn.online:80/live/43663121/43491296/442381.ts
 nome: Principal (FHD)
@@ -2099,7 +2099,7 @@ nome: Principal (SD)
 qualidade: SD
 
 canal: GLOOBINHO
-logo: https://i.ibb.co/4s6mbjH/SD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/Gloobinho.br.webp
 categoria: Infantil
 fonte: http://dorencdn.online:80/live/43663121/43491296/442394.ts
 nome: Principal (HD)
@@ -2147,7 +2147,7 @@ fonte: http://dorencdn.online:80/live/43663121/43491296/448560.ts
 nome: Principal
 
 canal: GLOBO BELO HORIZONTE
-logo: https://i.ibb.co/xt1P0VPb/FHD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/TVGloboMinas.br.webp
 categoria: TV Aberta
 fonte: http://dorencdn.online:80/live/43663121/43491296/451621.ts
 nome: Principal (FHD Alt)
@@ -2187,7 +2187,7 @@ nome: Reserva 1 (HD)
 qualidade: HD
 
 canal: GLOBO INTER TV DOS VALES
-logo: https://i.ibb.co/xt1P0VPb/FHD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/InterTvDosVales.br.webp
 categoria: TV Aberta
 fonte: http://dorencdn.online:80/live/43663121/43491296/451636.ts
 nome: Principal (FHD Alt)
@@ -2731,7 +2731,7 @@ nome: Reserva 1 (SD)
 qualidade: SD
 
 canal: TCM
-logo: https://i.ibb.co/D5JFc10/tcm.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/Tcm.br.webp
 categoria: Filmes e Séries
 fonte: http://dorencdn.online:80/live/43663121/43491296/1101749.ts
 nome: Principal (FHD)
@@ -2748,28 +2748,28 @@ nome: Principal (4K)
 qualidade: 4K
 
 canal: Band
-logo: https://lh3.googleusercontent.com/-Qk6TaQeYOto/YG2ok13zN0I/AAAAAAAAKME/H4vgg5e97wk5lEOOic2u3lG8nDWTUKFpACLcBGAsYHQ/BAND%2B4K.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/Band.br.webp
 categoria: TV Aberta
 fonte: http://dorencdn.online:80/live/43663121/43491296/1107713.ts
 nome: Principal (4K)
 qualidade: 4K
 
 canal: SBT
-logo: https://lh3.googleusercontent.com/-_75vOioAs8U/YG2oks7oxGI/AAAAAAAAKMI/bRsr9OtVQiEAAu_vPetSDZdUxzbWVK88QCLcBGAsYHQ/SBT%2B4K%2B.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/SBTNacional.br.webp
 categoria: TV Aberta
 fonte: http://dorencdn.online:80/live/43663121/43491296/1107714.ts
 nome: Principal (4K)
 qualidade: 4K
 
 canal: Record
-logo: https://i.ibb.co/DDn35v7/Novo-rederecord.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/Record.br.webp
 categoria: TV Aberta
 fonte: http://dorencdn.online:80/live/43663121/43491296/1107715.ts
 nome: Principal (4K)
 qualidade: 4K
 
 canal: REDETV
-logo: https://lh3.googleusercontent.com/-cVXLh36htco/YG2ofCQfsOI/AAAAAAAAKLY/yey6pMgPgh8427E3wIthZvgAi90R0l6-wCLcBGAsYHQ/REDETV%2B4K.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/RedeTV.br.webp
 categoria: TV Aberta
 fonte: http://dorencdn.online:80/live/43663121/43491296/1783965.ts
 nome: Principal (FHD)
@@ -2788,7 +2788,7 @@ nome: Reserva 4 (FHD H.265)
 qualidade: FHD
 
 canal: RECORD SP
-logo: https://i.ibb.co/TMHTdtf/SD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/Record.br.webp
 categoria: TV Aberta
 fonte: http://dorencdn.online:80/live/43663121/43491296/1108530.ts
 nome: Principal (FHD)
@@ -2828,7 +2828,7 @@ nome: Principal (SD)
 qualidade: SD
 
 canal: RECORD TV MINAS
-logo: https://i.ibb.co/bNbC6Rw/HD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/RecordTVMinas.br.webp
 categoria: TV Aberta
 fonte: http://dorencdn.online:80/live/43663121/43491296/1108533.ts
 nome: Principal (FHD)
@@ -2838,7 +2838,7 @@ nome: Reserva 1 (HD)
 qualidade: HD
 
 canal: RECORD RJ
-logo: https://i.ibb.co/bNbC6Rw/HD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/RecordTVRio.br.webp
 categoria: TV Aberta
 fonte: http://dorencdn.online:80/live/43663121/43491296/1108520.ts
 nome: Principal (HD)
@@ -2865,7 +2865,7 @@ nome: Reserva 1 (HD)
 qualidade: HD
 
 canal: SBT SP
-logo: https://i.ibb.co/Ctbtf7T/SD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/SBTNacional.br.webp
 categoria: TV Aberta
 fonte: http://dorencdn.online:80/live/43663121/43491296/1108556.ts
 nome: Principal (FHD)
@@ -2943,7 +2943,7 @@ nome: Reserva 1 (HD)
 qualidade: HD
 
 canal: SBT TV RS
-logo: https://i.ibb.co/ZHtkcwL/HD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/SbtRs.br.webp
 categoria: TV Aberta
 fonte: http://dorencdn.online:80/live/43663121/43491296/1108549.ts
 nome: Principal (HD)
@@ -2978,7 +2978,7 @@ nome: Principal (HD)
 qualidade: HD
 
 canal: BAND TV SP
-logo: https://i.ibb.co/27ttRjw/SD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/Band.br.webp
 categoria: TV Aberta
 fonte: http://dorencdn.online:80/live/43663121/43491296/1108580.ts
 nome: Principal (FHD)
@@ -2991,7 +2991,7 @@ nome: Reserva 2 (SD)
 qualidade: SD
 
 canal: BAND TV CAMPINAS
-logo: https://i.ibb.co/27ttRjw/SD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/BandCampinas.br.webp
 categoria: TV Aberta
 fonte: http://dorencdn.online:80/live/43663121/43491296/1108581.ts
 nome: Principal (FHD)
@@ -3010,7 +3010,7 @@ nome: Reserva 4 (SD)
 qualidade: SD
 
 canal: BAND TV RJ
-logo: https://i.ibb.co/27ttRjw/SD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/Band.br.webp
 categoria: TV Aberta
 fonte: http://dorencdn.online:80/live/43663121/43491296/1108582.ts
 nome: Principal (FHD)
@@ -3029,7 +3029,7 @@ nome: Reserva 4 (SD)
 qualidade: SD
 
 canal: BAND TV RS
-logo: https://i.ibb.co/RD2DkLz/HD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/BandRS.br.webp
 categoria: TV Aberta
 fonte: http://dorencdn.online:80/live/43663121/43491296/1108583.ts
 nome: Principal (FHD)
@@ -3041,7 +3041,7 @@ fonte: http://dorencdn.online:80/live/43663121/43491296/1828779.ts
 nome: Reserva 2
 
 canal: BAND TV GOIANIA
-logo: https://i.ibb.co/RD2DkLz/HD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/Band.br.webp
 categoria: TV Aberta
 fonte: http://dorencdn.online:80/live/43663121/43491296/1108586.ts
 nome: Principal (FHD)
@@ -3051,7 +3051,7 @@ nome: Reserva 1 (HD)
 qualidade: HD
 
 canal: BAND TV MINAS
-logo: https://i.ibb.co/RD2DkLz/HD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/Band.br.webp
 categoria: TV Aberta
 fonte: http://dorencdn.online:80/live/43663121/43491296/1108587.ts
 nome: Principal (FHD)
@@ -3168,7 +3168,7 @@ nome: Principal (HD)
 qualidade: HD
 
 canal: MODO VIAGEM
-logo: https://i.ibb.co/c2RFtz5/SD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/ModoViagem.br.webp
 categoria: Variedades
 fonte: http://dorencdn.online:80/live/43663121/43491296/1113538.ts
 nome: Principal (FHD)
@@ -3378,7 +3378,7 @@ nome: Reserva 2 (SD)
 qualidade: SD
 
 canal: TV BRASIL
-logo: https://lh3.googleusercontent.com/-DheWJ_pUPiQ/YB1DqDzkh1I/AAAAAAAAJ5I/kttnnjEOomAcHHC-b4xquxHeCWZ3zqW4gCLcBGAsYHQ/TV%2BBRASIL%2BRE.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/TVBrasil.br.webp
 categoria: TV Aberta
 fonte: http://dorencdn.online:80/live/43663121/43491296/1783956.ts
 nome: Principal (FHD)
@@ -3401,7 +3401,7 @@ nome: Reserva 1 (HD)
 qualidade: HD
 
 canal: FUTURA
-logo: https://1.bp.blogspot.com/-V9_vn_7Znh4/YBxY10r3GdI/AAAAAAAAJx0/cWs8X2rtZV8g9Wm8GjmzB1oA3rhXUHNkQCLcBGAsYHQ/s0/FUTURA.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/Futura.br.webp
 categoria: TV Aberta
 fonte: http://dorencdn.online:80/live/43663121/43491296/1783968.ts
 nome: Principal (FHD)
@@ -3467,7 +3467,7 @@ nome: Reserva 1 (HD)
 qualidade: HD
 
 canal: TV GAZETA SP
-logo: https://i.imgur.com/akSLwHs.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/TVGazeta.br.webp
 categoria: TV Aberta
 fonte: http://dorencdn.online:80/live/43663121/43491296/1796220.ts
 nome: Principal (FHD)
@@ -3484,7 +3484,7 @@ nome: Principal (HD)
 qualidade: HD
 
 canal: CANAL WOOHOO
-logo: https://www.campsoft.com.br/wp-content/uploads/2023/09/Woohoo_300x300.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/WooHoo.br.webp
 categoria: Variedades
 fonte: http://dorencdn.online:80/live/43663121/43491296/1828795.ts
 nome: Principal (FHD)
@@ -3513,7 +3513,7 @@ nome: Reserva 2 (SD)
 qualidade: SD
 
 canal: BLOOMBERG
-logo: https://w7.pngwing.com/pngs/820/427/png-transparent-bloomberg-television-television-channel-dish-network-custom-plan-miscellaneous-television-text-thumbnail.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/Bloomberg.br.webp
 categoria: Variedades
 fonte: http://dorencdn.online:80/live/43663121/43491296/1828783.ts
 nome: Principal (FHD)
@@ -3583,7 +3583,7 @@ nome: Reserva 2 (SD)
 qualidade: SD
 
 canal: FILM&ARTS
-logo: https://assets-global.website-files.com/640b40225e0d945eb16904e1/64ff40bf22d84dcd338e9aec_film-and-arts.jpg
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/FilmArts.br.webp
 categoria: Variedades
 fonte: http://dorencdn.online:80/live/43663121/43491296/1828815.ts
 nome: Principal (FHD)
@@ -3615,7 +3615,7 @@ nome: Reserva 3 (FHD H.265)
 qualidade: FHD
 
 canal: MARKKET
-logo: https://yt3.googleusercontent.com/j_dJc_x0qjsnbLS8nygZ5MXeiqptP9EiH7U2--Pd7DJrkctlM8FX5pZc6QGU1lpEV4Gb1Ts8kQ=s900-c-k-c0x00ffffff-no-rj
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/Markket.br.webp
 categoria: Variedades
 fonte: http://dorencdn.online:80/live/43663121/43491296/1828836.ts
 nome: Principal (FHD)
@@ -3628,7 +3628,7 @@ nome: Reserva 2 (SD)
 qualidade: SD
 
 canal: PRIME BOX BRAZIL
-logo: https://www.guiadetv.com/upload/channel/fkVN5in7FYyvo2shIxmTLTieJLseha7QFAvIo83n.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/PrimeBoxBrazil.br.webp
 categoria: Filmes e Séries
 fonte: http://dorencdn.online:80/live/43663121/43491296/1828841.ts
 nome: Principal (FHD)
@@ -3803,7 +3803,7 @@ fonte: http://dorencdn.online:80/live/43663121/43491296/2170509.ts
 nome: Principal
 
 canal: RECORD RS
-logo: https://i.ibb.co/NtGThyK/FHD.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/RecordRS.br.webp
 categoria: TV Aberta
 fonte: http://dorencdn.online:80/live/43663121/43491296/2172402.ts
 nome: Principal (FHD)
@@ -3982,7 +3982,7 @@ fonte: http://dorencdn.online:80/live/43663121/43491296/2299548.ts
 nome: Principal
 
 canal: Nsports
-logo: https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/19/f3/9b/19f39bf9-bc3f-dd14-62a3-8450cfe930a6/source/512x512bb.jpg
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/NSports.br.webp
 categoria: Esportes
 fonte: http://dorencdn.online:80/live/43663121/43491296/2299555.ts
 nome: Principal (HD)
@@ -3992,7 +3992,7 @@ nome: Reserva 1 (SD)
 qualidade: SD
 
 canal: SONY MOVIES
-logo: https://7svoficial.com/canais/sonymovies.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/SonyMovies.br.webp
 categoria: Filmes e Séries
 fonte: http://airloo.click:8880/20264972071740/185660543698/955715
 nome: Principal (FHD)
@@ -4005,7 +4005,7 @@ nome: Reserva 2 (SD)
 qualidade: SD
 
 canal: ADULT SWIM
-logo: https://7svoficial.com/canais/adultswim.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/AdultSwim.br.webp
 categoria: Variedades
 fonte: http://airloo.click:8880/20264972071740/185660543698/955834
 nome: Principal (FHD)
@@ -4031,7 +4031,7 @@ nome: Reserva 2 (SD)
 qualidade: SD
 
 canal: TV5 MONDE
-logo: https://7svoficial.com/canais/tv5monde.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/Tv5monde.br.webp
 categoria: Variedades
 fonte: http://airloo.click:8880/20264972071740/185660543698/955883
 nome: Principal (FHD)
@@ -4044,7 +4044,7 @@ nome: Reserva 2 (SD)
 qualidade: SD
 
 canal: SABOR & ARTE
-logo: https://7svoficial.com/canais/sabor&arte.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/SaborArte.br.webp
 categoria: Variedades
 fonte: http://airloo.click:8880/20264972071740/185660543698/955886
 nome: Principal (FHD)
@@ -4057,7 +4057,7 @@ nome: Reserva 2 (SD)
 qualidade: SD
 
 canal: ESPN
-logo: https://7svoficial.com/canais/espn.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/ESPN.br.webp
 categoria: Esportes
 fonte: http://airloo.click:8880/20264972071740/185660543698/955934
 nome: Principal (FHD)
@@ -4070,7 +4070,7 @@ nome: Reserva 2 (SD)
 qualidade: SD
 
 canal: ESPN 2
-logo: https://7svoficial.com/canais/espn2.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/Espn2.br.webp
 categoria: Esportes
 fonte: http://airloo.click:8880/20264972071740/185660543698/955937
 nome: Principal (FHD)
@@ -4083,7 +4083,7 @@ nome: Reserva 2 (SD)
 qualidade: SD
 
 canal: ESPN 3
-logo: https://7svoficial.com/canais/espn3.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/ESPN3.br.webp
 categoria: Esportes
 fonte: http://airloo.click:8880/20264972071740/185660543698/955940
 nome: Principal (FHD)
@@ -4096,7 +4096,7 @@ nome: Reserva 2 (SD)
 qualidade: SD
 
 canal: ESPN 4
-logo: https://7svoficial.com/canais/espn4.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/ESPN4.br.webp
 categoria: Esportes
 fonte: http://airloo.click:8880/20264972071740/185660543698/955943
 nome: Principal (FHD)
@@ -4109,7 +4109,7 @@ nome: Reserva 2 (SD)
 qualidade: SD
 
 canal: ESPN 5
-logo: https://7svoficial.com/canais/espn5.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/Espn5.br.webp
 categoria: Esportes
 fonte: http://airloo.click:8880/20264972071740/185660543698/955946
 nome: Principal (FHD)
@@ -4122,7 +4122,7 @@ nome: Reserva 2 (SD)
 qualidade: SD
 
 canal: ESPN 6
-logo: https://7svoficial.com/canais/espn6.png
+logo: https://vinnyoliveira.github.io/epg-br-logos/logos/Espn6.br.webp
 categoria: Esportes
 fonte: http://airloo.click:8880/20264972071740/185660543698/955949
 nome: Principal (FHD)
