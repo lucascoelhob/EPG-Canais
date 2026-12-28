@@ -1,35 +1,58 @@
 name: Atualizar EPG
 
 on:
-  workflow_dispatch:
   schedule:
-    - cron: "0 6 * * *"
+    # A cada 6 horas (minuto 17 para evitar fila cheia no GitHub Actions)
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: atualizar-epg
+  cancel-in-progress: false
 
 jobs:
   atualizar:
     runs-on: ubuntu-latest
     steps:
-      - name: Baixar repositorio
+      - name: Checkout do repositório
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Configurar Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Converter EPG XML para JSON e guia
+      - name: Gerar epg.json, epg-leve.json e guia.txt
+        env:
+          EPG_URL: "https://vinnyoliveira.github.io/epg-br/epg-rich-24h.xml"
+          PASTA_SAIDA: "canais"
+          LIMPAR_EMOJIS: "1"
+          IGNORAR_WEBP: "1"
+          MODO_EXTRA: "categoria"
         run: python converter_epg.py
 
-      - name: Converter lista M3U8 online e vincular aliases do EPG
-        run: python converter_m3u.py
+      - name: Atualizar lista de canais (se converter_m3u.py existir)
+        run: |
+          if [ -f "converter_m3u.py" ]; then
+            python converter_m3u.py
+          else
+            echo "converter_m3u.py não encontrado, pulando."
+          fi
 
-      - name: Salvar arquivos atualizados
+      - name: Salvar alterações em canais/
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add canais/
-          git diff --cached --quiet || git commit -m "Atualiza EPG e catalogo de canais"
-          git push
+          git add -A canais/
+          if git diff --cached --quiet; then
+            echo "Sem alterações para commitar."
+          else
+            git commit -m "chore: atualiza EPG ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git pull --rebase origin main
+            git push
+          fi
