@@ -303,7 +303,7 @@ guiadetv	dpafast	dpafast.br
 guiadetv	dreamworks	dreamworks.br
 guiadetv	ducktv	ducktv.br
 guiadetv	dumdum	dumdum.br
-guiadetv	dw	dwtv.br
+guiadetv	dw tv	dwtv.br
 guiadetv	dwtv	dwtv.br
 guiadetv	e	eentertainmenttelevision.br
 guiadetv	e entertainment television	eentertainmenttelevision.br
@@ -400,7 +400,6 @@ guiadetv	globo	redeglobo.br
 guiadetv	globo alvorada do sul	globotvalvoradadosul.br
 guiadetv	globo amazonas	globoamazonas.br
 guiadetv	globo arquemes	globoredeamazonasarquemes.br
-guiadetv	globo belem	globotvbelem.br
 guiadetv	globo belo horizonte	tvglobominas.br
 guiadetv	globo brasilia	tvglobobrasilia.br
 guiadetv	globo cuiaba	globocuiaba.br
@@ -436,6 +435,7 @@ guiadetv	globo rpc tv ponta grossa	rpctvpontagrossa.br
 guiadetv	globo sat	globosat.br
 guiadetv	globo sp	tvglobosaopaulo.br
 guiadetv	globo tv alvorada do sul	globotvalvoradadosul.br
+guiadetv	globo tv belem	globotvbelem.br
 guiadetv	globo tv cabugi	intertvcabugi.br
 guiadetv	globo tv clube teresina	globotvclubeteresina.br
 guiadetv	globo tv gazete vitoria	globotvgazetevitoria.br
@@ -739,7 +739,7 @@ guiadetv	pegadinhasjustforlaughs	pegadinhasjustforlaughs.br
 guiadetv	pfl mma	pflmma.br
 guiadetv	pflmma	pflmma.br
 guiadetv	play tv	playtv.br
-guiadetv	playboy tv	playboytv.br
+guiadetv	playboy	playboytv.br
 guiadetv	playboytv	playboytv.br
 guiadetv	playtv	playtv.br
 guiadetv	playtv fast	playtvfast.br
@@ -1200,6 +1200,7 @@ guiadetv	sexyhot	sexyhot.br
 guiadetv	sft combat	sftcombat.br
 guiadetv	sftcombat	sftcombat.br
 guiadetv	shoptime	shoptime.br
+guiadetv	shoptime tv	shoptime.br
 guiadetv	sic internacional	sicinternacional.br
 guiadetv	sic international	sicinternacional.br
 guiadetv	sic tv	sictv.br
@@ -1687,10 +1688,10 @@ guiadetv	band tv campinas	bandcampinas.br
 guiadetv	band rj	band.br
 guiadetv	band tv rj	band.br
 guiadetv	band tv rs	bandrs.br
-guiadetv	band tv goiania	band.br
 guiadetv	band goiania	band.br
-guiadetv	band minas	band.br
+guiadetv	band tv goiania	band.br
 guiadetv	band tv minas	band.br
+guiadetv	band minas	band.br
 guiadetv	band tv parana	bandparana.br
 guiadetv	canal woohoo	woohoo.br
 guiadetv	record tv belem	recordtvbelem.br
