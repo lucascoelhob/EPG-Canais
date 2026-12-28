@@ -13,9 +13,7 @@ guiadetv	acumuladoresobsessivos br	AcumuladoresObsessivos.br
 guiadetv	adorocinema	Adorocinema.br
 guiadetv	adorocinema br	Adorocinema.br
 guiadetv	adrenalina pura halloween	AdrenalinaPuraHalloween.br
-guiadetv	adrenalina pura tv	AdrenalinaPuraTv.br
 guiadetv	adrenalinapurahalloween br	AdrenalinaPuraHalloween.br
-guiadetv	adrenalinapuratv br	AdrenalinaPuraTv.br
 guiadetv	adult swim	AdultSwim.br
 guiadetv	adult swim hd	AdultSwim.br
 guiadetv	adultswim br	AdultSwim.br
@@ -48,9 +46,7 @@ guiadetv	avataralendadeaang br	AvatarALendaDeAang.br
 guiadetv	axn	AXN.br
 guiadetv	axn br	AXN.br
 guiadetv	axn brazil	AXN.br
-guiadetv	baby shark tv	BabySharkTv.br
 guiadetv	baby tv	BabyTv.br
-guiadetv	babysharktv br	BabySharkTv.br
 guiadetv	babytv br	BabyTv.br
 guiadetv	band	Band.br
 guiadetv	band amazonas	BandAmazonas.br
@@ -332,7 +328,7 @@ guiadetv	ducktv	Ducktv.br
 guiadetv	ducktv br	Ducktv.br
 guiadetv	dumdum	DumDum.br
 guiadetv	dumdum br	DumDum.br
-guiadetv	dw tv	DwTv.br
+guiadetv	dw	DwTv.br
 guiadetv	dwtv br	DwTv.br
 guiadetv	e	EEntertainmentTelevision.br
 guiadetv	e entertainment television	EEntertainmentTelevision.br
@@ -394,11 +390,9 @@ guiadetv	film plus shorts	FilmPlusShorts.br
 guiadetv	filmarts br	FilmArts.br
 guiadetv	filmelier esperanca	FilmelierEsperanca.br
 guiadetv	filmelier paixao	FilmelierPaixao.br
-guiadetv	filmelier tv	FilmelierTv.br
 guiadetv	filmelier vida real	FilmelierVidaReal.br
 guiadetv	filmelieresperanca br	FilmelierEsperanca.br
 guiadetv	filmelierpaixao br	FilmelierPaixao.br
-guiadetv	filmeliertv br	FilmelierTv.br
 guiadetv	filmeliervidareal br	FilmelierVidaReal.br
 guiadetv	filmes suspense	FilmesSuspense.br
 guiadetv	filmessuspense br	FilmesSuspense.br
@@ -437,6 +431,7 @@ guiadetv	globo	RedeGlobo.br
 guiadetv	globo alvorada do sul	GloboTvAlvoradaDoSul.br
 guiadetv	globo amazonas	GloboAmazonas.br
 guiadetv	globo arquemes	GloboRedeAmazonasArquemes.br
+guiadetv	globo belem	GloboTvBelem.br
 guiadetv	globo belo horizonte	TVGloboMinas.br
 guiadetv	globo brasilia	TVGloboBrasilia.br
 guiadetv	globo cuiaba	GloboCuiaba.br
@@ -472,7 +467,6 @@ guiadetv	globo rpc tv ponta grossa	RPCTVPontaGrossa.br
 guiadetv	globo sat	GloboSat.br
 guiadetv	globo sp	TVGloboSaoPaulo.br
 guiadetv	globo tv alvorada do sul	GloboTvAlvoradaDoSul.br
-guiadetv	globo tv belem	GloboTvBelem.br
 guiadetv	globo tv cabugi	InterTVCabugi.br
 guiadetv	globo tv clube teresina	GloboTvClubeTeresina.br
 guiadetv	globo tv gazete vitoria	GloboTvGazeteVitoria.br
@@ -663,26 +657,19 @@ guiadetv	mtv are you the one	MtvAreYouTheOne.br
 guiadetv	mtv biggest pop	MtvBiggestPop.br
 guiadetv	mtv br	MTV.br
 guiadetv	mtv catfish	MtvCatfish.br
-guiadetv	mtv classic	MtvClassic.br
 guiadetv	mtv com o ex	MtvComOEx.br
 guiadetv	mtv drag	MtvDrag.br
 guiadetv	mtv ink master	MtvInkMaster.br
 guiadetv	mtv jovens e maes	MtvJovensEMaes.br
-guiadetv	mtv pluto	MtvPlutoTv.br
-guiadetv	mtv pluto tv	MtvPlutoTv.br
-guiadetv	mtv reality	MtvReality.br
 guiadetv	mtv rocks	MtvRocks.br
 guiadetv	mtv shore	MtvShore.br
 guiadetv	mtvareyoutheone br	MtvAreYouTheOne.br
 guiadetv	mtvbiggestpop br	MtvBiggestPop.br
 guiadetv	mtvcatfish br	MtvCatfish.br
-guiadetv	mtvclassic br	MtvClassic.br
 guiadetv	mtvcomoex br	MtvComOEx.br
 guiadetv	mtvdrag br	MtvDrag.br
 guiadetv	mtvinkmaster br	MtvInkMaster.br
 guiadetv	mtvjovensemaes br	MtvJovensEMaes.br
-guiadetv	mtvplutotv br	MtvPlutoTv.br
-guiadetv	mtvreality br	MtvReality.br
 guiadetv	mtvrocks br	MtvRocks.br
 guiadetv	mtvshore br	MtvShore.br
 guiadetv	multishow	Multishow.br
@@ -725,7 +712,6 @@ guiadetv	nhk world japan	NhkWorldJapan.br
 guiadetv	nhk world premium	NhkWorldPremium.br
 guiadetv	nhkworldjapan br	NhkWorldJapan.br
 guiadetv	nhkworldpremium br	NhkWorldPremium.br
-guiadetv	nick jr club	NickJrClub.br
 guiadetv	nickelodeon classico	NickelodeonClassico.br
 guiadetv	nickelodeon icarly	NickelodeonIcarly.br
 guiadetv	nickelodeon teen	NickelodeonTeen.br
@@ -734,7 +720,6 @@ guiadetv	nickelodeonclassico br	NickelodeonClassico.br
 guiadetv	nickelodeonicarly br	NickelodeonIcarly.br
 guiadetv	nickelodeonteen br	NickelodeonTeen.br
 guiadetv	nickelodeontoons br	NickelodeonToons.br
-guiadetv	nickjrclub br	NickJrClub.br
 guiadetv	novelissima	Novelissima.br
 guiadetv	novelissima br	Novelissima.br
 guiadetv	novo tempo	NovoTempo.br
@@ -1103,8 +1088,6 @@ guiadetv	recordtvpaulista br	RecordTVPaulista.br
 guiadetv	recordtvrio br	RecordTVRio.br
 guiadetv	recordtvriopreto br	RecordTVRioPreto.br
 guiadetv	recordtvvilareal br	RecordtvVilaReal.br
-guiadetv	red bull tv	RedBullTv.br
-guiadetv	redbulltv br	RedBullTv.br
 guiadetv	rede 21	Rede21.br
 guiadetv	rede amazonas arquemes	GloboRedeAmazonasArquemes.br
 guiadetv	rede amazonica	RedeAmazonica.br
@@ -1687,8 +1670,6 @@ guiadetv	tvvitoriosa br	TvVitoriosa.br
 guiadetv	tvvitoriosasbt br	TvVitoriosaSbt.br
 guiadetv	ubisoft tv	UbisoftTv.br
 guiadetv	ubisofttv br	UbisoftTv.br
-guiadetv	ufc	Ufc.br
-guiadetv	ufc br	Ufc.br
 guiadetv	ulbra tv	UlbraTv.br
 guiadetv	ulbratv br	UlbraTv.br
 guiadetv	universal channel	TVUniversal.br
@@ -1719,7 +1700,7 @@ guiadetv	veja plus	VEJAPlusTV.br
 guiadetv	vejaplustv br	VEJAPlusTV.br
 guiadetv	vh1 mega hits	Vh1MegaHits.br
 guiadetv	vh1megahits br	Vh1MegaHits.br
-guiadetv	viva	GloboplayNovelas.br
+guiadetv	viva	CanalViva.br
 guiadetv	vtv santos	VtvSantos.br
 guiadetv	vtv santos campinas	VtvSantos.br
 guiadetv	vtv sbt	VtvSbt.br
@@ -1777,11 +1758,11 @@ guiadetv	record tv campinas	RecordCampinas.br
 guiadetv	sbt tv rs	SbtRs.br
 guiadetv	band tv sp	Band.br
 guiadetv	band tv campinas	BandCampinas.br
-guiadetv	band tv rj	Band.br
 guiadetv	band rj	Band.br
+guiadetv	band tv rj	Band.br
 guiadetv	band tv rs	BandRS.br
-guiadetv	band tv goiania	Band.br
 guiadetv	band goiania	Band.br
+guiadetv	band tv goiania	Band.br
 guiadetv	band tv minas	Band.br
 guiadetv	band minas	Band.br
 guiadetv	band tv parana	BandParana.br

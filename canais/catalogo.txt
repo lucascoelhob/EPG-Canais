@@ -1989,7 +1989,7 @@ nome: Reserva 3 (FHD H.265)
 qualidade: FHD
 
 canal: Viva
-logo: https://vinnyoliveira.github.io/epg-br-logos/logos/GloboplayNovelas.br.webp
+logo: https://imgur.com/1h7qB78.jpeg
 categoria: Variedades
 fonte: http://dorencdn.online:80/live/43663121/43491296/18025.ts
 nome: Principal (FHD)
