@@ -1780,10 +1780,10 @@ guiadetv	band tv campinas	BandCampinas.br
 guiadetv	band tv rj	Band.br
 guiadetv	band rj	Band.br
 guiadetv	band tv rs	BandRS.br
-guiadetv	band goiania	Band.br
 guiadetv	band tv goiania	Band.br
-guiadetv	band minas	Band.br
+guiadetv	band goiania	Band.br
 guiadetv	band tv minas	Band.br
+guiadetv	band minas	Band.br
 guiadetv	band tv parana	BandParana.br
 guiadetv	canal woohoo	WooHoo.br
 guiadetv	record tv belem	RecordTVBelem.br
