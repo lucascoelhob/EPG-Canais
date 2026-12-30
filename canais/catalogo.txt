@@ -1265,7 +1265,7 @@ qualidade: FHD
 
 canal: Multishow
 logo: https://vinnyoliveira.github.io/epg-br-logos/logos/Multishow.br.webp
-categoria: TV Aberta
+categoria: Variedades
 fonte: http://dorencdn.online:80/live/43663121/43491296/18016.ts
 nome: Principal (FHD)
 qualidade: FHD
@@ -1786,7 +1786,7 @@ qualidade: FHD
 
 canal: TNT
 logo: https://vinnyoliveira.github.io/epg-br-logos/logos/Tnt.br.webp
-categoria: Esportes
+categoria: Filmes e Séries
 fonte: http://dorencdn.online:80/live/43663121/43491296/38454.ts
 nome: Principal (FHD)
 qualidade: FHD
