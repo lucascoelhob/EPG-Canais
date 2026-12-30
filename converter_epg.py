@@ -2,7 +2,9 @@ import gzip
 import json
 import os
 import re
+import shutil
 import sys
+import tempfile
 import time
 import unicodedata
 import urllib.error
@@ -12,7 +14,7 @@ from datetime import datetime, timezone
 
 EPG_URL = os.environ.get(
     "EPG_URL",
-    "https://vinnyoliveira.github.io/epg-br/epg-rich-24h.xml",
+    "https://vinnyoliveira.github.io/epg-br/epg.xml",
 ).strip()
 PASTA_SAIDA = os.environ.get("PASTA_SAIDA", "canais").strip()
 LIMPAR_EMOJIS = os.environ.get("LIMPAR_EMOJIS", "1") == "1"
@@ -114,28 +116,62 @@ EMOJI_RE = re.compile(
 ALIAS_CORROMPIDO_RE = re.compile(r"[A-Za-zÀ-ÿ]\?|\?[A-Za-zÀ-ÿ]")
 
 
-def baixar_xml(url: str, tentativas: int = 3, timeout: int = 60) -> str:
+def baixar_e_limpar_xml(
+    url: str, dest_xml_path: str, tentativas: int = 3, timeout: int = 90
+) -> None:
     headers = {
         "User-Agent": "Mozilla/5.0 (compatible; EPG-Canais-Bot/1.0)",
         "Accept": "application/xml,text/xml,*/*;q=0.8",
     }
+    raw_fd, raw_path = tempfile.mkstemp(suffix=".raw")
+    os.close(raw_fd)
     ultimo_erro = None
-    for i in range(1, tentativas + 1):
-        try:
-            req = urllib.request.Request(url, headers=headers)
-            with urllib.request.urlopen(req, timeout=timeout) as resp:
-                raw = resp.read()
-                enc = (resp.headers.get("Content-Encoding") or "").lower()
-                if "gzip" in enc or url.lower().endswith(".gz") or raw[:2] == b"\x1f\x8b":
-                    raw = gzip.decompress(raw)
-            texto = raw.decode("utf-8", errors="replace")
-            return CTRL_CHARS_RE.sub("", texto)
-        except (urllib.error.URLError, TimeoutError, OSError, gzip.BadGzipFile) as exc:
-            ultimo_erro = exc
-            print(f"[aviso] Tentativa {i}/{tentativas} falhou: {exc}")
-            if i < tentativas:
-                time.sleep(3 * i)
-    raise RuntimeError(f"Não foi possível baixar {url}: {ultimo_erro}")
+    try:
+        for i in range(1, tentativas + 1):
+            try:
+                req = urllib.request.Request(url, headers=headers)
+                with urllib.request.urlopen(req, timeout=timeout) as resp:
+                    enc = (resp.headers.get("Content-Encoding") or "").lower()
+                    with open(raw_path, "wb") as f_raw:
+                        shutil.copyfileobj(resp, f_raw, length=1024 * 1024)
+
+                with open(raw_path, "rb") as f_check:
+                    magic = f_check.read(2)
+                eh_gzip = (
+                    "gzip" in enc
+                    or url.lower().endswith(".gz")
+                    or magic == b"\x1f\x8b"
+                )
+
+                abridor = (
+                    gzip.open(raw_path, "rt", encoding="utf-8", errors="replace")
+                    if eh_gzip
+                    else open(raw_path, "rt", encoding="utf-8", errors="replace")
+                )
+                with abridor as f_in, open(
+                    dest_xml_path, "w", encoding="utf-8", newline="\n"
+                ) as f_out:
+                    while True:
+                        bloco = f_in.read(1024 * 1024)
+                        if not bloco:
+                            break
+                        f_out.write(CTRL_CHARS_RE.sub("", bloco))
+                return
+            except (
+                urllib.error.URLError,
+                TimeoutError,
+                OSError,
+                EOFError,
+                gzip.BadGzipFile,
+            ) as exc:
+                ultimo_erro = exc
+                print(f"[aviso] Tentativa {i}/{tentativas} falhou: {exc}")
+                if i < tentativas:
+                    time.sleep(3 * i)
+        raise RuntimeError(f"Não foi possível baixar {url}: {ultimo_erro}")
+    finally:
+        if os.path.exists(raw_path):
+            os.remove(raw_path)
 
 
 def limpar_texto(texto: str | None) -> str:
@@ -212,8 +248,16 @@ def parse_episode_num(prog_el: ET.Element) -> str:
         elif sys_attr == "xmltv_ns" and not xmltv_ns:
             partes = val.split(".")
             try:
-                s = int(partes[0].split("/")[0].strip()) + 1 if len(partes) > 0 and partes[0].strip() else None
-                e = int(partes[1].split("/")[0].strip()) + 1 if len(partes) > 1 and partes[1].strip() else None
+                s = (
+                    int(partes[0].split("/")[0].strip()) + 1
+                    if len(partes) > 0 and partes[0].strip()
+                    else None
+                )
+                e = (
+                    int(partes[1].split("/")[0].strip()) + 1
+                    if len(partes) > 1 and partes[1].strip()
+                    else None
+                )
             except ValueError:
                 s, e = None, None
             if s is not None and e is not None and 1 <= s <= 100 and 1 <= e <= 5000:
@@ -300,13 +344,8 @@ def remover_sobreposicoes(
 
 def main() -> None:
     print(f"[info] Baixando EPG de: {EPG_URL}")
-    xml_texto = baixar_xml(EPG_URL)
-
-    try:
-        root = ET.fromstring(xml_texto)
-    except ET.ParseError as exc:
-        print(f"[erro] XML inválido ou truncado: {exc}")
-        sys.exit(1)
+    tmp_fd, tmp_xml = tempfile.mkstemp(suffix=".xml")
+    os.close(tmp_fd)
 
     agora = int(time.time())
     janela_comp_ini = agora - 6 * 3600
@@ -317,74 +356,118 @@ def main() -> None:
     canais: dict[str, dict] = {}
     canais_sem_icon = 0
     logos_filtrados = 0
-
-    for ch in root.findall("channel"):
-        cid = (ch.attrib.get("id") or "").strip()
-        if not cid:
-            continue
-        icon_el = ch.find("icon")
-        if icon_el is None or not (icon_el.attrib.get("src") or "").strip():
-            canais_sem_icon += 1
-            logo = ""
-        else:
-            raw_logo = icon_el.attrib.get("src", "").strip()
-            logo = logo_segura(raw_logo)
-            if raw_logo and not logo:
-                logos_filtrados += 1
-        canais[cid] = {
-            "aliases": extrair_aliases(ch),
-            "logo": logo,
-        }
-
     brutos: dict[str, list[tuple[int, int, str, str]]] = {}
     datas_invalidas = 0
     programas_estimados = 0
 
-    for prog in root.findall("programme"):
-        cid = (prog.attrib.get("channel") or "").strip()
-        if not cid:
-            continue
-        ini = parse_xmltv_time(prog.attrib.get("start"))
-        fim = parse_xmltv_time(prog.attrib.get("stop"))
-        if ini is None or fim is None or fim <= ini:
-            continue
-        if fim <= janela_comp_ini or ini >= janela_comp_fim:
-            continue
+    try:
+        baixar_e_limpar_xml(EPG_URL, tmp_xml)
 
-        title_el = prog.find("title")
-        titulo = limpar_texto(title_el.text if title_el is not None else "")
-        if not titulo:
-            continue
+        root = None
+        for event, elem in ET.iterparse(tmp_xml, events=("start", "end")):
+            if event == "start" and root is None:
+                root = elem
+                continue
+            if event != "end":
+                continue
 
-        ano, ano_ruim = parse_date_valida(prog)
-        if ano_ruim:
-            datas_invalidas += 1
+            if elem.tag == "channel":
+                cid = (elem.attrib.get("id") or "").strip()
+                if cid:
+                    icon_el = elem.find("icon")
+                    if icon_el is None or not (icon_el.attrib.get("src") or "").strip():
+                        canais_sem_icon += 1
+                        logo = ""
+                    else:
+                        raw_logo = icon_el.attrib.get("src", "").strip()
+                        logo = logo_segura(raw_logo)
+                        if raw_logo and not logo:
+                            logos_filtrados += 1
 
-        desc_el = prog.find("desc")
-        desc_raw = desc_el.text if desc_el is not None and desc_el.text else ""
-        if "grade estimada com base no dia anterior" in desc_raw.lower():
-            programas_estimados += 1
+                    aliases = extrair_aliases(elem)
+                    if cid in canais:
+                        existentes = set(canais[cid]["aliases"])
+                        for a in aliases:
+                            if a not in existentes:
+                                canais[cid]["aliases"].append(a)
+                                existentes.add(a)
+                        if not canais[cid]["logo"] and logo:
+                            canais[cid]["logo"] = logo
+                    else:
+                        canais[cid] = {"aliases": aliases, "logo": logo}
 
-        cat = traduzir_categoria(prog)
+                elem.clear()
+                if root is not None:
+                    root.clear()
 
-        if MODO_EXTRA == "desc":
-            partes_extra = []
-            sub = limpar_texto(prog.findtext("sub-title"))
-            ep = parse_episode_num(prog)
-            rating = parse_rating(prog)
-            desc = limpar_texto(desc_raw)
-            if sub:
-                partes_extra.append(sub)
-            meta = " | ".join(x for x in (ep, ano, cat, f"[{rating}]" if rating else "") if x)
-            if meta:
-                partes_extra.append(meta)
-            if desc and desc.lower() != "nspor":
-                partes_extra.append(desc)
-            extra = " — ".join(partes_extra)[:320]
-        else:
-            extra = cat
+            elif elem.tag == "programme":
+                cid = (elem.attrib.get("channel") or "").strip()
+                if cid:
+                    ini = parse_xmltv_time(elem.attrib.get("start"))
+                    fim = parse_xmltv_time(elem.attrib.get("stop"))
+                    if (
+                        ini is not None
+                        and fim is not None
+                        and fim > ini
+                        and fim > janela_comp_ini
+                        and ini < janela_comp_fim
+                    ):
+                        title_el = elem.find("title")
+                        titulo = limpar_texto(title_el.text if title_el is not None else "")
+                        if titulo:
+                            ano, ano_ruim = parse_date_valida(elem)
+                            if ano_ruim:
+                                datas_invalidas += 1
 
-        brutos.setdefault(cid, []).append((ini, fim, titulo, extra))
+                            desc_el = elem.find("desc")
+                            desc_raw = (
+                                desc_el.text
+                                if desc_el is not None and desc_el.text
+                                else ""
+                            )
+                            if "grade estimada com base no dia anterior" in desc_raw.lower():
+                                programas_estimados += 1
+
+                            cat = traduzir_categoria(elem)
+
+                            if MODO_EXTRA == "desc":
+                                partes_extra = []
+                                sub = limpar_texto(elem.findtext("sub-title"))
+                                ep = parse_episode_num(elem)
+                                rating = parse_rating(elem)
+                                desc = limpar_texto(desc_raw)
+                                if sub:
+                                    partes_extra.append(sub)
+                                meta = " | ".join(
+                                    x
+                                    for x in (
+                                        ep,
+                                        ano,
+                                        cat,
+                                        f"[{rating}]" if rating else "",
+                                    )
+                                    if x
+                                )
+                                if meta:
+                                    partes_extra.append(meta)
+                                if desc and desc.lower() != "nspor":
+                                    partes_extra.append(desc)
+                                extra = " — ".join(partes_extra)[:320]
+                            else:
+                                extra = cat
+
+                            brutos.setdefault(cid, []).append((ini, fim, titulo, extra))
+
+                elem.clear()
+                if root is not None:
+                    root.clear()
+
+    except ET.ParseError as exc:
+        print(f"[erro] XML inválido ou truncado: {exc}")
+        sys.exit(1)
+    finally:
+        if os.path.exists(tmp_xml):
+            os.remove(tmp_xml)
 
     g_completo: dict[str, list[list]] = {}
     g_leve: dict[str, list[list]] = {}
@@ -408,7 +491,9 @@ def main() -> None:
             total_leve += len(leve_itens)
 
     if not g_leve:
-        print("[erro] Nenhum programa válido na janela do epg-leve.json. Mantendo arquivos antigos.")
+        print(
+            "[erro] Nenhum programa válido na janela do epg-leve.json. Mantendo arquivos antigos."
+        )
         sys.exit(1)
 
     # Mapeamento do guia.txt: em nomes duplicados, vence o ID com mais programas válidos
@@ -457,10 +542,18 @@ def main() -> None:
     )
 
     print(f"[ok] Canais declarados no XML: {len(canais)}")
-    print(f"[ok] Canais sem <icon>: {canais_sem_icon} | Logos filtrados (webp/instáveis): {logos_filtrados}")
-    print(f"[ok] Datas inválidas ignoradas (<1900): {datas_invalidas} | Avisos de grade estimada: {programas_estimados}")
-    print(f"[ok] Canais com grade -> epg.json: {len(g_completo)} ({total_comp} programas)")
-    print(f"[ok] Canais com grade -> epg-leve.json: {len(g_leve)} ({total_leve} programas)")
+    print(
+        f"[ok] Canais sem <icon>: {canais_sem_icon} | Logos filtrados (webp/instáveis): {logos_filtrados}"
+    )
+    print(
+        f"[ok] Datas inválidas ignoradas (<1900): {datas_invalidas} | Avisos de grade estimada: {programas_estimados}"
+    )
+    print(
+        f"[ok] Canais com grade -> epg.json: {len(g_completo)} ({total_comp} programas)"
+    )
+    print(
+        f"[ok] Canais com grade -> epg-leve.json: {len(g_leve)} ({total_leve} programas)"
+    )
     print(f"[ok] Entradas geradas -> guia.txt: {len(linhas_guia)}")
 
 
