@@ -1,4 +1,5 @@
 import gzip
+import http.client
 import json
 import os
 import re
@@ -14,7 +15,11 @@ from datetime import datetime, timezone
 
 EPG_URL = os.environ.get(
     "EPG_URL",
-    "https://vinnyoliveira.github.io/epg-br/epg.xml",
+    "http://m3u4u.com/epg/69wkngw8g7ux9q18nq8g",
+).strip()
+EPG_FALLBACK_URL = os.environ.get(
+    "EPG_FALLBACK_URL",
+    "http://m3u4u.com/xml/69wkngw8g7ux9q18nq8g",
 ).strip()
 PASTA_SAIDA = os.environ.get("PASTA_SAIDA", "canais").strip()
 LIMPAR_EMOJIS = os.environ.get("LIMPAR_EMOJIS", "1") == "1"
@@ -120,8 +125,12 @@ def baixar_e_limpar_xml(
     url: str, dest_xml_path: str, tentativas: int = 3, timeout: int = 90
 ) -> None:
     headers = {
-        "User-Agent": "Mozilla/5.0 (compatible; EPG-Canais-Bot/1.0)",
-        "Accept": "application/xml,text/xml,*/*;q=0.8",
+        "User-Agent": (
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) "
+            "Chrome/126.0.0.0 Safari/537.36"
+        ),
+        "Accept": "application/xml,text/xml,application/gzip,*/*;q=0.8",
     }
     raw_fd, raw_path = tempfile.mkstemp(suffix=".raw")
     os.close(raw_fd)
@@ -131,23 +140,29 @@ def baixar_e_limpar_xml(
             try:
                 req = urllib.request.Request(url, headers=headers)
                 with urllib.request.urlopen(req, timeout=timeout) as resp:
-                    enc = (resp.headers.get("Content-Encoding") or "").lower()
+                    status = getattr(resp, "status", "?")
+                    ctype = resp.headers.get("Content-Type", "")
                     with open(raw_path, "wb") as f_raw:
                         shutil.copyfileobj(resp, f_raw, length=1024 * 1024)
 
+                tamanho = os.path.getsize(raw_path)
+                print(
+                    f"[info] HTTP {status} | Content-Type: {ctype or '-'} | "
+                    f"Bytes: {tamanho}"
+                )
+                if tamanho == 0:
+                    raise RuntimeError("Arquivo baixado está vazio (0 bytes)")
+
                 with open(raw_path, "rb") as f_check:
                     magic = f_check.read(2)
-                eh_gzip = (
-                    "gzip" in enc
-                    or url.lower().endswith(".gz")
-                    or magic == b"\x1f\x8b"
-                )
+                eh_gzip = magic == b"\x1f\x8b"
 
                 abridor = (
-                    gzip.open(raw_path, "rt", encoding="utf-8", errors="replace")
+                    gzip.open(raw_path, "rt", encoding="utf-8-sig", errors="replace")
                     if eh_gzip
-                    else open(raw_path, "rt", encoding="utf-8", errors="replace")
+                    else open(raw_path, "rt", encoding="utf-8-sig", errors="replace")
                 )
+                primeiro_bloco = True
                 with abridor as f_in, open(
                     dest_xml_path, "w", encoding="utf-8", newline="\n"
                 ) as f_out:
@@ -155,14 +170,22 @@ def baixar_e_limpar_xml(
                         bloco = f_in.read(1024 * 1024)
                         if not bloco:
                             break
-                        f_out.write(CTRL_CHARS_RE.sub("", bloco))
+                        bloco = CTRL_CHARS_RE.sub("", bloco)
+                        if primeiro_bloco:
+                            bloco = bloco.lstrip()
+                            if not bloco:
+                                continue
+                            primeiro_bloco = False
+                        f_out.write(bloco)
                 return
             except (
                 urllib.error.URLError,
+                http.client.HTTPException,
                 TimeoutError,
                 OSError,
                 EOFError,
                 gzip.BadGzipFile,
+                RuntimeError,
             ) as exc:
                 ultimo_erro = exc
                 print(f"[aviso] Tentativa {i}/{tentativas} falhou: {exc}")
@@ -197,7 +220,9 @@ def logo_segura(url: str) -> str:
     if not u:
         return ""
     low = u.lower()
-    if IGNORAR_WEBP and (low.endswith(".webp") or "format=webp" in low or ".webp?" in low):
+    if IGNORAR_WEBP and (
+        low.endswith(".webp") or "format=webp" in low or ".webp?" in low
+    ):
         return ""
     if any(host in low for host in HOSTS_INSTAVEIS):
         return ""
@@ -207,15 +232,18 @@ def logo_segura(url: str) -> str:
 def parse_xmltv_time(valor: str | None) -> int | None:
     if not valor:
         return None
-    m = re.match(r"^(\d{14})(?:\s*([+-]\d{4}))?$", valor.strip())
+    m = re.match(r"^(\d{12}|\d{14})(?:\s*(Z|[+-]\d{4}))?$", valor.strip(), re.IGNORECASE)
     if not m:
         return None
     dt_str, tz_str = m.group(1), m.group(2)
+    fmt = "%Y%m%d%H%M%S" if len(dt_str) == 14 else "%Y%m%d%H%M"
     try:
-        if tz_str:
-            dt = datetime.strptime(f"{dt_str} {tz_str}", "%Y%m%d%H%M%S %z")
+        if tz_str and tz_str.upper() == "Z":
+            dt = datetime.strptime(dt_str, fmt).replace(tzinfo=timezone.utc)
+        elif tz_str:
+            dt = datetime.strptime(f"{dt_str} {tz_str}", f"{fmt} %z")
         else:
-            dt = datetime.strptime(dt_str, "%Y%m%d%H%M%S").replace(tzinfo=timezone.utc)
+            dt = datetime.strptime(dt_str, fmt).replace(tzinfo=timezone.utc)
         return int(dt.astimezone(timezone.utc).timestamp())
     except ValueError:
         return None
@@ -334,7 +362,6 @@ def remover_sobreposicoes(
                 if ini > p_ini:
                     saida[-1] = (p_ini, ini, p_tit, p_extra)
                 else:
-                    # Mesmo início: mantém o item mais novo/mais longo
                     if fim >= p_fim:
                         saida[-1] = (ini, fim, tit, extra)
                     continue
@@ -342,12 +369,11 @@ def remover_sobreposicoes(
     return saida
 
 
-def main() -> None:
-    print(f"[info] Baixando EPG de: {EPG_URL}")
+def processar_url(url: str, agora: int):
+    print(f"[info] Baixando EPG de: {url}")
     tmp_fd, tmp_xml = tempfile.mkstemp(suffix=".xml")
     os.close(tmp_fd)
 
-    agora = int(time.time())
     janela_comp_ini = agora - 6 * 3600
     janela_comp_fim = agora + 72 * 3600
     janela_leve_ini = agora - 3 * 3600
@@ -361,7 +387,20 @@ def main() -> None:
     programas_estimados = 0
 
     try:
-        baixar_e_limpar_xml(EPG_URL, tmp_xml)
+        baixar_e_limpar_xml(url, tmp_xml)
+
+        with open(tmp_xml, "r", encoding="utf-8", errors="replace") as f_prev:
+            preview = f_prev.read(512).strip()
+        preview_low = preview.lower()
+        if (
+            not preview
+            or not preview.startswith("<")
+            or "<html" in preview_low
+            or "<!doctype html" in preview_low
+        ):
+            raise RuntimeError(
+                f"Resposta não parece XMLTV (início: {preview[:180]!r})"
+            )
 
         root = None
         for event, elem in ET.iterparse(tmp_xml, events=("start", "end")):
@@ -371,7 +410,8 @@ def main() -> None:
             if event != "end":
                 continue
 
-            if elem.tag == "channel":
+            tag = elem.tag.split("}", 1)[-1]
+            if tag == "channel":
                 cid = (elem.attrib.get("id") or "").strip()
                 if cid:
                     icon_el = elem.find("icon")
@@ -400,7 +440,7 @@ def main() -> None:
                 if root is not None:
                     root.clear()
 
-            elif elem.tag == "programme":
+            elif tag == "programme":
                 cid = (elem.attrib.get("channel") or "").strip()
                 if cid:
                     ini = parse_xmltv_time(elem.attrib.get("start"))
@@ -413,7 +453,9 @@ def main() -> None:
                         and ini < janela_comp_fim
                     ):
                         title_el = elem.find("title")
-                        titulo = limpar_texto(title_el.text if title_el is not None else "")
+                        titulo = limpar_texto(
+                            title_el.text if title_el is not None else ""
+                        )
                         if titulo:
                             ano, ano_ruim = parse_date_valida(elem)
                             if ano_ruim:
@@ -425,7 +467,10 @@ def main() -> None:
                                 if desc_el is not None and desc_el.text
                                 else ""
                             )
-                            if "grade estimada com base no dia anterior" in desc_raw.lower():
+                            if (
+                                "grade estimada com base no dia anterior"
+                                in desc_raw.lower()
+                            ):
                                 programas_estimados += 1
 
                             cat = traduzir_categoria(elem)
@@ -461,10 +506,6 @@ def main() -> None:
                 elem.clear()
                 if root is not None:
                     root.clear()
-
-    except ET.ParseError as exc:
-        print(f"[erro] XML inválido ou truncado: {exc}")
-        sys.exit(1)
     finally:
         if os.path.exists(tmp_xml):
             os.remove(tmp_xml)
@@ -491,10 +532,60 @@ def main() -> None:
             total_leve += len(leve_itens)
 
     if not g_leve:
-        print(
-            "[erro] Nenhum programa válido na janela do epg-leve.json. Mantendo arquivos antigos."
+        raise RuntimeError(
+            f"Nenhum programa válido na janela (-3h/+30h) em {url} "
+            f"(canais XML: {len(canais)} | programas em 72h: {total_comp})"
         )
+
+    return (
+        canais,
+        canais_sem_icon,
+        logos_filtrados,
+        datas_invalidas,
+        programas_estimados,
+        g_completo,
+        g_leve,
+        total_comp,
+        total_leve,
+    )
+
+
+def main() -> None:
+    agora = int(time.time())
+    urls: list[str] = []
+    for u in (EPG_URL, EPG_FALLBACK_URL):
+        if u and u not in urls:
+            urls.append(u)
+
+    if not urls:
+        print("[erro] Nenhuma URL de EPG configurada.")
         sys.exit(1)
+
+    resultado = None
+    url_usada = ""
+    for url in urls:
+        try:
+            resultado = processar_url(url, agora)
+            url_usada = url
+            break
+        except (RuntimeError, ET.ParseError, OSError, ValueError) as exc:
+            print(f"[aviso] Fonte falhou ({url}): {exc}")
+
+    if resultado is None:
+        print("[erro] Nenhuma fonte EPG funcionou. Mantendo arquivos antigos.")
+        sys.exit(1)
+
+    (
+        canais,
+        canais_sem_icon,
+        logos_filtrados,
+        datas_invalidas,
+        programas_estimados,
+        g_completo,
+        g_leve,
+        total_comp,
+        total_leve,
+    ) = resultado
 
     # Mapeamento do guia.txt: em nomes duplicados, vence o ID com mais programas válidos
     melhor_id: dict[str, tuple[int, int, str]] = {}
@@ -515,6 +606,11 @@ def main() -> None:
             atual = melhor_id.get(chave)
             if atual is None or pontuacao > (atual[0], atual[1]):
                 melhor_id[chave] = (pontuacao[0], pontuacao[1], cid)
+
+    for nome_manual, cid_forcado in PREFERENCIA_ID.items():
+        chave = normalizar_nome(nome_manual)
+        if chave and cid_forcado in g_completo:
+            melhor_id[chave] = (10**9, 0, cid_forcado)
 
     linhas_guia = [
         f"guiadetv\t{nome_norm}\t{dados[2]}"
@@ -541,12 +637,15 @@ def main() -> None:
         "\n".join(linhas_guia) + "\n",
     )
 
+    print(f"[ok] Fonte utilizada: {url_usada}")
     print(f"[ok] Canais declarados no XML: {len(canais)}")
     print(
-        f"[ok] Canais sem <icon>: {canais_sem_icon} | Logos filtrados (webp/instáveis): {logos_filtrados}"
+        f"[ok] Canais sem <icon>: {canais_sem_icon} | "
+        f"Logos filtrados (webp/instáveis): {logos_filtrados}"
     )
     print(
-        f"[ok] Datas inválidas ignoradas (<1900): {datas_invalidas} | Avisos de grade estimada: {programas_estimados}"
+        f"[ok] Datas inválidas ignoradas (<1900): {datas_invalidas} | "
+        f"Avisos de grade estimada: {programas_estimados}"
     )
     print(
         f"[ok] Canais com grade -> epg.json: {len(g_completo)} ({total_comp} programas)"
