@@ -26,11 +26,12 @@ jobs:
 
       - name: Atualizar EPG (Saimo TV)
         env:
-          EPG_URL: "https://vinnyoliveira.github.io/epg-br/epg.xml"
+          EPG_URL: "http://m3u4u.com/epg/69wkngw8g7ux9q18nq8g"
+          EPG_FALLBACK_URL: "http://m3u4u.com/xml/69wkngw8g7ux9q18nq8g"
           PASTA_SAIDA: "canais"
         run: python converter_epg.py
 
-      - name: Salvar ficheiros na pasta canais
+      - name: Salvar arquivos na pasta canais
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
