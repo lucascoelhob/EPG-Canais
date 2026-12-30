@@ -2,57 +2,34 @@ name: Atualizar EPG
 
 on:
   schedule:
-    # A cada 6 horas (minuto 17 para evitar fila cheia no GitHub Actions)
-    - cron: "17 */6 * * *"
+    - cron: "0 */6 * * *"
   workflow_dispatch:
+  push:
+    paths:
+      - "gerar_lista.py"
+      - ".github/workflows/atualizar-epg.yml"
 
 permissions:
   contents: write
 
-concurrency:
-  group: atualizar-epg
-  cancel-in-progress: false
-
 jobs:
-  atualizar:
+  build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout do repositório
+      - name: Baixar repositório
         uses: actions/checkout@v4
-        with:
-          ref: main
 
       - name: Configurar Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          python-version: "3.11"
 
-      - name: Gerar epg.json, epg-leve.json e guia.txt
-        env:
-          EPG_URL: "https://vinnyoliveira.github.io/epg-br/epg-rich-24h.xml"
-          PASTA_SAIDA: "canais"
-          LIMPAR_EMOJIS: "1"
-          IGNORAR_WEBP: "1"
-          MODO_EXTRA: "categoria"
-        run: python converter_epg.py
+      - name: Gerar lista.m3u única
+        run: python gerar_lista.py
 
-      - name: Atualizar lista de canais (se converter_m3u.py existir)
-        run: |
-          if [ -f "converter_m3u.py" ]; then
-            python converter_m3u.py
-          else
-            echo "converter_m3u.py não encontrado, pulando."
-          fi
-
-      - name: Salvar alterações em canais/
+      - name: Salvar lista.m3u no repositório
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A canais/
-          if git diff --cached --quiet; then
-            echo "Sem alterações para commitar."
-          else
-            git commit -m "chore: atualiza EPG ($(date -u +'%Y-%m-%d %H:%M UTC'))"
-            git pull --rebase origin main
-            git push
-          fi
+          git add lista.m3u
+          git diff --cached --quiet && echo "Sem alterações" || (git commit -m "Atualiza lista.m3u" && git push)
