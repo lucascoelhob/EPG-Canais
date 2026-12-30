@@ -7,6 +7,7 @@ on:
   push:
     paths:
       - "converter_epg.py"
+      - "converter_m3u.py"
       - ".github/workflows/atualizar-epg.yml"
 
 permissions:
@@ -31,9 +32,19 @@ jobs:
           PASTA_SAIDA: "canais"
         run: python converter_epg.py
 
+      - name: Atualizar catálogo M3U (Saimo TV)
+        env:
+          M3U_URL: "http://m3u4u.com/m3u/69wkngw8g7ux9q18nq8g"
+          PASTA_SAIDA: "canais"
+          IGNORAR_ADULTO: "1"
+          IGNORAR_RADIOS: "1"
+          IGNORAR_24H: "0"
+          IGNORAR_VOD: "1"
+        run: python converter_m3u.py
+
       - name: Salvar arquivos na pasta canais
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add canais/epg.json canais/epg-leve.json canais/guia.txt
-          git diff --cached --quiet && echo "Sem alterações" || (git commit -m "Atualiza EPG" && git push)
+          git add canais/catalogo.txt canais/epg.json canais/epg-leve.json canais/guia.txt
+          git diff --cached --quiet && echo "Sem alterações" || (git commit -m "Atualiza catalogo e EPG" && git push)
