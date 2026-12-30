@@ -1762,29 +1762,3 @@ guiadetv	zyb 859	EPTVCampinaseregiao.br
 guiadetv	zyb 860	EPTVRibeiraoPretoeregiao.br
 guiadetv	zyb 870	EPTVCentral.br
 guiadetv	zyq 651	NSCTVChapeco.br
-guiadetv	globo tv vanguarda s j campos	TvVanguarda.br
-guiadetv	h2	History2.br
-guiadetv	hbo 2	HBO2.br
-guiadetv	canal off	CanalOff.br
-guiadetv	universal studio	StudioUniversal.br
-guiadetv	jovem pan	JovemPanNews.br
-guiadetv	cnn internacional	CnnInternational.br
-guiadetv	record sp	Record.br
-guiadetv	record goias	RecordTVBrasilia.br
-guiadetv	record tv minas	RecordTVMinas.br
-guiadetv	record tv bahia	RecordBahia.br
-guiadetv	record tv campinas	RecordCampinas.br
-guiadetv	sbt tv rs	SbtRs.br
-guiadetv	band tv sp	Band.br
-guiadetv	band tv campinas	BandCampinas.br
-guiadetv	band tv rj	Band.br
-guiadetv	band rj	Band.br
-guiadetv	band tv rs	BandRS.br
-guiadetv	band tv goiania	Band.br
-guiadetv	band goiania	Band.br
-guiadetv	band tv minas	Band.br
-guiadetv	band minas	Band.br
-guiadetv	band tv parana	BandParana.br
-guiadetv	canal woohoo	WooHoo.br
-guiadetv	record tv belem	RecordTVBelem.br
-guiadetv	tv5 monde	Tv5monde.br
