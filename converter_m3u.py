@@ -112,6 +112,11 @@ CANON_EXATO = {
     "globo tv integ araxa": "globo tv integracao araxa",
 }
 
+CATEGORIA_FORCADA = {
+    "tnt": "Filmes e Séries",
+    "multishow": "Variedades",
+}
+
 
 def baixar_m3u(url: str) -> str:
     req = urllib.request.Request(
@@ -464,8 +469,9 @@ for chave_canal in ordem:
     linhas = [f"canal: {item['nome']}"]
     if item["logo"].startswith("https://"):
         linhas.append(f"logo: {item['logo']}")
-    if item["categoria"]:
-        linhas.append(f"categoria: {item['categoria']}")
+    categoria_final = CATEGORIA_FORCADA.get(chave_canal, item["categoria"])
+    if categoria_final:
+        linhas.append(f"categoria: {categoria_final}")
 
     for idx, f in enumerate(fontes_ordenadas):
         detalhes = []
