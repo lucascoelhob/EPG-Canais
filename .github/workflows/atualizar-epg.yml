@@ -26,7 +26,7 @@ jobs:
 
       - name: Atualizar EPG (Saimo TV)
         env:
-          EPG_URL: "https://vinnyoliveira.github.io/epg-br/epg.xml"
+          EPG_URL: "https://raw.githubusercontent.com/iptv-com/epg/main/guides/brazil.xml"
           PASTA_SAIDA: "canais"
         run: python converter_epg.py
 
