@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - "gerar_lista.py"
+      - "converter_epg.py"
       - ".github/workflows/atualizar-epg.yml"
 
 permissions:
@@ -24,12 +24,15 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Gerar lista.m3u única
-        run: python gerar_lista.py
+      - name: Atualizar EPG (Saimo TV)
+        env:
+          EPG_URL: "https://vinnyoliveira.github.io/epg-br/epg.xml"
+          PASTA_SAIDA: "canais"
+        run: python converter_epg.py
 
-      - name: Salvar lista.m3u no repositório
+      - name: Salvar ficheiros na pasta canais
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add lista.m3u
-          git diff --cached --quiet && echo "Sem alterações" || (git commit -m "Atualiza lista.m3u" && git push)
+          git add canais/epg.json canais/epg-leve.json canais/guia.txt
+          git diff --cached --quiet && echo "Sem alterações" || (git commit -m "Atualiza EPG" && git push)
