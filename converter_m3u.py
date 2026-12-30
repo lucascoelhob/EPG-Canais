@@ -1,381 +1,504 @@
-import base64
-import binascii
-import gzip
-import http.client
 import json
-import os
 import re
-import shutil
-import sys
-import tempfile
-import time
 import unicodedata
-import urllib.error
-import urllib.parse
 import urllib.request
-from collections import Counter
+import xml.etree.ElementTree as ET
+from pathlib import Path
+from urllib.parse import parse_qs
 
-# Aceita uma ou mais URLs separadas por vírgula ou quebra de linha.
-M3U_URLS_RAW = (
-    os.environ.get("M3U_URLS")
-    or os.environ.get("M3U_URL")
-    or "http://m3u4u.com/m3u/69wkngw8g7ux9q18nq8g"
-).strip()
+M3U_URLS = [
+    "https://raw.githubusercontent.com/Ramys/Iptv-Brasil-2027/refs/heads/master/S%C3%B3-Canais%20(2).m3u8",
+    "http://m3u4u.com/m3u/w16vy57gvdc922e4y39p",
+]
 
-PASTA_SAIDA = os.environ.get("PASTA_SAIDA", "canais").strip()
-LIMPAR_EMOJIS = os.environ.get("LIMPAR_EMOJIS", "1") == "1"
-IGNORAR_WEBP = os.environ.get("IGNORAR_WEBP", "1") == "1"
-IGNORAR_ADULTO = os.environ.get("IGNORAR_ADULTO", "1") == "1"
-IGNORAR_RADIOS = os.environ.get("IGNORAR_RADIOS", "1") == "1"
-IGNORAR_24H = os.environ.get("IGNORAR_24H", "0") == "1"
-IGNORAR_VOD = os.environ.get("IGNORAR_VOD", "1") == "1"
+# Troque para True se não quiser incluir os canais da categoria Adulto
+IGNORAR_ADULTO = False
 
-HOSTS_INSTAVEIS = (
-    "googleplusimages.com",
-    "encrypted-tbn0.gstatic.com",
-    "iptv-epg.org",
-    "i.imgur.com",
+XML_FILE = Path("epg-main-lite.xml")
+OUT_DIR = Path("canais")
+OUT_DIR.mkdir(exist_ok=True)
+CATALOGO_FILE = OUT_DIR / "catalogo.txt"
+EPG_FILE = OUT_DIR / "epg.json"
+GUIA_FILE = OUT_DIR / "guia.txt"
+
+ATTR_RE = re.compile(r'([\w-]+)\s*=\s*"([^"]*)"')
+PREFIXO_GRUPO_RE = re.compile(r'^(?:canais|especial)\s*(?:⫸|\|)\s*', re.IGNORECASE)
+H265_RE = re.compile(r'[\[\(]?\bH\.?265\b[\]\)]?', re.IGNORECASE)
+ALT_RE = re.compile(r'(?:\(\s*BR2\s*\)|\[\s*P\s*\]|²)', re.IGNORECASE)
+QUAL_RE = re.compile(r'[\[\(]?\b(4K|UHD|FHD|FULL\s*HD|HD|SD)\b[\]\)]?', re.IGNORECASE)
+KEY_RE = re.compile(r'^[0-9a-fA-F]{32}:[0-9a-fA-F]{32}$')
+GENERIC_LOGO_RE = re.compile(
+    r'(?:/(?:fhd|hd|sd|h265)\.(?:png|jpg|jpeg|webp)$|/logo-nova)',
+    re.IGNORECASE,
 )
 
-ORDEM_CATEGORIAS = {
-    "TV Aberta": 0,
-    "Filmes e Séries": 1,
-    "Esportes": 2,
-    "Notícias": 3,
-    "Infantil": 4,
-    "Documentários": 5,
-    "Pluto TV": 6,
-    "24 Horas": 7,
-    "Variedades": 8,
-    "Músicas": 9,
-    "Adulto": 10,
+# Ordem importa: "globoplay" precisa vir antes de "globo", e "24h" antes de "desenho"/"serie"
+REGRAS_CATEGORIA = [
+    (("adult", "xxx", "18+"), "Adulto"),
+    (("pluto",), "Pluto TV"),
+    (("24h", "24 h", "24 hora"), "24 Horas"),
+    (("globoplay",), "Variedades"),
+    (("uhd 4k", "abert", "globo", "rede record", "rede sbt", "rede band"), "TV Aberta"),
+    ((
+        "esport", "sport", "sportv", "premiere", "espn", "tnt sports",
+        "dazn", "prime video", "max disney", "paramount", "nba", "nfl",
+        "ufc", "goat", "caze", "estaduais", "ppv",
+    ), "Esportes"),
+    (("notic", "news"), "Notícias"),
+    (("infantil", "kids", "desenho"), "Infantil"),
+    (("docum",), "Documentários"),
+    (("filme", "serie", "hbo", "telecine", "cine sky"), "Filmes e Séries"),
+    (("music",), "Músicas"),
+    (("varied", "religios", "sbt"), "Variedades"),
+]
+
+EPG_ID_CORRECOES = {
+    "aande.br": "ae.br",
+    "discoverchannel.br": "discoverychannel.br",
+    "gloobinho.bt": "gloobinho.br",
 }
 
-ORDEM_QUALIDADE = {
-    "4K": 4,
-    "FHD": 3,
-    "HD": 2,
-    "": 1,
-    "SD": 0,
+EPG_NAME_ALIASES = {
+    "h2": ["history 2"],
+    "universal studio": ["studio universal"],
+    "jovem pan": ["jovem pan news"],
+    "warner": ["warner channel", "warner tv"],
+    "sony channel": ["sony channel", "canal sony", "sony"],
+    "canal sony": ["sony channel", "sony"],
+    "tv5 monde": ["tv5monde", "tv5 monde"],
+    "sabor arte": ["sabor e arte", "sabor arte", "saborandarte"],
+    "espn 2": ["espn 2", "espn2"],
+    "espn 3": ["espn 3", "espn3"],
+    "espn 4": ["espn 4", "espn4"],
+    "espn 5": ["espn 5", "espn5"],
+    "espn 6": ["espn 6", "espn6"],
+    "globo rj": ["globo rio de janeiro", "tv globo rio de janeiro"],
+    "globo sp": ["globo sao paulo", "tv globo sao paulo"],
+    "globo brasilia": ["globo brasilia", "tv globo brasilia"],
+    "globo minas": ["globo minas", "tv globo minas"],
+    "globo nordeste": ["globo nordeste", "tv globo nordeste"],
+    "record sp": ["record", "record tv"],
+    "band sp": ["band", "band sao paulo"],
+    "sbt sp": ["sbt", "sbt sao paulo"],
+    "redetv": ["rede tv", "redetv"],
+    "canal off": ["off", "canal off"],
+    "viva": ["viva", "globoplay novelas"],
+    "e": ["e", "e entertainment"],
+    "cnn internacional": ["cnn international"],
+    "discovery home health": ["discovery home health", "discovery h h"],
+    "investigacao discovery": ["id", "investigacao discovery"],
+    "usa": ["usa", "usa network"],
 }
 
-CTRL_CHARS_RE = re.compile(r"[\x00-\x08\x0B\x0C\x0E-\x1F]")
-EMOJI_RE = re.compile(
-    "["
-    "\U0001F1E0-\U0001F1FF"
-    "\U0001F300-\U0001F5FF"
-    "\U0001F600-\U0001F64F"
-    "\U0001F680-\U0001F6FF"
-    "\U0001F700-\U0001F77F"
-    "\U0001F780-\U0001F7FF"
-    "\U0001F800-\U0001F8FF"
-    "\U0001F900-\U0001F9FF"
-    "\U0001FA00-\U0001FA6F"
-    "\U0001FA70-\U0001FAFF"
-    "\u231A-\u231B"
-    "\u23E9-\u23F3"
-    "\u23F8-\u23FA"
-    "\u25AA-\u25FE"
-    "\u2600-\u26FF"
-    "\u2700-\u27BF"
-    "\u200D"
-    "\uFE0F"
-    "]+",
-    flags=re.UNICODE,
-)
-
-ATTR_RE = re.compile(r'([a-zA-Z0-9_-]+)\s*=\s*(?:"([^"]*)"|\'([^\']*)\')')
-
-PREFIXO_PAIS_RE = re.compile(
-    r"^(?:\[?\s*(?:BR|BRA|BRASIL|PT|PT-BR)\s*\]?\s*[:|\-–—]\s*|\[(?:BR|BRA|BRASIL|PT|PT-BR)\]\s+)",
-    re.IGNORECASE,
-)
-TAG_COLCHETE_RUIDO_RE = re.compile(
-    r"[\[\(][^\]\)]*\b("
-    r"4k|uhd|fhd|full\s*hd|hd|sd|h\.?\s*265|h\.?\s*264|hevc|avc|"
-    r"2160p|1080p|720p|480p|360p|backup|alt|alternativo|"
-    r"opc(?:ao|ão)?\s*\d*|link\s*\d*|server\s*\d*|servidor\s*\d*|fonte\s*\d*|"
-    r"br|bra|pt|leg|legendado|dub|dublado|dual|multi"
-    r")\b[^\]\)]*[\]\)]",
-    re.IGNORECASE,
-)
-TAG_SOLTA_RUIDO_RE = re.compile(
-    r"\b(4k|uhd|fhd|full\s*hd|hd|sd|h\.?\s*265|h\.?\s*264|hevc|avc|"
-    r"2160p|1080p|720p|480p|360p|backup|alt|alternativo|ao\s+vivo|live)\b",
-    re.IGNORECASE,
-)
-SUFIXO_OPCAO_RE = re.compile(
-    r"\s+(?:opc(?:ao|ão)?|op|link|fonte|srv|servidor)\s*#?\d+\s*$",
-    re.IGNORECASE,
-)
-
-ADULTO_RE = re.compile(
-    r"(?:\b(adulto|adult|xxx|porn|porno|erotico|erótico|playboy|sexy\s*hot|"
-    r"sextreme|venus|brazzers|private|penthouse|hustler|for\s*man|man\s*x)\b|\+18|18\+)",
-    re.IGNORECASE,
-)
-RADIO_RE = re.compile(
-    r"\b(radio|rádio|web\s*radio|webradio)\b|\b\d{2,3}[.,]\d\s*fm\b|\bfm\b",
-    re.IGNORECASE,
-)
-H24_RE = re.compile(r"\b(24\s*h|24\s*hs|24\s*horas|24/7)\b", re.IGNORECASE)
-
-EXT_AUDIO = (".mp3", ".aac", ".ogg", ".flac", ".wav", ".m4a")
-EXT_VOD = (".mp4", ".mkv", ".avi", ".mov", ".wmv")
-CLEARKEY_HEX_RE = re.compile(r"^([0-9a-fA-F]{16,64})\s*:\s*([0-9a-fA-F]{16,64})$")
+CANON_EXATO = {
+    "off": "canal off",
+    "h2": "history 2",
+    "rede tv": "redetv",
+    "universal studio": "studio universal",
+    "canal sony": "sony channel",
+    "sony": "sony channel",
+    "tv5monde": "tv5 monde",
+    "sbt jornal pe": "sbt jornal recife",
+    "globo tv nordeste": "globo nordeste",
+    "globo tv verdes mares": "globo verdes mares",
+    "globo rede bahia": "globo bahia",
+    "globo tv bahia": "globo bahia",
+    "globo rbs tv porto alegre": "globo rbs porto alegre",
+    "globo rpc tv curitiba": "globo rpc curitiba",
+    "globo tv gazeta vitoria es": "globo tv gazeta vitoria",
+    "globo tv vang s j campos": "globo tv vanguarda s j campos",
+    "globo tv vanguarda s j dos campos": "globo tv vanguarda s j campos",
+    "globo tv integ juiz de fora": "globo tv integracao juiz de fora",
+    "globo tv integ araxa": "globo tv integracao araxa",
+}
 
 
-def limpar_texto(texto: str | None) -> str:
-    if not texto:
-        return ""
-    if LIMPAR_EMOJIS:
-        texto = EMOJI_RE.sub(" ", texto)
-    texto = CTRL_CHARS_RE.sub("", texto)
-    texto = re.sub(r"[\r\n\t]+", " ", texto)
-    return re.sub(r"\s{2,}", " ", texto).strip()
-
-
-def normalizar_nome(nome: str) -> str:
-    texto = limpar_texto(nome)
-    nfkd = unicodedata.normalize("NFKD", texto)
-    sem_acento = "".join(c for c in nfkd if not unicodedata.combining(c))
-    sem_acento = sem_acento.lower().replace("+", " plus ")
-    sem_acento = re.sub(r"[^a-z0-9\s]", " ", sem_acento)
-    return re.sub(r"\s+", " ", sem_acento).strip()
-
-
-def detectar_qualidade(nome: str) -> str:
-    t = nome.lower()
-    if re.search(r"\b(4k|uhd|2160p)\b", t):
-        return "4K"
-    if re.search(r"\b(fhd|full\s*hd|1080p)\b", t):
-        return "FHD"
-    if re.search(r"\b(hd|720p)\b", t):
-        return "HD"
-    if re.search(r"\b(sd|480p|360p)\b", t):
-        return "SD"
-    return ""
-
-
-def limpar_nome_exibicao(nome_bruto: str) -> str:
-    nome = limpar_texto(nome_bruto)
-    if not nome:
-        return ""
-    limpo = PREFIXO_PAIS_RE.sub("", nome)
-    limpo = TAG_COLCHETE_RUIDO_RE.sub(" ", limpo)
-    limpo = TAG_SOLTA_RUIDO_RE.sub(" ", limpo)
-    limpo = SUFIXO_OPCAO_RE.sub("", limpo)
-    limpo = re.sub(r"^[\s\-:|/·•]+|[\s\-:|/·•]+$", "", limpo)
-    limpo = re.sub(r"\s{2,}", " ", limpo).strip()
-    return limpo if limpo else nome
-
-
-def logo_segura(url: str) -> str:
-    u = limpar_texto(url)
-    if not u or not u.startswith(("http://", "https://")):
-        return ""
-    low = u.lower()
-    if IGNORAR_WEBP and (
-        low.endswith(".webp") or "format=webp" in low or ".webp?" in low
-    ):
-        return ""
-    if any(host in low for host in HOSTS_INSTAVEIS):
-        return ""
-    return u
-
-
-def b64url_to_hex(valor: str) -> str:
-    s = valor.strip()
-    if not s:
-        return ""
-    pad = "=" * (-len(s) % 4)
+def baixar_m3u(url: str) -> str:
+    req = urllib.request.Request(
+        url,
+        headers={"User-Agent": "Mozilla/5.0"},
+    )
+    with urllib.request.urlopen(req, timeout=60) as resp:
+        dados = resp.read()
     try:
-        return base64.urlsafe_b64decode(s + pad).hex()
-    except (binascii.Error, ValueError):
+        return dados.decode("utf-8-sig")
+    except UnicodeDecodeError:
+        return dados.decode("latin-1", errors="replace")
+
+
+def encontrar_xml():
+    if XML_FILE.exists():
+        return XML_FILE
+    xmls = sorted(Path(".").glob("*.xml"))
+    return xmls[0] if xmls else None
+
+
+def normalizar(nome: str) -> str:
+    sem_acento = "".join(
+        c for c in unicodedata.normalize("NFKD", nome)
+        if not unicodedata.combining(c)
+    )
+    return re.sub(r"[^a-z0-9]+", " ", sem_acento.lower()).strip()
+
+
+def normalizar_id(tid: str) -> str:
+    sem_acento = "".join(
+        c for c in unicodedata.normalize("NFKD", tid)
+        if not unicodedata.combining(c)
+    )
+    return sem_acento.lower().strip()
+
+
+def canonizar_nome(nome: str) -> str:
+    norm = normalizar(nome)
+    if norm.endswith(" globo") and not norm.startswith("globo "):
+        norm = "globo " + norm[:-6].strip()
+    norm = re.sub(r"^band tv ", "band ", norm)
+    norm = re.sub(r"^sbt tv ", "sbt ", norm)
+    norm = re.sub(r"^record tv ", "record ", norm)
+    norm = re.sub(r"\bespn\s*([2-6])\b", r"espn \1", norm)
+    norm = norm.replace("band sports", "bandsports")
+    norm = norm.replace("discovery h h", "discovery home health")
+    return CANON_EXATO.get(norm, norm)
+
+
+def mapear_categoria(grupo: str) -> str:
+    if not grupo:
         return ""
+    limpo = PREFIXO_GRUPO_RE.sub("", grupo.strip())
+    norm = normalizar(limpo)
+    for termos, destino in REGRAS_CATEGORIA:
+        if any(t in norm for t in termos):
+            return destino
+    return limpo
 
 
-def parse_clearkey(valor: str) -> str:
-    v = valor.strip()
-    if not v:
-        return ""
-    m = CLEARKEY_HEX_RE.match(v)
-    if m:
-        return f"{m.group(1).lower()}:{m.group(2).lower()}"
-    if v.startswith("{"):
-        try:
-            obj = json.loads(v)
-            keys = obj.get("keys")
-            if isinstance(keys, list) and keys:
-                k0 = keys[0]
-                kid_hex = b64url_to_hex(str(k0.get("kid", "")))
-                k_hex = b64url_to_hex(str(k0.get("k", "")))
-                if kid_hex and k_hex:
-                    return f"{kid_hex}:{k_hex}"
-        except (ValueError, TypeError, KeyError):
-            return ""
-    return ""
+def separar_extinf(linha: str):
+    em_aspas = False
+    for i, ch in enumerate(linha):
+        if ch == '"':
+            em_aspas = not em_aspas
+        elif ch == "," and not em_aspas:
+            cabecalho, titulo = linha[:i], linha[i + 1:]
+            attrs = {k.lower(): v.strip() for k, v in ATTR_RE.findall(cabecalho)}
+            return attrs, titulo.strip()
+    attrs = {k.lower(): v.strip() for k, v in ATTR_RE.findall(linha)}
+    return attrs, ""
 
 
-def dividir_url_e_cabecalhos(raw_url: str) -> tuple[str, str, str]:
-    url = raw_url.strip()
-    agente = ""
-    referer = ""
+def extrair_nome_e_flags(titulo: str):
+    h265 = bool(H265_RE.search(titulo))
+    alt = bool(ALT_RE.search(titulo))
+
+    qual = ""
+    for item in QUAL_RE.findall(titulo):
+        token = re.sub(r"\s+", " ", item.upper()).strip()
+        if token in ("4K", "UHD"):
+            qual = "4K"
+        elif token in ("FHD", "FULL HD") and qual != "4K":
+            qual = "FHD"
+        elif token == "HD" and qual not in ("4K", "FHD"):
+            qual = "HD"
+        elif token == "SD" and not qual:
+            qual = "SD"
+
+    limpo = H265_RE.sub(" ", titulo)
+    limpo = ALT_RE.sub(" ", limpo)
+    limpo = QUAL_RE.sub(" ", limpo)
+    limpo = re.sub(r"\s+", " ", limpo).strip(" -|/")
+    return (limpo if limpo else titulo.strip()), qual, h265, alt
+
+
+def limpar_url_e_headers(url_bruta: str):
+    url = url_bruta.strip()
+    ua = ""
+    ref = ""
     if "|" in url:
-        base, resto = url.split("|", 1)
-        if any(
-            k in resto.lower() for k in ("user-agent=", "referer=", "referrer=")
-        ):
-            url = base.strip()
-            for parte in resto.split("&"):
-                if "=" not in parte:
-                    continue
-                chave, val = parte.split("=", 1)
-                chave_low = chave.strip().lower()
-                val_dec = limpar_texto(urllib.parse.unquote(val.strip()))
-                if chave_low == "user-agent" and val_dec:
-                    agente = val_dec
-                elif chave_low in ("referer", "referrer") and val_dec:
-                    referer = val_dec
-    return url, agente, referer
+        url, extra = url.split("|", 1)
+        url = url.strip()
+        for k, vals in parse_qs(extra, keep_blank_values=False).items():
+            kl = k.lower()
+            if kl == "user-agent" and vals:
+                ua = vals[0].strip()
+            elif kl in ("referer", "referrer") and vals:
+                ref = vals[0].strip()
+    return url, ua, ref
 
 
-def classificar_texto(texto: str) -> str:
-    t = normalizar_nome(texto)
+def pontuar_logo(url: str) -> int:
+    if not url.startswith("https://"):
+        return 0
+    if GENERIC_LOGO_RE.search(url):
+        return 1
+    return 2
+
+
+def prioridade_fonte(f: dict):
+    qual_rank = {"FHD": 0, "HD": 1, "": 2, "4K": 3, "SD": 4}.get(f["qualidade"], 2)
+    proto_rank = 0 if f["url"].startswith("https://") else 1
+    return (1 if f["h265"] else 0, qual_rank, 1 if f["alt"] else 0, proto_rank)
+
+
+def filtrar_tvg_id(tid: str, chave_canal: str) -> str:
+    t = normalizar_id(tid)
     if not t:
         return ""
-    if ADULTO_RE.search(texto) or ADULTO_RE.search(t):
-        return "Adulto"
-    if "pluto" in t:
-        return "Pluto TV"
-    if H24_RE.search(texto) or H24_RE.search(t):
-        return "24 Horas"
-    if any(k in t for k in ("noticia", "news", "jornal")):
-        return "Notícias"
-    if any(
-        k in t
-        for k in (
-            "esporte",
-            "sport",
-            "futebol",
-            "soccer",
-            "luta",
-            "ufc",
-            "nba",
-            "premiere",
-            "combate",
-            "espn",
-            "dazn",
-            "caze",
-        )
-    ):
-        return "Esportes"
-    if any(
-        k in t
-        for k in (
-            "infantil",
-            "kids",
-            "crianca",
-            "desenho",
-            "animac",
-            "cartoon",
-            "nick",
-            "gloob",
-            "disney",
-        )
-    ):
-        return "Infantil"
-    if any(
-        k in t
-        for k in (
-            "document",
-            "ciencia",
-            "historia",
-            "natureza",
-            "discovery",
-            "natgeo",
-            "national geographic",
-            "animal planet",
-            "history",
-        )
-    ):
-        return "Documentários"
-    if any(k in t for k in ("music", "clip", "mtv", "bis", "trace", "vevo")):
-        return "Músicas"
-    if any(
-        k in t
-        for k in (
-            "filme",
-            "movie",
-            "cinema",
-            "cine",
-            "serie",
-            "novela",
-            "telecine",
-            "hbo",
-            "paramount",
-            "universal",
-            "warner",
-            "sony",
-            "axn",
-            "tnt",
-            "space",
-            "megapix",
-            "amc",
-            "syfy",
-            "studio",
-            "a e",
-        )
-    ):
-        return "Filmes e Séries"
-    if any(
-        k in t
-        for k in (
-            "aberta",
-            "aberto",
-            "publica",
-            "regional",
-            "regionais",
-            "globo",
-            "sbt",
-            "record",
-            "band",
-            "redetv",
-            "rede tv",
-            "cultura",
-        )
-    ):
-        return "TV Aberta"
-    if any(
-        k in t
-        for k in (
-            "variedade",
-            "entretenimento",
-            "lifestyle",
-            "gastronom",
-            "culinaria",
-            "realit",
-            "moda",
-            "viagem",
-            "gnt",
-            "viva",
-            "globoplay",
-            "multishow",
-            "hgtv",
-            "food",
-            "tlc",
-        )
-    ):
-        return "Variedades"
-    return ""
+    t = EPG_ID_CORRECOES.get(t, t)
+    if t == "agromais.br" and "agro" not in chave_canal:
+        return ""
+    if t == "globonews.br" and not ("globo" in chave_canal and "news" in chave_canal):
+        return ""
+    if t == "recordtvbrasilia.br" and "news" in chave_canal:
+        return ""
+    if t == "espn.br" and re.search(r"\bespn\s*[2-6]\b", chave_canal):
+        return ""
+    if t == "futura.br" and not re.search(r"\bfutura\b", chave_canal):
+        return ""
+    return t
 
 
-def mapear_categoria(grupo_bruto: str, nome_canal: str) -> str:
-    # Adulto no nome tem prioridade mesmo se o grupo vier genérico
-    if ADULTO_RE.search(nome_canal):
-        return "Adulto"
-    cat = classificar_texto(grupo_bruto)
-    if cat:
+# Lê ícones HTTPS do arquivo EPG XML (quando presente)
+xml_icons = {}
+xml_encontrado = encontrar_xml()
+if xml_encontrado is not None:
+    try:
+        root = ET.parse(xml_encontrado).getroot()
+        for ch in root.findall("channel"):
+            cid = ch.attrib.get("id", "").strip()
+            icon_el = ch.find("icon")
+            if cid and icon_el is not None:
+                src = icon_el.attrib.get("src", "").strip()
+                if src.startswith("https://"):
+                    xml_icons[cid] = src
+    except ET.ParseError:
+        pass
+
+canais = {}
+ordem = []
+listas_ok = 0
+
+for url_m3u in M3U_URLS:
+    try:
+        conteudo_m3u = baixar_m3u(url_m3u)
+    except Exception as erro:
+        print(f"AVISO: não foi possível baixar {url_m3u}: {erro}")
+        continue
+
+    if "#EXTM3U" not in conteudo_m3u and "#EXTINF" not in conteudo_m3u:
+        print(f"AVISO: resposta sem canais em {url_m3u}")
+        continue
+
+    listas_ok += 1
+    extinf_atual = None
+    ua_atual = ""
+    ref_atual = ""
+    chave_atual = ""
+
+    for linha_raw in conteudo_m3u.splitlines():
+        linha = linha_raw.strip()
+        if not linha:
+            continue
+
+        if linha.startswith("#EXTINF"):
+            extinf_atual = separar_extinf(linha)
+            ua_atual = ""
+            ref_atual = ""
+            chave_atual = ""
+            continue
+
+        if linha.startswith("#EXTVLCOPT:"):
+            opt = linha.split(":", 1)[1].strip()
+            if "=" in opt:
+                k, v = opt.split("=", 1)
+                kl = k.strip().lower()
+                if kl == "http-user-agent":
+                    ua_atual = v.strip()
+                elif kl in ("http-referrer", "http-referer"):
+                    ref_atual = v.strip()
+            continue
+
+        if linha.startswith("#KODIPROP:"):
+            prop = linha.split(":", 1)[1].strip()
+            if "=" in prop:
+                k, v = prop.split("=", 1)
+                if k.strip().lower() == "inputstream.adaptive.license_key":
+                    val = v.strip()
+                    if KEY_RE.match(val):
+                        chave_atual = val
+            continue
+
+        if linha.startswith("#") or extinf_atual is None:
+            continue
+
+        url, ua_url, ref_url = limpar_url_e_headers(linha)
+        attrs, titulo_raw = extinf_atual
+        ua = ua_atual or ua_url
+        ref = ref_atual or ref_url
+        chave = chave_atual
+
+        extinf_atual = None
+        ua_atual = ""
+        ref_atual = ""
+        chave_atual = ""
+
+        if not url.startswith(("http://", "https://")):
+            continue
+
+        titulo = titulo_raw or attrs.get("tvg-name", "").strip()
+        if not titulo:
+            continue
+
+        categoria = mapear_categoria(attrs.get("group-title", ""))
+        if IGNORAR_ADULTO and categoria == "Adulto":
+            continue
+
+        nome_canal, qualidade, h265, alt = extrair_nome_e_flags(titulo)
+        chave_canal = canonizar_nome(nome_canal)
+        if not chave_canal:
+            continue
+
+        logo = attrs.get("tvg-logo", "").strip()
+        tvg_id = filtrar_tvg_id(attrs.get("tvg-id", ""), chave_canal)
+        tvg_name = attrs.get("tvg-name", "").strip()
+
+        if chave_canal not in canais:
+            canais[chave_canal] = {
+                "nome": nome_canal,
+                "logo": logo if logo.startswith("https://") else "",
+                "logo_score": pontuar_logo(logo),
+                "categoria": categoria,
+                "tvg_ids": [],
+                "tvg_names": [],
+                "fontes": [],
+                "urls_vistas": set(),
+            }
+            ordem.append(chave_canal)
+        else:
+            item = canais[chave_canal]
+            if item["nome"].isupper() and not nome_canal.isupper():
+                item["nome"] = nome_canal
+            novo_score = pontuar_logo(logo)
+            if novo_score > item["logo_score"]:
+                item["logo"] = logo
+                item["logo_score"] = novo_score
+            if categoria and (not item["categoria"] or (item["categoria"] == "Variedades" and categoria != "Variedades")):
+                item["categoria"] = categoria
+
+        item = canais[chave_canal]
+        if tvg_id and tvg_id not in item["tvg_ids"]:
+            item["tvg_ids"].append(tvg_id)
+        if tvg_name and tvg_name not in item["tvg_names"]:
+            item["tvg_names"].append(tvg_name)
+
+        if url not in item["urls_vistas"]:
+            item["urls_vistas"].add(url)
+            item["fontes"].append({
+                "url": url,
+                "qualidade": qualidade,
+                "h265": h265,
+                "alt": alt,
+                "referer": ref,
+                "agente": ua,
+                "chave": chave,
+            })
+
+if not ordem:
+    raise SystemExit("Nenhum canal válido encontrado nas listas M3U8 online.")
+
+# Casamento com epg.json e guia.txt + uso dos logos do XML
+aliases_extras = []
+if EPG_FILE.exists():
+    epg_data = json.loads(EPG_FILE.read_text(encoding="utf-8"))
+    epg_keys = {normalizar_id(k): k for k in epg_data.get("g", {})}
+    guia_map = {}
+    linhas_guia = []
+
+    if GUIA_FILE.exists():
+        for ln in GUIA_FILE.read_text(encoding="utf-8").splitlines():
+            partes = ln.split("\t")
+            if len(partes) == 3 and partes[0] == "guiadetv":
+                guia_map[partes[1]] = partes[2]
+            linhas_guia.append(ln)
+
+    for chave_canal in ordem:
+        item = canais[chave_canal]
+        norm_nome = normalizar(item["nome"])
+        alvo = guia_map.get(chave_canal) or guia_map.get(norm_nome)
+
+        if not alvo:
+            for cand in EPG_NAME_ALIASES.get(chave_canal, []):
+                if cand in guia_map:
+                    alvo = guia_map[cand]
+                    break
+
+        if not alvo:
+            for tn in item["tvg_names"]:
+                tnn = normalizar(tn)
+                if tnn in guia_map:
+                    alvo = guia_map[tnn]
+                    break
+
+        if not alvo:
+            for tid in item["tvg_ids"]:
+                if tid in epg_keys:
+                    alvo = epg_keys[tid]
+                    break
+
+        if alvo:
+            if alvo in xml_icons:
+                item["logo"] = xml_icons[alvo]
+            for chave_alias in {chave_canal, norm_nome}:
+                if chave_alias and chave_alias not in guia_map:
+                    guia_map[chave_alias] = alvo
+                    aliases_extras.append(f"guiadetv\t{chave_alias}\t{alvo}")
+
+    if aliases_extras:
+        with GUIA_FILE.open("w", encoding="utf-8", newline="\n") as g:
+            g.write("\n".join(linhas_guia + aliases_extras) + "\n")
+
+blocos = []
+for chave_canal in ordem:
+    item = canais[chave_canal]
+    fontes_ordenadas = sorted(item["fontes"], key=prioridade_fonte)
+
+    linhas = [f"canal: {item['nome']}"]
+    if item["logo"].startswith("https://"):
+        linhas.append(f"logo: {item['logo']}")
+    if item["categoria"]:
+        linhas.append(f"categoria: {item['categoria']}")
+
+    for idx, f in enumerate(fontes_ordenadas):
+        detalhes = []
+        if f["qualidade"]:
+            detalhes.append(f["qualidade"])
+        if f["h265"]:
+            detalhes.append("H.265")
+        if f["alt"]:
+            detalhes.append("Alt")
+        base = "Principal" if idx == 0 else f"Reserva {idx}"
+        rotulo = f"{base} ({' '.join(detalhes)})" if detalhes else base
+
+        linhas.append(f"fonte: {f['url']}")
+        linhas.append(f"nome: {rotulo}")
+        if f["qualidade"]:
+            linhas.append(f"qualidade: {f['qualidade']}")
+        if f["referer"]:
+            linhas.append(f"referer: {f['referer']}")
+        if f["agente"]:
+            linhas.append(f"agente: {f['agente']}")
+        if f["chave"]:
+            linhas.append(f"chave: {f['chave']}")
+
+    blocos.append("\n".join(linhas))
+
+with CATALOGO_FILE.open("w", encoding="utf-8", newline="\n") as out:
+    out.write("\n\n".join(blocos) + "\n")
+
+print(
+    f"OK! Listas lidas: {listas_ok}/{len(M3U_URLS)} | "
+    f"Canais no catalogo.txt: {len(ordem)} | "
+    f"Aliases extras no guia.txt: {len(aliases_extras)}"
+)
         return cat
     cat_nome = classificar_texto(nome_canal)
     if cat_nome:
