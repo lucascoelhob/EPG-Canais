@@ -2,49 +2,57 @@ name: Atualizar EPG
 
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    # A cada 6 horas (minuto 17 para evitar fila cheia no GitHub Actions)
+    - cron: "17 */6 * * *"
   workflow_dispatch:
-  push:
-    paths:
-      - "converter_epg.py"
-      - "converter_m3u.py"
-      - ".github/workflows/atualizar-epg.yml"
 
 permissions:
   contents: write
 
+concurrency:
+  group: atualizar-epg
+  cancel-in-progress: false
+
 jobs:
-  build:
+  atualizar:
     runs-on: ubuntu-latest
     steps:
-      - name: Baixar repositório
+      - name: Checkout do repositório
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Configurar Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.11"
+          python-version: "3.12"
 
-      - name: Atualizar EPG (Saimo TV)
+      - name: Gerar epg.json, epg-leve.json e guia.txt
         env:
-          EPG_URL: "http://m3u4u.com/epg/69wkngw8g7ux9q18nq8g"
-          EPG_FALLBACK_URL: "http://m3u4u.com/xml/69wkngw8g7ux9q18nq8g"
+          EPG_URL: "https://vinnyoliveira.github.io/epg-br/epg-rich-24h.xml"
           PASTA_SAIDA: "canais"
+          LIMPAR_EMOJIS: "1"
+          IGNORAR_WEBP: "1"
+          MODO_EXTRA: "categoria"
         run: python converter_epg.py
 
-      - name: Atualizar catálogo M3U (Saimo TV)
-        env:
-          M3U_URL: "http://m3u4u.com/m3u/69wkngw8g7ux9q18nq8g"
-          PASTA_SAIDA: "canais"
-          IGNORAR_ADULTO: "1"
-          IGNORAR_RADIOS: "1"
-          IGNORAR_24H: "0"
-          IGNORAR_VOD: "1"
-        run: python converter_m3u.py
+      - name: Atualizar lista de canais (se converter_m3u.py existir)
+        run: |
+          if [ -f "converter_m3u.py" ]; then
+            python converter_m3u.py
+          else
+            echo "converter_m3u.py não encontrado, pulando."
+          fi
 
-      - name: Salvar arquivos na pasta canais
+      - name: Salvar alterações em canais/
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add canais/catalogo.txt canais/epg.json canais/epg-leve.json canais/guia.txt
-          git diff --cached --quiet && echo "Sem alterações" || (git commit -m "Atualiza catalogo e EPG" && git push)
+          git add -A canais/
+          if git diff --cached --quiet; then
+            echo "Sem alterações para commitar."
+          else
+            git commit -m "chore: atualiza EPG ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git pull --rebase origin main
+            git push
+          fi
