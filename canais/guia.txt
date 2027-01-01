@@ -800,7 +800,7 @@ guiadetv	pegadinhasjustforlaughs br	PegadinhasJustForLaughs.br
 guiadetv	pfl mma	PflMma.br
 guiadetv	pflmma br	PflMma.br
 guiadetv	play tv	PlayTV.br
-guiadetv	playboy tv	PlayboyTV.br
+guiadetv	playboy	PlayboyTV.br
 guiadetv	playboytv br	PlayboyTV.br
 guiadetv	playtv br	PlayTV.br
 guiadetv	playtv fast	PlaytvFast.br
@@ -1274,8 +1274,8 @@ guiadetv	sexy hot	SexyHot.br
 guiadetv	sexyhot br	SexyHot.br
 guiadetv	sft combat	SftCombat.br
 guiadetv	sftcombat br	SftCombat.br
+guiadetv	shoptime	Shoptime.br
 guiadetv	shoptime br	Shoptime.br
-guiadetv	shoptime tv	Shoptime.br
 guiadetv	sic internacional	SicInternacional.br
 guiadetv	sic international	SicInternacional.br
 guiadetv	sic tv	SICTV.br
