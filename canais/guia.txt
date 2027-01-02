@@ -800,7 +800,7 @@ guiadetv	pegadinhasjustforlaughs br	PegadinhasJustForLaughs.br
 guiadetv	pfl mma	PflMma.br
 guiadetv	pflmma br	PflMma.br
 guiadetv	play tv	PlayTV.br
-guiadetv	playboy	PlayboyTV.br
+guiadetv	playboy tv	PlayboyTV.br
 guiadetv	playboytv br	PlayboyTV.br
 guiadetv	playtv br	PlayTV.br
 guiadetv	playtv fast	PlaytvFast.br
@@ -1777,13 +1777,13 @@ guiadetv	record tv campinas	RecordCampinas.br
 guiadetv	sbt tv rs	SbtRs.br
 guiadetv	band tv sp	Band.br
 guiadetv	band tv campinas	BandCampinas.br
-guiadetv	band tv rj	Band.br
 guiadetv	band rj	Band.br
+guiadetv	band tv rj	Band.br
 guiadetv	band tv rs	BandRS.br
-guiadetv	band tv goiania	Band.br
 guiadetv	band goiania	Band.br
-guiadetv	band minas	Band.br
+guiadetv	band tv goiania	Band.br
 guiadetv	band tv minas	Band.br
+guiadetv	band minas	Band.br
 guiadetv	band tv parana	BandParana.br
 guiadetv	canal woohoo	WooHoo.br
 guiadetv	record tv belem	RecordTVBelem.br
